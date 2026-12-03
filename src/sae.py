@@ -433,7 +433,9 @@ def select_features(density, mean, frequency):
         raise ValueError("Feature candidate insufficienti.")
     answer = torch.where(eligible, mean, -1.0).topk(50).indices.tolist()
     g = torch.Generator(device="cpu").manual_seed(0)
-    prompt = candidates[torch.randperm(len(candidates), generator=g)[:50]].tolist()
+    order = torch.randperm(WIDTH, generator=g)
+    is_candidate = (density >= 0.005) & (density <= 0.05)
+    prompt = order[is_candidate[order]][:50].tolist()
     return (
         [{"feature": f, "density": density[f].item(), "freq_answer": frequency[f].item(),
           "mean_answer": mean[f].item()} for f in answer],
