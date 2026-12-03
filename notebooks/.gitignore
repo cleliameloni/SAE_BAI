@@ -228,8 +228,8 @@ __marimo__/
 .Rhistory
 Thumbs.db
 
-# Risultati, checkpoint e cache: si rigenerano e dipendono dall'ambiente
-results/
+
+
 
 # Pesi scaricati, nel caso finiscano dentro il repo
 *.pt
