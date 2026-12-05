@@ -78,7 +78,34 @@ La 25036 è prima per divario nel sottogruppo. A 100 token ottiene **10,84 / 0 /
 
 I notebook cercano `src/sae.py` nella radice del progetto. Avvia il kernel nel clone oppure imposta `SAE_PROJECT_ROOT` prima dell'import. Su Colab il valore predefinito è `/content/SAE_BAI`. `SAE_RESULTS_DIR` e `SAE_CACHE_DIR` permettono di scegliere percorsi diversi prima dell'import. La pipeline prova prima la cache e scarica se necessario quando `allow_download=True`. Il notebook 03 legge dal manifest le revisioni esatte del modello e del SAE. La precisione automatica può differire tra Windows e Colab.
 
-Per ripartire dalla selezione Windows con `EXPERIMENTS = ("prompt_density",)`, imposta `EXTRACTION_RUN = "c45903ace5ae79b13823f6ac"` nella prima cella di 03. Con entrambi i flag di esecuzione disattivati, la prima cella legge la configurazione e mostra il numero di feature. Per la sola analisi dei due `steering.json` bastano l'import, la configurazione e i file dei risultati. Le riletture per token richiedono anche Qwen e lo SAE caricati.
+Per usare la selezione Windows verificata, imposta nella prima
+cella del notebook 03:
+
+```python
+EXPERIMENTS = ("prompt_density",)
+EXTRACTION_RUN = "c45903ace5ae79b13823f6ac"
+SELECTION_RUN = "06f6fad0f398fdbe9e63c847"
+RUN_PILOT = False
+RUN_SWEEP = False
+```
+
+Il run della selezione contiene le stesse liste precedentemente
+salvate nell’estrazione: l’identità degli ID e delle statistiche
+è stata verificata ricostruendo su CPU i conteggi di 200 checkpoint,
+per 58.378 token.
+
+La prima cella controlla il collegamento tra selezione ed estrazione
+senza caricare Qwen. Per leggere le liste precedenti dalla cartella
+dell’estrazione, impostare SELECTION_RUN = None.
+
+Gli sweep storici a 30 e 100 token restano i riferimenti per
+l’analisi dei risultati già ottenuti. Un futuro sweep collegato al
+nuovo run della selezione avrà un’identità distinta: non è necessario
+eseguirlo nuovamente per analizzare i risultati storici.
+
+Per la sola analisi dei risultati bastano configurazione e file
+salvati. La localizzazione delle attivazioni per token richiede
+anche Qwen e lo SAE caricati.
 
 | Artefatto | Percorso sotto `results/` |
 |---|---|
@@ -86,8 +113,32 @@ Per ripartire dalla selezione Windows con `EXPERIMENTS = ("prompt_density",)`, i
 | Baseline MCTest 186/200 | `baseline/5373d135038f44839998bb9d/baseline_mctest.json` |
 | Sweep Windows a 30 token | `steering_prompt_density/c7a91acec937dd495ba7a85e/` |
 | Sweep Windows a 100 token | `steering_prompt_density/f0b13cb2b7fb72d1fe361a7a/` |
+| Run della selezione Windows verificata | `selection/06f6fad0f398fdbe9e63c847/` |
 
-Per condividere la selezione bastano `manifest.json` e `selected_features_prompt_density.json` nella cartella dell'estrazione. Per riprodurre le tabelle e leggere le continuazioni servono anche `manifest.json` e `steering.json` di entrambi gli sweep. Conservare i percorsi relativi e la versione del codice. `summary.json` e `summary.csv` riportano le medie e la percentuale di vittorie. I file `items/` permettono la ripresa locale ma non servono per leggere risultati già aggregati.
+Per condividere la nuova selezione Windows verificata, conservare
+questi file con i rispettivi percorsi relativi sotto `results/`:
+
+- `extraction/c45903ace5ae79b13823f6ac/manifest.json`
+- `selection/06f6fad0f398fdbe9e63c847/manifest.json`
+- `selection/06f6fad0f398fdbe9e63c847/selected_features_prompt_density.json`
+- `selection/06f6fad0f398fdbe9e63c847/selected_features_answer.json`
+  se si vuole rendere disponibile anche la selezione `answer`.
+
+Il manifest della selezione registra configurazione, impronta della
+funzione e collegamento all’estrazione. Condividere anche la versione
+del codice e dei notebook usata.
+
+Per riprodurre le tabelle degli sweep storici e leggere le continuazioni,
+servono `manifest.json` e `steering.json` di entrambi gli sweep indicati
+nella tabella precedente. `summary.json` e `summary.csv` contengono
+i riepiloghi derivati.
+
+I checkpoint `items/` non servono per leggere gli aggregati completi.
+Servono invece per riprendere operazioni interrotte o ricostruire
+le statistiche dell’estrazione senza ripetere i passaggi in Qwen.
+
+Le liste precedenti nella cartella dell’estrazione restano disponibili
+per la compatibilità con il flusso storico.
 
 `sweep` passa `max_new_tokens` a steering, random e baseline. Il notebook usa `SWEEP_MAX_NEW_TOKENS` sia nella chiamata sia nel manifest dello sweep. `Run` usa un hash del manifest per scegliere la cartella e salva in modo atomico la baseline e ogni coppia feature–α. Revisioni, selezione, ambiente e lunghezza contribuiscono all'identità del run. Su Colab si possono quindi usare gli stessi ID creando un run distinto se cambiano GPU, dtype o versioni delle librerie.
 

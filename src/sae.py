@@ -26,6 +26,16 @@ LABELS = ("A", "B", "C", "D")
 REFERENCE = "The Eiffel Tower is one of the most famous monuments in Paris."
 NEUTRAL = "I am thinking about"
 ALPHAS = (0.25, 0.5)
+SELECTION_CONFIG = {
+    "version": 1,
+    "n_features": 50,
+    "seed": 0,
+    "answer_method": "top_mean_last_token",
+    "answer_max_density": 0.20,
+    "prompt_method": "permute_all_ids_then_filter",
+    "prompt_min_density": 0.005,
+    "prompt_max_density": 0.05,
+}
 GIB = 1024**3
 
 
@@ -267,18 +277,47 @@ class Run:
 
     def save(self, filename, data):
         path = self.path / filename
+
+        if path.exists():
+            if read_json(path) != data:
+                raise FileExistsError(
+                    f"Risultato esistente con contenuto diverso: {path}. "
+                    "Il file non è stato modificato. "
+                    "Usa un nuovo run o un nuovo nome per conservare "
+                    "entrambe le versioni."
+                )
+            return path
+
         write_json(path, data)
         return path
 
 
     def save_summary_csv(self, rows):
+        from io import StringIO
+
         path = self.path / "summary.csv"
+
+        buffer = StringIO(newline="")
+        writer = csv.DictWriter(buffer, fieldnames=[
+            "alpha", "score_feature", "score_random",
+            "score_baseline", "pct_feature_gt_random",
+        ])
+        writer.writeheader()
+        writer.writerows(rows)
+        content = buffer.getvalue()
+
+        if path.exists():
+            if path.read_bytes() != content.encode("utf-8"):
+                raise FileExistsError(
+                    f"Riepilogo esistente con contenuto diverso: {path}. "
+                    "Il file non è stato modificato. "
+                    "Usa un nuovo run per conservare entrambe le versioni."
+                )
+            return path
+
         with _atomic_output(path) as output:
-            writer = csv.DictWriter(output, fieldnames=[
-                "alpha", "score_feature", "score_random", "score_baseline", "pct_feature_gt_random",
-            ])
-            writer.writeheader()
-            writer.writerows(rows)
+            output.write(content)
+
         return path
 
 
@@ -427,19 +466,38 @@ def extract_features(model, tok, sae, rows, run):
 def select_features(density, mean, frequency):
     import torch
 
-    candidates = torch.where((density >= 0.005) & (density <= 0.05))[0]
-    eligible = density <= 0.20
-    if len(candidates) < 50 or eligible.sum().item() < 50:
+    settings = SELECTION_CONFIG
+    n = settings["n_features"]
+
+    is_candidate = (
+        (density >= settings["prompt_min_density"])
+        & (density <= settings["prompt_max_density"])
+    )
+    eligible = density <= settings["answer_max_density"]
+
+    if is_candidate.sum().item() < n or eligible.sum().item() < n:
         raise ValueError("Feature candidate insufficienti.")
-    answer = torch.where(eligible, mean, -1.0).topk(50).indices.tolist()
-    g = torch.Generator(device="cpu").manual_seed(0)
-    order = torch.randperm(WIDTH, generator=g)
-    is_candidate = (density >= 0.005) & (density <= 0.05)
-    prompt = order[is_candidate[order]][:50].tolist()
+
+    answer = torch.where(eligible, mean, -1.0).topk(n).indices.tolist()
+
+    generator = torch.Generator(device="cpu").manual_seed(settings["seed"])
+    order = torch.randperm(WIDTH, generator=generator)
+    prompt = order[is_candidate[order]][:n].tolist()
+
     return (
-        [{"feature": f, "density": density[f].item(), "freq_answer": frequency[f].item(),
-          "mean_answer": mean[f].item()} for f in answer],
-        [{"feature": f, "density": density[f].item()} for f in prompt],
+        [
+            {
+                "feature": f,
+                "density": density[f].item(),
+                "freq_answer": frequency[f].item(),
+                "mean_answer": mean[f].item(),
+            }
+            for f in answer
+        ],
+        [
+            {"feature": f, "density": density[f].item()}
+            for f in prompt
+        ],
     )
 
 

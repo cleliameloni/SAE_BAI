@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "extraction": "c45903ace5ae79b13823f6ac",
+  "extraction_manifest_sha256": "c45903ace5ae79b13823f6ac9e71bee99e62ad2b2591418fffde4e7f0293d392",
+  "selection_config": {
+    "version": 1,
+    "n_features": 50,
+    "seed": 0,
+    "answer_method": "top_mean_last_token",
+    "answer_max_density": 0.2,
+    "prompt_method": "permute_all_ids_then_filter",
+    "prompt_min_density": 0.005,
+    "prompt_max_density": 0.05
+  },
+  "selection_code_sha256": "c10802559294b393d4a2f3fa591f98bc9adb90d20874a06966784e6788f1a338",
+  "width": 32768
+}
