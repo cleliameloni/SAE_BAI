@@ -472,14 +472,17 @@ def max_scores(model, tok, sae, text):
     return scores.cpu()
 
 
-def sweep(model, tok, sae, features, run, res_norm):
+def sweep(model, tok, sae, features, run, res_norm, *, max_new_tokens=30):
     import torch
 
     selected = [item["feature"] for item in features]
     decoder = sae["W_dec"]
 
     def baseline_scores():
-        text = steer_generate(model, tok, decoder[:, 0], 0, NEUTRAL, res_norm)
+        text = steer_generate(
+            model, tok, decoder[:, 0], 0, NEUTRAL, res_norm,
+            max_new_tokens=max_new_tokens,
+            )
         scores = max_scores(model, tok, sae, text)
         return {"text": text, "scores": {str(f): scores[f].item() for f in selected}}
 
@@ -487,8 +490,14 @@ def sweep(model, tok, sae, features, run, res_norm):
 
     def measure(f, a):
         direction = torch.randn(decoder.shape[0], generator=torch.Generator(device="cpu").manual_seed(f))
-        feature_text = steer_generate(model, tok, decoder[:, f], a, NEUTRAL, res_norm)
-        random_text = steer_generate(model, tok, direction.to(model.device), a, NEUTRAL, res_norm)
+        feature_text = steer_generate(
+            model, tok, decoder[:, f], a, NEUTRAL, res_norm,
+            max_new_tokens=max_new_tokens,
+            )
+        random_text = steer_generate(
+            model, tok, direction.to(model.device), a, NEUTRAL, res_norm,
+            max_new_tokens=max_new_tokens,
+            )
         return {"feature": f, "alpha": a, "feature_text": feature_text, "random_text": random_text,
                 "score_feature": max_scores(model, tok, sae, feature_text)[f].item(),
                 "score_random": max_scores(model, tok, sae, random_text)[f].item(),

@@ -1,0 +1,15 @@
+{
+  "key": [
+    10478,
+    0.25
+  ],
+  "value": {
+    "feature": 10478,
+    "alpha": 0.25,
+    "feature_text": " a number. When I multiply it by 3 and then subtract 12, I get 36. What is the number?\n\nTo find",
+    "random_text": " a number. When I add 8 to it, I get 11. What is the number?\n\nTo find the number, we can set",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 7.068741798400879
+  }
+}

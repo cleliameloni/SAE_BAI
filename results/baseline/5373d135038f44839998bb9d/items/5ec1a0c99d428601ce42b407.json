@@ -1,0 +1,19 @@
+{
+  "key": 144,
+  "value": {
+    "idx": {
+      "story": "mc160.train.21",
+      "question": 2
+    },
+    "prompt": "Story: Laura wanted to go to the park and play because she wanted to see her friends. When she got to the park Laura did not see anyone. After looking, she saw her friend George by the basketball hoop. George was playing all by himself. George was happy when he saw Laura. Laura and George played basketball they saw the ice cream man driving in his truck. George asked Laura if she wanted him to buy her an ice cream cone. Laura said she would like him to do that. Laura sat on the bench as George walked to the ice cream truck. Laura looked in the sky and saw a pretty bird flying in a large circle. The bird flew away. George came back with two ice cream cones. One of the ice cream cones had rainbow sprinkles on it. George gave the ice cream cone with sprinkles to Laura. George and Laura sat on the bench and watched a group of boys play football as they ate their ice cream cones. One of the boys broke his leg. When George and Laura were finished with their ice cream, Laura ran home before the street lights came on.\nQuestion: What did Laura see as she ate the ice cream cone?\nA) a boy break his leg\nB) a mother yelling\nC) a dog running\nD) a car crash\nAnswer:",
+    "ground_truth": "A",
+    "prediction": "A",
+    "logits": {
+      "A": 36.5,
+      "B": 31.75,
+      "C": 32.5,
+      "D": 33.25
+    },
+    "correct": true
+  }
+}

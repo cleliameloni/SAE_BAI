@@ -1,0 +1,15 @@
+{
+  "key": [
+    14305,
+    0.25
+  ],
+  "value": {
+    "feature": 14305,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to the number and then multiply by 3, I get 12. What is the number?\n\nLet",
+    "random_text": " a number. If I add 10 to it, the result is 100. What is the number? Additionally, I have several",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

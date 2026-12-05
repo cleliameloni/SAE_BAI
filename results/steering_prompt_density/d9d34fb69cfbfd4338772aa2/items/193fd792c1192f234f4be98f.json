@@ -1,0 +1,15 @@
+{
+  "key": [
+    30059,
+    0.5
+  ],
+  "value": {
+    "feature": 30059,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function that is continuous",
+    "random_text": " a number. If I add 3 to it, multiply the result by 3, subtract 2, and then divide by 2, the",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

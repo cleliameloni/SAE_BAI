@@ -1,0 +1,15 @@
+{
+  "key": [
+    19176,
+    0.5
+  ],
+  "value": {
+    "feature": 19176,
+    "alpha": 0.5,
+    "feature_text": " a number. He is greater than 10 and less than 20. What could he be?\n\nTo determine who your number is, we",
+    "random_text": " the following question: If \\( f \\) is a function, is it true that \\( f \\circ f \\circ f \\circ f \\circ",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

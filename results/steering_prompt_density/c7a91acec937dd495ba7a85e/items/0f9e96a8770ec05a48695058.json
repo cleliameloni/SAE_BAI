@@ -1,0 +1,15 @@
+{
+  "key": [
+    7912,
+    0.5
+  ],
+  "value": {
+    "feature": 7912,
+    "alpha": 0.5,
+    "feature_text": " the following problem. Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that \\(",
+    "random_text": " the following problem: Let \\( f \\) be a continuous function on \\([0,1]\\) such that \\( f(0) = ",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

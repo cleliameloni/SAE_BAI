@@ -1,0 +1,15 @@
+{
+  "key": [
+    7193,
+    0.5
+  ],
+  "value": {
+    "feature": 7193,
+    "alpha": 0.5,
+    "feature_text": " a number. If I increase it by 3, I get 5 times larger than if I decreased it by 3. How much does this",
+    "random_text": " a number. When I multiply it by 3 and add 5, I get 14. What is the number I am thinking of?\n\n",
+    "score_feature": 4.564661026000977,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

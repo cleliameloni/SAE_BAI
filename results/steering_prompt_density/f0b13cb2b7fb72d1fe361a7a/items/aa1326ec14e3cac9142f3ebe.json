@@ -1,0 +1,15 @@
+{
+  "key": [
+    22979,
+    0.25
+  ],
+  "value": {
+    "feature": 22979,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 15. What is the number? Also, can you explain how to find the number when adding 10 to it gives 15?\n\nTo find the number when adding 10 to it gives 15, we can set up the equation \\( x + 10 = 15 \\). To solve for \\( x \\), we subtract 10 from both sides of the equation: \\( x",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we need to solve the equation \\( x + 1 = 10 \\). Subtracting 1 from both sides gives us \\( x = 9 \\). Therefore, the number is 9.\n\nI am thinking about a number. If I add 1 to it, I get 11. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

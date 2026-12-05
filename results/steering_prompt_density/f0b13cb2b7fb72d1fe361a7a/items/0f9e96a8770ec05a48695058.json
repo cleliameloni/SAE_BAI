@@ -1,0 +1,15 @@
+{
+  "key": [
+    7912,
+    0.5
+  ],
+  "value": {
+    "feature": 7912,
+    "alpha": 0.5,
+    "feature_text": " the following problem. Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that \\( f(x) = f(2x) \\) for all \\( x \\in \\mathbb{R} \\). How can I prove that \\( f(x) = f(4x) \\) for all \\( x \\in \\mathbb{R} \\)?\n\nTo prove that \\( f(x) = f(4x) \\",
+    "random_text": " the following problem: Let \\( f \\) be a continuous function on \\([0,1]\\) such that \\( f(0) = 0 \\) and \\( f(1) = 1 \\). How can I show that \\( f \\) is differentiable at \\( x = 0 \\) if and only if \\( f'(0) = 0 \\)? I am having trouble with the forward direction. Can you provide some hints or a different approach? Additionally, I",
+    "score_feature": 0.0,
+    "score_random": 5.340397834777832,
+    "score_baseline": 0.0
+  }
+}

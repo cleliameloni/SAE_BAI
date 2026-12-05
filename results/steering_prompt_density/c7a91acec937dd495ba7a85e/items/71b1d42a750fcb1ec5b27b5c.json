@@ -1,0 +1,15 @@
+{
+  "key": [
+    14148,
+    0.5
+  ],
+  "value": {
+    "feature": 14148,
+    "alpha": 0.5,
+    "feature_text": " the following problem: I have a bag of 100 marbles. I want to know how many marbles are red. I can't",
+    "random_text": " a number. When I add 10 to it, I get 100. What is the number? Additionally, I have a number",
+    "score_feature": 8.523638725280762,
+    "score_random": 8.341455459594727,
+    "score_baseline": 7.101513862609863
+  }
+}

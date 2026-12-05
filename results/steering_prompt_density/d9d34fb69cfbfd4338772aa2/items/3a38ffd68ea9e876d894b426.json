@@ -1,0 +1,15 @@
+{
+  "key": [
+    24623,
+    0.5
+  ],
+  "value": {
+    "feature": 24623,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to the number, I get 15. What is the number?\n\nTo determine the number, we",
+    "random_text": " the following problem: Let $X$ be a topological space. Suppose that $X$ is Hausdorff and $X$ is locally",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

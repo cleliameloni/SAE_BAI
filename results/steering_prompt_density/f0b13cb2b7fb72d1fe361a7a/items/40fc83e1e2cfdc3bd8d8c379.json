@@ -1,0 +1,15 @@
+{
+  "key": [
+    19186,
+    0.5
+  ],
+  "value": {
+    "feature": 19186,
+    "alpha": 0.5,
+    "feature_text": " a number. When I divide it by 3, I get 198. What is the number?\n\nTo solve this, we need to find a number that, when divided by 3, gives 198. Let's call the number we are looking for \\( x \\). We can set up the equation \\( \\frac{x}{3} = 198 \\). Solving for \\( x \\), we get \\( x = 198 \\times 3",
+    "random_text": " a number. When I divide this number by 3, I get a number that is 1 greater than the number I get when I divide it by 4. What is the number I am thinking about?\n\nTo solve this problem, let's denote the unknown number as \\( x \\). According to the problem, when we divide \\( x \\) by 3, we get a number that is 1 greater than the number we get when we divide it by 4. This can be",
+    "score_feature": 0.0,
+    "score_random": 4.127870559692383,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    24950,
+    0.5
+  ],
+  "value": {
+    "feature": 24950,
+    "alpha": 0.5,
+    "feature_text": " a number. I will call it \\( A \\). I will call it a \"good number.\" If I choose a good number, I will call",
+    "random_text": " a number. If I add 1000 to the number, it becomes 10000. What is the number?\n\nTo",
+    "score_feature": 3.527388095855713,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

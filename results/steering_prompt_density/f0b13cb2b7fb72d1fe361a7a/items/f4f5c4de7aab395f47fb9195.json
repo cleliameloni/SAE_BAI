@@ -1,0 +1,15 @@
+{
+  "key": [
+    29736,
+    0.25
+  ],
+  "value": {
+    "feature": 29736,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, let's denote it as \\( x \\). According to the problem, if we add 1 to \\( x \\), we get 10. This can be written as the equation \\( x + 1 = 10 \\). To solve for \\( x \\), we subtract 1 from both sides of the equation: \\( x + 1 - ",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we can set up an equation. Let's call the number \\( x \\). According to the problem, if we add 10 to \\( x \\), we get 100. This can be written as:\n\\[ x + 10 = 100 \\]\nTo solve for \\( x \\), we subtract 10 from",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    13724,
+    0.5
+  ],
+  "value": {
+    "feature": 13724,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a continuous function. How can I prove that \\( f \\) is a continuous function? Additionally, I am considering the function \\( f: \\mathbb{R} \\to \\mathbb{R} \\) defined by \\( f(x) = x^2 \\). How can I prove that \\( f \\) is a continuous function? I am also thinking about",
+    "random_text": " the following problem: Given a set of points in the plane, find the minimum distance between any two points. I have a solution that involves calculating the distance between each pair of points and keeping track of the minimum distance. However, I am wondering if there is a more efficient solution that can handle larger sets of points. Can you help me with a solution that is better than the brute force approach? Yes, there is a more efficient solution that can handle larger sets of points. One such solution is",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

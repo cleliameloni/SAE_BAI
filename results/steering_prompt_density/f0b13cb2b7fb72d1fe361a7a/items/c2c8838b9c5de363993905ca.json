@@ -1,0 +1,15 @@
+{
+  "key": [
+    13972,
+    0.25
+  ],
+  "value": {
+    "feature": 13972,
+    "alpha": 0.25,
+    "feature_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a continuous function. Prove that \\( f \\) is bounded. I have tried to prove it by contradiction, assuming that \\( f \\) is unbounded. I also tried to prove it by using the definition of continuity. Can you help me with this?\n\nCertainly! To prove that \\( f \\) is bounded, we can use the definition of continuity. Since \\(",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we need to determine what number, when increased by 1, equals 10. This can be represented by the equation \\( x + 1 = 10 \\). To solve for \\( x \\), we subtract 1 from both sides of the equation: \\( x = 10 - 1 \\). Therefore, the number is 9.",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

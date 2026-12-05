@@ -1,0 +1,15 @@
+{
+  "key": [
+    11658,
+    0.5
+  ],
+  "value": {
+    "feature": 11658,
+    "alpha": 0.5,
+    "feature_text": " a number. When I add 100, I get 1000. How can I find out what number I have?\n\nTo",
+    "random_text": " a number. When I divide it by 3, I get a remainder of 1. When I divide it by 5, I get a",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

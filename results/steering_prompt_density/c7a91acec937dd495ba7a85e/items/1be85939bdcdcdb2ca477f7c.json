@@ -1,0 +1,15 @@
+{
+  "key": [
+    4356,
+    0.5
+  ],
+  "value": {
+    "feature": 4356,
+    "alpha": 0.5,
+    "feature_text": " a number. I multiply it by 2, then subtract 10, and finally add 10. The result is 20.",
+    "random_text": " using a 1000W solar panel to power a 1000W inverter to power a 1000W",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

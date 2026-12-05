@@ -1,0 +1,15 @@
+{
+  "key": [
+    26819,
+    0.5
+  ],
+  "value": {
+    "feature": 26819,
+    "alpha": 0.5,
+    "feature_text": " a number. It is a two-digit number. The number is divisible by 2. The number is divisible by 3. The number is divisible",
+    "random_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that \\(",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

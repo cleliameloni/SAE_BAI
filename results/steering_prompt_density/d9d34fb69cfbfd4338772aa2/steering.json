@@ -1,0 +1,902 @@
+[
+  {
+    "feature": 23327,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 16, the remainder is 11. What is the smallest number I could be thinking of?\n\n",
+    "random_text": " a number. When I divide it by 4, then subtract 7, and finally add 24, I get 25. What",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 23327,
+    "alpha": 0.5,
+    "feature_text": " the following problem: I have a set of data points that I want to plot on a graph, and I want to see that the data is not",
+    "random_text": " a number. When I divide it by 4, then subtract 7, and add 24, I get 25. What number",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 32030,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 32030,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "random_text": " a number. If I add 1 to it, I get 100. What is the number? Also, can you explain how to",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 8668,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 2, I get a remainder of 1. When I divide it by 3, I get a",
+    "random_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that \\(",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 8668,
+    "alpha": 0.5,
+    "feature_text": " a number. When I multiply it by 10, I get a number that is 1000 more than the number I get when",
+    "random_text": " the following problem: Let $f(x)$ be a function defined on the interval $[0, 1]$ such that $f(x) =",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 17810,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 17810,
+    "alpha": 0.5,
+    "feature_text": " the following question. Let's say I have a function that is a function of two variables, and I have a function of one variable, and I",
+    "random_text": " buying a new car. I have two options: a 1000-mile trip or a 1000-hour trip. Which one",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 2008,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 10, I get a remainder of 9. When I divide it by 9, I get",
+    "random_text": " a number. When I divide it by 4, I get a remainder of 3. When I divide it by 5, I get a",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 2008,
+    "alpha": 0.5,
+    "feature_text": " a career in the financial industry. What are some common job titles in this field, and how can I use my background in accounting to transition into a",
+    "random_text": " a number. When I divide it by 4, I get a remainder of 3. What is the number?\n\nTo find a number that leaves",
+    "score_feature": 7.302396774291992,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 21569,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 3 to it, I get 12. What is the number?\n\nTo find the number, we can set",
+    "random_text": " a number. If I add 10 to it, then subtract 10, and finally add 10 again, I get 1",
+    "score_feature": 4.978287696838379,
+    "score_random": 4.978287696838379,
+    "score_baseline": 4.978287696838379
+  },
+  {
+    "feature": 21569,
+    "alpha": 0.5,
+    "feature_text": " a number. If I increase it by 3, I get the same number. What is the number?\nTo find the number that when increased by",
+    "random_text": " a number. If I add 10 to it, subtract 10, add 10, subtract 10, and so on",
+    "score_feature": 4.978287696838379,
+    "score_random": 4.978287696838379,
+    "score_baseline": 4.978287696838379
+  },
+  {
+    "feature": 26819,
+    "alpha": 0.25,
+    "feature_text": " a number. When I subtract 1 from it, the result is 1. What is the number?\n\nTo find the number, we can set",
+    "random_text": " a number. When I multiply it by 2 and add 5, I get 11. What is the number?\n\nLet's denote the",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 26819,
+    "alpha": 0.5,
+    "feature_text": " a number. It is a two-digit number. The number is divisible by 2. The number is divisible by 3. The number is divisible",
+    "random_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that \\(",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 17316,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 1. What is the number?\n\nTo find the number, we need to solve",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number? Also, if I add 1 to",
+    "score_feature": 6.757663249969482,
+    "score_random": 6.757663249969482,
+    "score_baseline": 6.757663249969482
+  },
+  {
+    "feature": 17316,
+    "alpha": 0.5,
+    "feature_text": " a number. I think of a number that is 1000 more than 1000. What number am I thinking of?",
+    "random_text": " a number. If I add 10 to it, I get 15. If I subtract 10 from it, I get ",
+    "score_feature": 4.795553684234619,
+    "score_random": 5.164874076843262,
+    "score_baseline": 6.757663249969482
+  },
+  {
+    "feature": 12427,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we can set",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nLet's denote the number as \\( x",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 12427,
+    "alpha": 0.5,
+    "feature_text": " the following problem: I have a set of points in 3D space, and I want to find the closest point to a given point. I",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 9225,
+    "alpha": 0.25,
+    "feature_text": " using a 1000W inverter to power a 1000W LED light. I have a 12V battery",
+    "random_text": " a number. When I divide it by 4, I get a remainder of 3. When I divide it by 3, I get a",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 9225,
+    "alpha": 0.5,
+    "feature_text": " using a 100000000000000000000000000",
+    "random_text": " the following question: If I have a function \\( f(x) \\) that is not differentiable at \\( x = 0 \\), can I",
+    "score_feature": 0.0,
+    "score_random": 3.34468412399292,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 4492,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 4, I get a remainder of 3. When I divide it by 5, I get a",
+    "random_text": " a number. When I divide it by 4, I get a remainder of 3. When I divide it by 5, I get a",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 4492,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that \\(",
+    "random_text": " the following question: If I have a set of points in the plane, how can I find the convex hull? Could you explain the process in detail",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 4704,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 10. What is the number? Can you explain how you arrived at this",
+    "random_text": " a number. If I add 10 to it, the result is 100. What is the number?\n\nTo find the number,",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 4704,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let \\( f \\) be a function defined on the interval \\([0,1]\\) and let \\( g \\) be",
+    "random_text": " a number. It is a two-digit number. The sum of its digits is 10. The number is divisible by 5. What is",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 27507,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "random_text": " a number. When I divide it by 4, I get a remainder of 3. When I divide it by 5, I get a",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 27507,
+    "alpha": 0.5,
+    "feature_text": " a number that is 100 more than 100. What is the number?\n\nThe number is 100 + 1",
+    "random_text": " the following problem: Let \\( f \\) be a continuous function on \\([0,1]\\) and \\( f(0) = 0",
+    "score_feature": 0.0,
+    "score_random": 19.021820068359375,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 5757,
+    "alpha": 0.25,
+    "feature_text": " buying a new car. I have a few questions about the financing options. First, what is the interest rate for the financing? Second, how long",
+    "random_text": " a number. When I divide it by 4, I get a number that is 4 less than the original number. What is the original number",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 5757,
+    "alpha": 0.5,
+    "feature_text": " buying a house. What are the key factors I should consider, and how can I ensure I make the right decisions?\n\nWhen considering buying a house,",
+    "random_text": " a number. When I divide it by 10, I get a number with 10 digits. What number am I thinking of? Can",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 4410,
+    "alpha": 0.25,
+    "feature_text": " of a number. If I multiply it by 3 and then add 1, I get 10. What is the number?\n\nTo find",
+    "random_text": " a number. When I add 1 to it, I get 10. What is the number?\n\nTo find the number, we can set",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 4410,
+    "alpha": 0.5,
+    "feature_text": " of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of",
+    "random_text": " the following problem: Given a set of points in the plane, find the convex hull of the set. I have a solution that works, but I",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 19176,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 16, I get a quotient of 25 and a remainder of 11. What is",
+    "random_text": " a number. When I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 19176,
+    "alpha": 0.5,
+    "feature_text": " a number. He is greater than 10 and less than 20. What could he be?\n\nTo determine who your number is, we",
+    "random_text": " the following question: If \\( f \\) is a function, is it true that \\( f \\circ f \\circ f \\circ f \\circ",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 18144,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 10. What is the number? Also, can you explain how to solve",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 18144,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 2 to it, I get a number that is 1 less than 10. What is the number?",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number? Also, what is the number",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 30870,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "random_text": " a number. If I add 10 to it and then subtract 10, I get 10. What is the number?\n\nLet",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 30870,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let \\( f \\) be a function such that \\( \\int_0^1 f(x) \\, dx = 1",
+    "random_text": " a number. If I add 100 to it and subtract 100, I get 100. If I add ",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 21839,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 4, I get a number that is 1 less than when I divide it by 5. What",
+    "random_text": " a number. If I add 10 to it, I get 15. What is the number?\n\nTo find the number, we can",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 21839,
+    "alpha": 0.5,
+    "feature_text": " a number. I am thinking about a number. I am thinking about a number. I am thinking about a number. I am thinking about a number",
+    "random_text": " a number. If I add 1 to it, I get a number that is 1 more than 1. What number am I thinking of",
+    "score_feature": 0.0,
+    "score_random": 4.027233600616455,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 25039,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get the same result as if I subtract 1 from it. What number am I thinking",
+    "random_text": " a number. If I add 2 to it, I get 10. What is the number?\n\nTo find the number, we can set",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 25039,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 1 to it, I get the same number as I get if I subtract 1 from it. What number am",
+    "random_text": " the following problem: Let \\( f \\) be a continuous function on \\([0,1]\\) and \\( f(0) = 0",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 24623,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 4, I get a remainder of 3. When I divide it by 5, I get a",
+    "random_text": " a number. If I add 2 to it, multiply the result by 2, subtract 2, and then divide by 2, I",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 24623,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to the number, I get 15. What is the number?\n\nTo determine the number, we",
+    "random_text": " the following problem: Let $X$ be a topological space. Suppose that $X$ is Hausdorff and $X$ is locally",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 27259,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 27259,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let \\( f \\) be a function defined on the interval \\([0,1]\\) and continuous on \\([0,",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number? Also, if the number is",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 6304,
+    "alpha": 0.25,
+    "feature_text": " buying a house in the UK. Can you provide me with information on the average cost of a house, the typical size of a family, the number",
+    "random_text": " a number. If I add 3 to it, I get 10. What is the number?\n\nTo find the number, we can set",
+    "score_feature": 13.654329299926758,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 6304,
+    "alpha": 0.5,
+    "feature_text": " moving to the UK. Can you help us with the visa process? Additionally, I have a few other questions about travel and accommodations. We are staying",
+    "random_text": " a number. When I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "score_feature": 20.51870346069336,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 18925,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 15. What is the number?\n\nTo find the number, we need",
+    "random_text": " a number. When I divide it by 4, I get a number that is 2 less than 3 times my number. What is the",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 18925,
+    "alpha": 0.5,
+    "feature_text": " a number. It is a two-digit number. The first digit is 3 times the second digit. The number is 12. What is",
+    "random_text": " a number. When I divide it by 4, I get 12. What is the number?\n\nTo find the number, we need to",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 8184,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 10. What is the number? Also, I have a number. If",
+    "random_text": " a number. If I add 10 to it, the result is 100. What is the number?\n\nTo find the number,",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 8184,
+    "alpha": 0.5,
+    "feature_text": " the following question: \"Is it possible to have a person who is a sinner and yet a friend of God?\" Can you help me understand this",
+    "random_text": " a number. If I add 10 to it, the result is 100. What is the number?\n\nTo find the number,",
+    "score_feature": 26.91517448425293,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 12653,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number? Additionally, if I subtract ",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we can set",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 12653,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 2 to it, I get 10. What is the number? Additionally, can you explain how to solve",
+    "random_text": " a number. If I add 1 to it, I get a number that is divisible by 11. If I subtract 1 from it",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 13093,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 15. What is the number?\n\nTo find the number, we need",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nLet's denote the number as \\( x",
+    "score_feature": 2.4857215881347656,
+    "score_random": 2.4857215881347656,
+    "score_baseline": 2.4857215881347656
+  },
+  {
+    "feature": 13093,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let $f: \\mathbb{R} \\to \\mathbb{R}$ be a function such that $f(x",
+    "random_text": " a number. If I add 1 to it, I get the number 1. What is the number I am thinking about?\n\nLet's denote",
+    "score_feature": 2.912341594696045,
+    "score_random": 2.4857215881347656,
+    "score_baseline": 2.4857215881347656
+  },
+  {
+    "feature": 11843,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 15. What is the number?\n\nTo find the number, we need",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 11843,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to it, I get 15. What is the number?\n\nTo find the number, we need",
+    "random_text": " a number. When I divide it by 5, I get a number that is 2 less than the number I get when I divide it by",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 608,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we need to",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 608,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 1 to it, I get 1. What is the number?\n\nTo find the number, we can set up",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 26336,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 100 to it, I get 143. What is the number?\n\nTo find the number,",
+    "random_text": " a number. When I divide it by 2, I get a number that is 10 times smaller than the number I get when I divide",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 26336,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 100 to it, I get 100 more than the number of zeros in the digits of ",
+    "random_text": " a number. When I add 1 to it, I get 10. What is the number?\n\nTo find the number, we need to",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 24528,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to this number, I get 100. What is the number?\n\nTo find the number,",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number? Additionally, I have a few more questions",
+    "score_feature": 3.886259078979492,
+    "score_random": 3.9935836791992188,
+    "score_baseline": 3.9935836791992188
+  },
+  {
+    "feature": 24528,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to this number, the result is 15. What is the number? Additionally, I have a",
+    "random_text": " the following problem: Given a set of points in the plane, how can I find the convex hull of these points? I have tried to use the",
+    "score_feature": 3.46710205078125,
+    "score_random": 0.0,
+    "score_baseline": 3.9935836791992188
+  },
+  {
+    "feature": 19937,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, the result is 100. What is the number?\n\nTo find the number,",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 2.8384509086608887,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 19937,
+    "alpha": 0.5,
+    "feature_text": " a number. If we multiply it by 3 and then subtract 10, the result is 10. How can we find the number",
+    "random_text": " a number. If I add 10 to it, the result is 100. What is the number? Additionally, can you explain",
+    "score_feature": 10.884740829467773,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 20479,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we can set",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 20479,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 100 to it, the result is 1000. What is the number?\n\nTo find the",
+    "random_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a continuous function. How",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 29639,
+    "alpha": 0.25,
+    "feature_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that \\(",
+    "random_text": " a number. When I divide it by 4, the remainder is 3. When I divide it by 5, the remainder is 4",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 29639,
+    "alpha": 0.5,
+    "feature_text": " the following problem: I have a set of points in 3D space, and I want to find the closest point to each point. I want",
+    "random_text": " the following problem: Given a set of points in a 2D plane, how can I find the largest circle that can be inscribed in a",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 16707,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "random_text": " a number. If I add 1 to it, I get a number that is 10 times the original number. What is the original number",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 16707,
+    "alpha": 0.5,
+    "feature_text": " a number. If I multiply it by 3, add 10, and then divide the result by 2, I get 10",
+    "random_text": " the following problem: I have a set of points in the plane, and I want to find a set of points that are as close to the original",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 422,
+    "alpha": 0.25,
+    "feature_text": " the following problem: Let \\( f \\) be a function defined on the interval \\([0,1]\\) of a real number. How can",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 422,
+    "alpha": 0.5,
+    "feature_text": " the following question: \"What is the best way to learn a language for a child?\" for a 10-year-old child. What is the",
+    "random_text": " a number. If I add 10 to it, I get 100. If I subtract 10 from it, I get",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 26851,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, let's denote",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we need to",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 26851,
+    "alpha": 0.5,
+    "feature_text": " the following problem: I have a set of points in 3D space, and I want to calculate the distance between each pair of points. How",
+    "random_text": " a number. If I add 2 to it, I get 10. What is the number?\n\nTo find the number, we need to",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 20721,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, let's denote",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 20721,
+    "alpha": 0.5,
+    "feature_text": " the history of the first time I saw a movie that I remember clearly. I think it was the 1950s, but I can",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number? Also, can you explain how you arrived",
+    "score_feature": 18.646875381469727,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 14305,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to the number and then multiply by 3, I get 12. What is the number?\n\nLet",
+    "random_text": " a number. If I add 10 to it, the result is 100. What is the number? Additionally, I have several",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 14305,
+    "alpha": 0.5,
+    "feature_text": " the following question: Is the following statement true or false? \"The sum of the angles of a triangle is 180 degrees\" in the",
+    "random_text": " a number. If I add 10 to it, the result is 10. What is the number? Additionally, I have several other",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 26652,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 16, the remainder is 13. When I divide it by 17, the remainder",
+    "random_text": " a number. If I add 1 to it, the result is 10. What is the number?\n\nTo find the number, we can",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 26652,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that \\(",
+    "random_text": " a number. If I add 1 to it, it becomes a perfect square. If I subtract 1, it also becomes a perfect square.",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 18111,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, the result is 10. What is the number?\n\nTo find the number, we can",
+    "random_text": " a number. When I multiply it by 5 and add 2, I get 17. What is the number?\n\nLet's denote the",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 18111,
+    "alpha": 0.5,
+    "feature_text": " buy a new car. I have two options: a new car with a 100,000 miles on it, or a used",
+    "random_text": " the following problem: Let \\( x \\) be a real number such that \\( x^2 = 2 \\). How can I prove that \\(",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 24645,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "random_text": " a number. When I divide it by 10, I get a number that is 10 times smaller than the original number. What is",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 24645,
+    "alpha": 0.5,
+    "feature_text": " a number. When I multiply it by 5 and then subtract 10, the result is 20. How can I find the number",
+    "random_text": " the following question. Let $X$ be a topological space. Is it true that if $X$ is a Hausdorff space,",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 7609,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 3 to it and then multiply the result by 5, I get 40. What is the number?\n\n",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we can set",
+    "score_feature": 3.545125961303711,
+    "score_random": 3.545125961303711,
+    "score_baseline": 3.545125961303711
+  },
+  {
+    "feature": 7609,
+    "alpha": 0.5,
+    "feature_text": " a number. If I multiply it by 3 and then add 9, I get 15. What is my number?\n\nTo find the",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number? Can you explain how to find the number",
+    "score_feature": 0.0,
+    "score_random": 3.545125961303711,
+    "score_baseline": 3.545125961303711
+  },
+  {
+    "feature": 7193,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "random_text": " a number. When I multiply it by 3 and add 1, I get 10. What is the number?\n\nTo find the number",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 7193,
+    "alpha": 0.5,
+    "feature_text": " a number. If I increase it by 3, I get 5 times larger than if I decreased it by 3. How much does this",
+    "random_text": " a number. When I multiply it by 3 and add 5, I get 14. What is the number I am thinking of?\n\n",
+    "score_feature": 4.564661026000977,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 32608,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "random_text": " a number. When I add 2 to it, the result is 10. What is the number?\n\nTo find the number, we can",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 32608,
+    "alpha": 0.5,
+    "feature_text": " a number. I multiply it by 10, then subtract 100, and finally add 10. What is the number if",
+    "random_text": " a number. When I multiply it by 7, the result is 14. What is the number?\n\nTo find the number, we can",
+    "score_feature": 0.0,
+    "score_random": 4.762105464935303,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 26725,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, multiply the result by 3, subtract 2, and then divide by 4, I",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we can set",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 26725,
+    "alpha": 0.5,
+    "feature_text": " the following problem: I have a set of 10000000000000000000",
+    "random_text": " buying a house. What factors should I consider, and how can I make an informed decision? Additionally, what are the key considerations for buying a house",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 30059,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number? Additionally, I have a few",
+    "random_text": " a number. If I add 1 to it, multiply the result by 3, subtract 2, and then divide by 2, I",
+    "score_feature": 0.0,
+    "score_random": 5.166587829589844,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 30059,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function that is continuous",
+    "random_text": " a number. If I add 3 to it, multiply the result by 3, subtract 2, and then divide by 2, the",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 9661,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 15. What is the number?\n\nTo find the number, we can",
+    "random_text": " a number. When I divide it by 4, the remainder is 3. When I divide it by 5, the remainder is 4",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 9661,
+    "alpha": 0.5,
+    "feature_text": " using a 1000W solar panel to charge a 12V 100Ah battery. How can I calculate the amount",
+    "random_text": " a number. When I divide it by 2, 3, 4, 5, and 6, the remainders are 1",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 590,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 6, the remainder is 5. When I divide it by 7, the remainder is 6",
+    "random_text": " a number. When I divide it by 4, I get a remainder of 3. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 590,
+    "alpha": 0.5,
+    "feature_text": " a number. The number is a multiple of 10, and the number is less than 100. The number is also a multiple",
+    "random_text": " a number. When I multiply it by 10, I get a number that is 1000 more than the number I get when",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 7657,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  },
+  {
+    "feature": 7657,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "random_text": " a number. When I multiply it by 10, I get a number that is 1000 more than the number I thought of",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+]

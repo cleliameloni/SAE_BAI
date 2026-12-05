@@ -1,0 +1,15 @@
+{
+  "key": [
+    1062,
+    0.25
+  ],
+  "value": {
+    "feature": 1062,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we can set up the equation \\( x + 1 = 10 \\). Solving for \\( x \\), we subtract 1 from both sides: \\( x = 10 - 1 \\). Therefore, the number is 9.\n\nI am thinking about a number. If I add 1 to it, I get 11. What",
+    "random_text": " a number. When I divide it by 5, I get a remainder of 4. When I divide it by 7, I get a remainder of 6. What is the smallest number that satisfies these conditions?\n\nTo solve this problem, we need to find a number \\( x \\) that satisfies the following system of congruences:\n\\[ x \\equiv 4 \\pmod{5} \\]\n\\[ x \\equiv 6 \\pmod{7} \\]\n\nWe can",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

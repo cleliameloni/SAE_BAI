@@ -1,0 +1,15 @@
+{
+  "key": [
+    9446,
+    0.25
+  ],
+  "value": {
+    "feature": 9446,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, multiply the result by 3, subtract 5, and then divide by 2,",
+    "random_text": " buying a house in the UK. What are the key factors I should consider, and how can I ensure I make the right decision?\n\nWhen considering buying",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

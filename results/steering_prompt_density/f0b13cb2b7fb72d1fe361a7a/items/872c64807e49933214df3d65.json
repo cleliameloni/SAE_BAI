@@ -1,0 +1,15 @@
+{
+  "key": [
+    4978,
+    0.5
+  ],
+  "value": {
+    "feature": 4978,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 3 to it, the result is 12. What is the number? Additionally, if I subtract 3 from the number, the result is 9. What is the number? Finally, if I add 3 to the number, the result is 12, and if I subtract 3 from the number, the result is 9. What is the number? Lastly, if I add 3 to the number, the result is 1",
+    "random_text": " buying a house in the UK. I have a mortgage with a 10-year term, and I have been paying for 5 years. I have a 10-year term left, but I have been paying for 5 years. Should I pay off the mortgage, and what factors should I consider? Additionally, I have a 10-year term left, but I have been paying for 5 years. Should I pay off the mortgage, and what factors should I consider? I",
+    "score_feature": 0.0,
+    "score_random": 5.066733360290527,
+    "score_baseline": 0.0
+  }
+}

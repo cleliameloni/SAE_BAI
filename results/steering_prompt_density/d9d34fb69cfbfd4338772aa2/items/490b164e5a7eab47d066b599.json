@@ -1,0 +1,15 @@
+{
+  "key": [
+    7609,
+    0.5
+  ],
+  "value": {
+    "feature": 7609,
+    "alpha": 0.5,
+    "feature_text": " a number. If I multiply it by 3 and then add 9, I get 15. What is my number?\n\nTo find the",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number? Can you explain how to find the number",
+    "score_feature": 0.0,
+    "score_random": 3.545125961303711,
+    "score_baseline": 3.545125961303711
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    31542,
+    0.5
+  ],
+  "value": {
+    "feature": 31542,
+    "alpha": 0.5,
+    "feature_text": " a number. I multiply it by 2 and add 5, and then I get 14. What is the number? Additionally, I have a few more questions. I have 12 apples, and I have 3 times as many as my brother. How many apples does my brother have? Also, I have 12 apples, and I have 3 times as many as my sister. How many apples does my sister have? Furthermore, I have 12 apples",
+    "random_text": " a number. If I add 100 to it and then divide the result by 9, and then divide the result by 4, and finally divide the result by 2, I get 1. What is the number I am thinking of?\n\nTo solve this problem, let's break it down step by step. First, we need to find the value of \\( x \\) when it is divided by 2, then by 4, and finally by 9. The",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

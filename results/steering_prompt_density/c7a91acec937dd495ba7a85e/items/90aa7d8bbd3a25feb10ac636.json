@@ -1,0 +1,15 @@
+{
+  "key": [
+    15640,
+    0.5
+  ],
+  "value": {
+    "feature": 15640,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to it and then subtract 5, the result is 15. What is the original number?",
+    "random_text": " buying a house in the future. What are the key factors I should consider, and what are the potential risks and benefits of buying a house in the",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

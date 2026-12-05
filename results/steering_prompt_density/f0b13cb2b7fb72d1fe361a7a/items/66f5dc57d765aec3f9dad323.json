@@ -1,0 +1,15 @@
+{
+  "key": [
+    26954,
+    0.25
+  ],
+  "value": {
+    "feature": 26954,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 10. How can I find the number?\n\nTo find the number, you can set up the equation \\( x + 1 = 10 \\). To solve for \\( x \\), subtract 1 from both sides of the equation: \\( x = 10 - 1 \\). Therefore, \\( x = 9 \\). So, the number you are thinking of is 9.\n\nI am thinking of a",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number? Also, can you explain how you arrived at this answer?\n\nTo find the number, we need to reverse the operation. Since adding 10 to the number gives 100, we subtract 10 from 100. Therefore, the number is \\( 100 - 10 = 90 \\). This means that if you add ",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

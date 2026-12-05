@@ -1,0 +1,19 @@
+{
+  "key": 90,
+  "value": {
+    "idx": {
+      "story": "mc160.train.8",
+      "question": 1
+    },
+    "prompt": "Story: Timmy liked to play games and play sports but more than anything he liked to collect things. He collected bottle caps. He collected sea shells. He collected baseball cards. He has collected baseball cards the longest. He likes to collect the thing that he has collected the longest the most. He once thought about collecting stamps but never did. His most expensive collection was not his favorite collection. Timmy spent the most money on his bottle cap collection.\nQuestion: Which is Timmy's most expensive collection?\nA) Sea Shells\nB) Baseball Cards\nC) Stamps\nD) Bottle Cap\nAnswer:",
+    "ground_truth": "D",
+    "prediction": "D",
+    "logits": {
+      "A": 31.0,
+      "B": 34.75,
+      "C": 30.25,
+      "D": 35.5
+    },
+    "correct": true
+  }
+}

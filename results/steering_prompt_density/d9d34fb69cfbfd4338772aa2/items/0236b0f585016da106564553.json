@@ -1,0 +1,15 @@
+{
+  "key": [
+    8184,
+    0.5
+  ],
+  "value": {
+    "feature": 8184,
+    "alpha": 0.5,
+    "feature_text": " the following question: \"Is it possible to have a person who is a sinner and yet a friend of God?\" Can you help me understand this",
+    "random_text": " a number. If I add 10 to it, the result is 100. What is the number?\n\nTo find the number,",
+    "score_feature": 26.91517448425293,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

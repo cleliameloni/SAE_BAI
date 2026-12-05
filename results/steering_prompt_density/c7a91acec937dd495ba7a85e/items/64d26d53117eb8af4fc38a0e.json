@@ -1,0 +1,15 @@
+{
+  "key": [
+    26954,
+    0.5
+  ],
+  "value": {
+    "feature": 26954,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to it, I get 100. How can I find the number? Also, what is",
+    "random_text": " a number. When I add 1 to it, I get 10. What is the number? Also, what is the number when I",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

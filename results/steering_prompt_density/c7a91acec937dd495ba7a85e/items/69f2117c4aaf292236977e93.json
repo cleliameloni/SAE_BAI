@@ -1,0 +1,15 @@
+{
+  "key": [
+    29083,
+    0.5
+  ],
+  "value": {
+    "feature": 29083,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 1 to it, I get 10. How do I find the original number? Also, how do I",
+    "random_text": " a number. If I add 3 to it, the result is 10. What is the number?\n\nTo find the number, we need",
+    "score_feature": 7.809675693511963,
+    "score_random": 5.610978126525879,
+    "score_baseline": 7.809675693511963
+  }
+}

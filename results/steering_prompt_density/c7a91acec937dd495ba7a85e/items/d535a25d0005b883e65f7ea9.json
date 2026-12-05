@@ -1,0 +1,15 @@
+{
+  "key": [
+    2449,
+    0.5
+  ],
+  "value": {
+    "feature": 2449,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let $f$ be a function that is defined on the set of all positive integers. The function $f$ is defined as",
+    "random_text": " a number. If I add 2 to it and then multiply the result by 2, I get 10. How can I find the",
+    "score_feature": 6.174835681915283,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

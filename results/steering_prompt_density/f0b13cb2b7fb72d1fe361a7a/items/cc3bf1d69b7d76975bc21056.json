@@ -1,0 +1,15 @@
+{
+  "key": [
+    7912,
+    0.25
+  ],
+  "value": {
+    "feature": 7912,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nLet's solve this step by step. If you add 1 to the number and get 10, then the number must be 9 because \\( 9 + 1 = 10 \\).\n\nI am thinking about a number. If I add 1 to it, I get 10. What is the number?\n\nLet's solve this step by step. If you",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number? Also, I am thinking about a number. If I subtract 10 from it, I get 100. What is the number? Additionally, I am thinking about a number. If I multiply it by 10, I get 100. What is the number? Furthermore, I am thinking about a number. If I divide it by 1",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

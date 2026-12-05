@@ -1,0 +1,15 @@
+{
+  "key": [
+    14148,
+    0.5
+  ],
+  "value": {
+    "feature": 14148,
+    "alpha": 0.5,
+    "feature_text": " the following problem: I have a bag of 100 marbles. I want to know how many marbles are red. I can't count them all, so I count 25 red marbles. How many marbles are red? How many marbles are not red? How many marbles are not red? How many marbles are not red? How many marbles are not red? How many marbles are not red? How many marbles are not red? How",
+    "random_text": " a number. When I add 10 to it, I get 100. What is the number? Additionally, I have a number that is 100 more than 100. Can you help me find it? Also, I have a number that is 100 less than 100. Can you help me find it? Furthermore, I have a number that is 100 more than 100. Can you help me find",
+    "score_feature": 13.950420379638672,
+    "score_random": 13.328207015991211,
+    "score_baseline": 12.237425804138184
+  }
+}

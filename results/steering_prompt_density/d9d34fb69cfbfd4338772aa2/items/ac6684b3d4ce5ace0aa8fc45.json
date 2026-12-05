@@ -1,0 +1,15 @@
+{
+  "key": [
+    29639,
+    0.25
+  ],
+  "value": {
+    "feature": 29639,
+    "alpha": 0.25,
+    "feature_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that \\(",
+    "random_text": " a number. When I divide it by 4, the remainder is 3. When I divide it by 5, the remainder is 4",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

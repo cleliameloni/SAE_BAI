@@ -1,0 +1,15 @@
+{
+  "key": [
+    4374,
+    0.5
+  ],
+  "value": {
+    "feature": 4374,
+    "alpha": 0.5,
+    "feature_text": " a number. It is a two-digit number. The number is a multiple of 11. The number is a multiple of 13. The number is a multiple of 17. The number is a multiple of 19. The number is a multiple of 23. The number is a multiple of 29. The number is a multiple of 31. The number is a multiple of 37. The number is a multiple of 41.",
+    "random_text": " a number. It is a two-digit number. It is an even number. It is divisible by 4. It is a perfect square. It is a palindrome. What is the number?\n\nLet's break down the clues step by step. First, the number is a two-digit number, so it must be between 10 and 99. Next, it is an even number, so the last digit must be 0, 2, 4, 6, or ",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

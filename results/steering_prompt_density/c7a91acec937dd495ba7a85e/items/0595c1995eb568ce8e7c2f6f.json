@@ -1,0 +1,15 @@
+{
+  "key": [
+    12050,
+    0.25
+  ],
+  "value": {
+    "feature": 12050,
+    "alpha": 0.25,
+    "feature_text": " buying a house. I have a mortgage of $100,000, and I have $10,000 in savings",
+    "random_text": " a number. When I divide it by 2, I get a number that is 2 less than 10. What is the number?\n\n",
+    "score_feature": 4.245444297790527,
+    "score_random": 4.2387800216674805,
+    "score_baseline": 0.0
+  }
+}

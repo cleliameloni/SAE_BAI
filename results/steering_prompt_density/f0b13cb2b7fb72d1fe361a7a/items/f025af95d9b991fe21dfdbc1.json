@@ -1,0 +1,15 @@
+{
+  "key": [
+    13365,
+    0.25
+  ],
+  "value": {
+    "feature": 13365,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 1. How can I find this number?\n\nTo find the number, let's denote it as \\( x \\). According to the problem, adding 1 to \\( x \\) gives us 1. This can be written as the equation \\( x + 1 = 1 \\). To solve for \\( x \\), we need to isolate \\( x \\) on one side of the equation. We do this by subtracting",
+    "random_text": " a number. When I divide it by 4, I get a remainder of 3. When I divide it by 3, I get a remainder of 2. What is the smallest number that satisfies these conditions?\n\nTo find the smallest number that satisfies these conditions, we need to solve the system of congruences:\n\\[ x \\equiv 3 \\pmod{4} \\]\n\\[ x \\equiv 2 \\pmod{3} \\]\n\nLet's start by expressing the",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "runs": [
+    {
+      "prompt": "I am thinking about",
+      "alpha": 0,
+      "text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we can set",
+      "score": 18.170576095581055
+    },
+    {
+      "prompt": "I am thinking about",
+      "alpha": 0.25,
+      "text": " Buying A Car. I am 21 years Old. I Have A Job. I Have A Car. I Have A Car Insurance. I Have",
+      "score": 47.72080993652344
+    },
+    {
+      "prompt": "I am thinking about",
+      "alpha": 0.5,
+      "text": " Buying a 100% Owned Business. What are the advantages and Disadvantages of this type of Business? I am thinking About Buying A",
+      "score": 53.86879348754883
+    },
+    {
+      "prompt": "I am thinking about",
+      "alpha": 1,
+      "text": " buying a house. I am a person who who wants to buy a house. I am a person who who to buy. I want to buy.",
+      "score": 18.792301177978516
+    },
+    {
+      "prompt": "I am thinking about",
+      "alpha": 2,
+      "text": " in.,,,,,,,,,,,,,,,,,,,.,.,.....",
+      "score": 0.0
+    },
+    {
+      "prompt": "The topic of this text is",
+      "alpha": 0,
+      "text": " the relationship between the United States and the Soviet Union during the Cold War. The text discusses the origins of the Cold War, the ideological differences between the",
+      "score": 36.02737808227539
+    },
+    {
+      "prompt": "The topic of this text is",
+      "alpha": 0.25,
+      "text": ": The Role of the Media in The American Dream\nThe Role of The Media In The American Dream\nThe media is a Powerful Force In The American",
+      "score": 58.47096252441406
+    },
+    {
+      "prompt": "The topic of this text is",
+      "alpha": 0.5,
+      "text": ": \"The Role of the Internet in the 21st Century.\" The Internet is a global network of computers that allows people to communicate and Share",
+      "score": 54.60015869140625
+    },
+    {
+      "prompt": "The topic of this text is",
+      "alpha": 1,
+      "text": ": \" A, B, C, D, E, F, G, H, I, J, K, M, M, M,",
+      "score": 28.566179275512695
+    },
+    {
+      "prompt": "The topic of this text is",
+      "alpha": 2,
+      "text": ": in, in, in, in,,,,,,,,,.,...........",
+      "score": 0.0
+    },
+    {
+      "prompt": "In one word:",
+      "alpha": 0,
+      "text": " \"The most important thing in life is to be happy.\" This is the motto of the 100-year-old company, which has been in",
+      "score": 23.591781616210938
+    },
+    {
+      "prompt": "In one word:",
+      "alpha": 0.25,
+      "text": " What is the Most Important Thing in Your Life?\nIn one Word: What Is The Most Important Thing In Your Life?\nWhat is the Most Important Thing",
+      "score": 51.46721267700195
+    },
+    {
+      "prompt": "In one word:",
+      "alpha": 0.5,
+      "text": " What is the word that Describes a person who is Alike to Another Person?\nThe Word That Describes A Person Who Is Alike To Another",
+      "score": 54.21621322631836
+    },
+    {
+      "prompt": "In one word:",
+      "alpha": 1,
+      "text": " 1, 2, 3, 4, 5, 6, 7, 8, 9, 10",
+      "score": 4.190199375152588
+    },
+    {
+      "prompt": "In one word:",
+      "alpha": 2,
+      "text": ",,,,,,,,,,,,,,,,,,,.,.,.,.....",
+      "score": 0.0
+    }
+  ],
+  "controls": {
+    "The Eiffel Tower is in Paris.": 32.18424606323242,
+    "the eiffel tower is in paris.": 0.0,
+    "My Name Is John And I Live In London.": 48.3360481262207,
+    "my name is john and i live in london.": 0.0,
+    "Buying A New Car Is Expensive.": 43.648414611816406,
+    "buying a new car is expensive.": 0.0
+  }
+}

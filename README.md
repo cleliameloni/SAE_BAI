@@ -1,155 +1,118 @@
-# SAE_BAI — Spiegare le feature di uno SAE con lo steering
+# SAE_BAI — Interpretare feature di uno Sparse Autoencoder con lo steering
 
-> **Per chi riprende il lavoro (e per ChatGPT):** questo README è il punto di partenza.
-> Contiene domanda di ricerca, setup verificato, risultati finora, il problema aperto
-> e i prossimi passi. Incollalo come contesto a inizio conversazione.
+Progetto Bio-Inspired AI · Clelia Meloni e Laura Bassi · Tutor: Sergio Lanza  
+Consegna del paper draft: 10 dicembre 2026 · Stato al 5 dicembre 2026
 
-**Consegna paper draft: 10/12/2026** · Tutor: Sergio Lanza · Team: Clelia Meloni, Laura Bassi
+## Domande di ricerca
 
----
+- **SQ1.** Possiamo adattare al testo lo steering usato per interpretare feature visive e ricavare ipotesi interpretabili usando il modello studiato?
+- **SQ2.** Le continuazioni generate spingendo una feature riattivano quella feature più delle continuazioni ottenute spingendo una direzione casuale di pari intensità?
 
-## 1. Domanda di ricerca
+Cunningham et al. mostrano come gli SAE possano scomporre le attivazioni di un modello linguistico in feature sparse e valutano l'interpretabilità con spiegazioni e predizioni di attivazione. Qwen-Scope fornisce gli SAE preaddestrati e documenta applicazioni di steering nei modelli Qwen. Ferrando et al. intervengono nella rappresentazione visiva di un modello multimodale e ne eliciano una descrizione a partire da un input visivo neutro. Qui adattiamo quel principio alla generazione testuale: usiamo un prompt breve, interveniamo nel residual stream dello stesso Qwen e rileggiamo le continuazioni con il modello senza intervento. La procedura non richiede un LLM esterno come giudice. La lettura umana delle continuazioni e i controlli mirati servono a formulare e verificare ipotesi sul significato. [Cunningham et al.][cunningham] · [Qwen-Scope][qwen] · [Ferrando et al.][ferrando]
 
-**Lo steering permette di spiegare, senza un LLM esterno, le feature di uno SAE che un LLM usa quando legge e risponde a domande su un testo?**
+## 1. Modello, SAE e verifica della ricostruzione
 
-- **SQ1 — Funziona sul testo?** Si può adattare il metodo di Ferrando et al. (2026), nato per le immagini, a un modello di linguaggio (prompt neutro, intensità α)?
-- **SQ2 — Le spiegazioni sono affidabili?** Il testo generato spingendo una feature è legato alla feature più di quello generato spingendo una direzione casuale?
-
-**Metodo in una riga:** si aggiunge la direzione di una feature dentro il modello (`h ← h + α · W_dec[:, f]`) mentre genera testo da un prompt neutro; il testo prodotto rivela cosa rappresenta la feature. Adattamento di Ferrando et al. (immagine bianca → prompt neutro "I am thinking about").
-
----
-
-## 2. Setup (verificato)
-
-| Cosa | Valore |
+| Componente | Configurazione |
 |---|---|
-| Modello | `Qwen/Qwen3-1.7B-Base` (28 layer, residual stream 2048) |
-| SAE | Qwen-Scope `Qwen/SAE-Res-Qwen3-1.7B-Base-W32K-L0_100` (32.768 feature, top-k 100) |
-| Layer usato | **14** (file `layer14.sae.pt`) |
-| Dataset | MCTest `mc160` (`sagnikrayc/mctest`), split **train** |
-| Runtime | Colab o Kaggle con GPU T4 |
+| Modello | `Qwen/Qwen3-1.7B-Base`, 28 layer, residual stream di 2.048 dimensioni |
+| SAE | `Qwen/SAE-Res-Qwen3-1.7B-Base-W32K-L0_100`, 32.768 feature, top-k 100, pesi FP32 |
+| Punto di lettura e intervento | Uscita del layer 14, `resid_post`, pesi `layer14.sae.pt` |
+| Run Windows | RTX 5050 Laptop GPU, Qwen BF16, PyTorch 2.11.0+cu128, Transformers 5.24.1 |
+| Colab osservato | Tesla T4, Qwen FP16 |
 
-**Convenzioni dello SAE** (lette dal codice ufficiale `app.py` di Qwen-Scope e verificate nel notebook 01):
-- lo SAE legge l'**uscita** del layer (`resid_post`) → in `transformers` è `hidden_states[LAYER + 1]` (l'indice 0 sono gli embedding)
-- encoder: `topk(relu(h @ W_enc + b_enc), 100)` — `W_enc` nel file è salvata trasposta
-- decoder: `acts @ W_dec.T + b_dec` — `W_dec` è [2048, 32768]: **ogni colonna è la direzione di una feature**
-- il **primo token** di ogni testo ha valori anomali → escluso dalle analisi
+L'encoder applica `topk(relu(h @ W_enc + b_enc), 100)` dopo aver trasposto `W_enc` al caricamento. Il decoder ricostruisce con `acts @ W_dec.T + b_dec`. Ogni colonna di `W_dec` è la direzione di una feature. La pipeline esclude il primo token di ciascun testo nelle misure sulle attivazioni.
 
-**Controllo di ricostruzione** (3 frasi, 38 token): L0 = 100, **FVU = 0.328**, coseno = 0.886.
-FVU sul layer 13 = 0.427, layer 14 = **0.328**, layer 15 = 0.435 → il minimo conferma la convenzione del layer.
+Su tre frasi e 38 token analizzati, il notebook 01 ha misurato L0 medio pari a 100 per tutti e tre i layer. Con lo stesso SAE, la FVU è 0,4266 al layer 13, **0,3283** al 14 e 0,4353 al 15. Il layer 14 ha anche la similarità coseno più alta, **0,8859**. Le norme delle colonne del decoder sono circa 1. Questo controllo locale sostiene la scelta dell'uscita del layer 14 per il protocollo. [Report Qwen-Scope][qwen] · [Pesi SAE][sae-model]
 
----
+## 2. MCTest, baseline e selezione delle feature
 
-## 3. Struttura del repository
+MCTest propone domande a scelta multipla su brevi storie. Usiamo `mc160`, split `train`, **200 esempi** mescolati con seed **42**. Il prompt contiene storia, domanda e quattro opzioni e termina con `Answer:`. La lettera corretta rimane separata. La baseline MCTest sceglie fra i logit dei quattro token di risposta con spazio iniziale. Il JSON Windows verificato riporta **186/200 (93%)**. Il README storico riportava **185/200 (92,5%)**. L'origine della differenza richiede un confronto domanda per domanda. Lo split `test` resta disponibile per eventuali verifiche separate. [Richardson, Burges e Renshaw][mctest]
 
-```
-src/sae.py                         funzioni riutilizzabili (vedi sotto)
-notebooks/01_setup.ipynb           caricamento modello + SAE, controlli, prime feature
-notebooks/02_data_baseline_clean.ipynb   MCTest, baseline, selezione feature, steering
-results/                           tutti i risultati salvati (json / pt / csv)
-```
+Il notebook 02 estrae le attivazioni positive nel top-100 su tutti i token analizzati e ricava due liste da 50 feature.
 
-**`src/sae.py`** — da importare in ogni notebook:
-| Funzione | Cosa fa |
+| Selezione | Criterio e motivazione |
 |---|---|
-| `load_model()` | carica Qwen3-1.7B-Base (GPU se c'è, altrimenti CPU) → `model, tok` |
-| `load_sae(layer, device)` | scarica lo SAE di un layer → dizionario con `W_enc, b_enc, W_dec, b_dec, layer` |
-| `sae_encode(sae, h)` / `sae_decode(sae, acts)` | encoder / decoder dello SAE |
-| `get_feature_acts(model, tok, sae, text)` | feature per ogni token di un testo → `(acts [n_token, 32768], tokens)` |
+| `answer` | Ordina per attivazione media sull'ultimo token. Esclude feature con densità globale superiore al 20%. Il contatore del notebook ha segnalato 11 esclusioni tra le feature attive almeno una volta in ultima posizione. Le prime 20 selezionate si attivano su quella posizione in tutti i 200 prompt. Ciò suggerisce sensibilità al formato del quiz e una possibile discrepanza con la valutazione su testo libero. |
+| `prompt_density` | Campiona 50 feature con densità compresa tra 0,5% e 5% sul prompt completo. Il criterio riduce la dipendenza dalla posizione finale e limita la scelta manuale. La densità da sola lascia aperta l'interpretazione semantica di ciascuna feature. |
 
-**File in `results/`:**
-| File | Contenuto |
+Le selezioni precedenti di Laura e Clelia erano diverse. Il nuovo `select_features` permuta tutti i 32.768 ID con seed CPU 0 e prende i primi 50 eleggibili. L'ordine di visita è stabile, mentre le differenze BF16/FP16 possono ancora cambiare l'eleggibilità vicino alle soglie. Su Windows sono stati recuperati 200 checkpoint compatibili e rigenerate le liste nella stessa estrazione `c45903ace5ae79b13823f6ac`. La lista aggiornata ha **0 ID in comune su 50** con lo sweep Windows storico a 30 token `d9d34fb69cfbfd4338772aa2`. La sovrapposizione con la nuova lista indipendente di Clelia resta da misurare.
+
+## 3. Protocollo di steering
+
+1. Si stima la norma media `r` del residual stream al layer 14 sulla frase di calibrazione. Su Windows vale **190,2592468**.
+2. Qwen genera da `I am thinking about` in modalità greedy. L'hook aggiunge `α × r × d / ||d||` all'uscita del layer 14. Per lo steering `d` è la colonna del decoder associata alla feature. Il controllo usa un vettore gaussiano generato su CPU con seed pari all'ID della feature e normalizzato allo stesso modo. La baseline di generazione usa α = 0 e condivide il limite di token del run.
+3. Qwen rilegge **la sola continuazione**, senza hook di steering. Lo score è il massimo dell'attivazione positiva della feature nel top-100 sui token analizzati. Uno score zero include il caso in cui la feature non entra mai nel top-100. Questo score misura la riattivazione secondo lo stesso SAE e non valuta direttamente la qualità di una spiegazione umana.
+4. Il pilota sulla feature 9501 ha usato tre prompt e α pari a 0, 0,25, 0,5, 1 e 2. Gli effetti a 0,25 e 0,5 hanno mantenuto testi più leggibili, mentre le intensità maggiori hanno degradato le continuazioni nel pilota. Lo sweep usa **α = 0,25 e 0,5** e confronta limiti di **30 e 100 nuovi token**.
+
+### Caso pilota 9501
+
+Le attivazioni osservate nella frase sulla Torre Eiffel suggerivano inizialmente una feature legata al monumento. Il pilota ha prodotto continuazioni con iniziali maiuscole e ha motivato una verifica su tre coppie di frasi con contenuto identico e capitalizzazione diversa. Le frasi con maiuscole hanno ottenuto score circa 32–48, mentre le versioni minuscole hanno ottenuto zero. Il caso sostiene un'ipotesi legata alla capitalizzazione e mostra come lo steering possa guidare la formulazione di un controllo testuale.
+
+## 4. Risultati degli sweep Windows
+
+Entrambi gli sweep usano le stesse 50 feature `prompt_density`, per 100 coppie feature–α ciascuno. I manifest coincidono salvo il limite di generazione. Il cambio di driver durante lo sweep a 100 token è documentato sotto.
+
+| Limite | α | Media steering | Media random | Media senza steering | Vince steering | Vince random | Pari a zero | Altri pari |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 30 | 0,25 | 1,159 | 1,001 | 1,157 | 5 | 3 | 41 | 1 |
+| 30 | 0,50 | 2,707 | 0,718 | 1,157 | 12 | 1 | 36 | 1 |
+| 100 | 0,25 | 1,499 | 1,358 | 1,798 | 6 | 5 | 38 | 1 |
+| 100 | 0,50 | 3,779 | 1,977 | 1,798 | 15 | 9 | 25 | 1 |
+
+I pareggi a zero diminuiscono, soprattutto a α = 0,5. A quella intensità aumentano sia le vittorie dello steering (12 → 15) sia quelle del random (1 → 9). Un testo più lungo offre più opportunità di osservare un valore massimo elevato in ciascuna condizione. Le medie descrivono questo campione e la metrica di riattivazione. La superiorità generale dello steering rispetto al random resta una domanda aperta.
+
+### Selezione riproducibile del caso esplorativo 25036
+
+Nel notebook 03 si leggono i due `steering.json` tramite `cfg.results`, si verificano i manifest e si appaiano le righe per `(feature, alpha)`. A α = 0,5 si filtrano le coppie con entrambi gli score a zero a 30 token e almeno uno positivo a 100. Le 11 coppie sono ordinate per `score_feature - score_random` a 100 token. Quattro favoriscono lo steering e sette il random. In tutte le 11, i testi salvati a 30 token sono prefissi dei corrispondenti testi a 100 per entrambe le condizioni.
+
+La 25036 è prima per divario nel sottogruppo. A 100 token ottiene **10,84 / 0 / 0** con steering, random e baseline rispettivamente. Il testo con steering parla di mutui e percentuali, quello casuale di quadrati perfetti. Il tema del mutuo è già presente a 30 token con score zero. La scelta è esplorativa, definita dopo aver osservato i risultati. Il prossimo controllo consiste nel localizzare il token di picco nella rilettura e usare il contesto per costruire esempi mirati che distinguano ipotesi su tema, percentuali e forma testuale. Il significato della feature resta aperto.
+
+## 5. Riprendere il lavoro su Windows o Colab
+
+| File | Funzione |
 |---|---|
-| `baseline_mctest.json` | 200 prompt MCTest, predizioni, logit A/B/C/D, accuratezza |
-| `answer_acts.pt` | feature sul token `Answer:` per i 200 prompt + densità di ogni feature su tutti i token |
-| `selected_features.json` | 50 feature scelte sul token `Answer:` |
-| `steering_test_9501.json` | steering della feature 9501 (3 prompt × 5 α) |
-| `steering_compare.json` | steering di 3 feature + direzione casuale |
-| `steering_50.json`, `steering_50_summary.csv` | steering delle 50 feature di `Answer:` + controllo casuale |
-| `selected_features_story.json` | 50 feature scelte a caso tra quelle attive sulle storie |
-| `steering_50_story.json` | **da produrre** (vedi §6) |
+| [01_setup_planb.ipynb](notebooks/01_setup_planb.ipynb) | Controlla ambiente, risorse, caricamento e ricostruzione. |
+| [02_data_baseline_planb.ipynb](notebooks/02_data_baseline_planb.ipynb) | Prepara MCTest, esegue baseline ed estrazione secondo i flag, rigenera le liste. |
+| [03_feature_steering_planb.ipynb](notebooks/03_feature_steering_planb.ipynb) | Apre una selezione, calibra lo steering, gestisce pilota, sweep e confronto esplorativo. |
+| [src/sae.py](src/sae.py) | Centralizza caricamento, cache, hook, encoder, scoring e salvataggi. |
 
----
+I notebook cercano `src/sae.py` nella radice del progetto. Avvia il kernel nel clone oppure imposta `SAE_PROJECT_ROOT` prima dell'import. Su Colab il valore predefinito è `/content/SAE_BAI`. `SAE_RESULTS_DIR` e `SAE_CACHE_DIR` permettono di scegliere percorsi diversi prima dell'import. La pipeline prova prima la cache e scarica se necessario quando `allow_download=True`. Il notebook 03 legge dal manifest le revisioni esatte del modello e del SAE. La precisione automatica può differire tra Windows e Colab.
 
-## 4. Risultati finora
+Per ripartire dalla selezione Windows con `EXPERIMENTS = ("prompt_density",)`, imposta `EXTRACTION_RUN = "c45903ace5ae79b13823f6ac"` nella prima cella di 03. Con entrambi i flag di esecuzione disattivati, la prima cella legge la configurazione e mostra il numero di feature. Per la sola analisi dei due `steering.json` bastano l'import, la configurazione e i file dei risultati. Le riletture per token richiedono anche Qwen e lo SAE caricati.
 
-**4.1 Baseline.** Su 200 domande del train (seed 42), Qwen3-1.7B-Base sceglie la lettera giusta **185/200 = 92.5%** (caso: 25%). Il modello capisce il compito.
-
-**4.2 Scelta di α.** Con prompt neutro "I am thinking about": α = 0.25–0.5 (in multipli della norma media del residual stream al layer 14) dà un effetto visibile con testo leggibile; α = 1 degrada il testo; α = 2 lo rompe.
-
-**4.3 Caso di studio: feature 9501** *(esempio esplicativo per il paper, non un risultato numerico)*
-- Guardando **una sola frase** ("The Eiffel Tower is ... in Paris.") la 9501 si accendeva su `E`, `el`, ` Tower` → sembrava "Torre Eiffel".
-- **Steering:** il modello scrive In Title Case ("Buying A Car", "The Great Gatsby"), non di Parigi.
-- **Verifica su coppie di frasi:**
-
-| Frase | 9501 (max) |
+| Artefatto | Percorso sotto `results/` |
 |---|---|
-| The Eiffel Tower is in Paris. | 32.1 |
-| the eiffel tower is in paris. | 0.0 |
-| My Name Is John And I Live In London. | 48.4 |
-| my name is john and i live in london. | 0.0 |
-| Buying A New Car Is Expensive. | 43.7 |
-| buying a new car is expensive. | 0.0 |
+| Selezione di riferimento Windows | `extraction/c45903ace5ae79b13823f6ac/` |
+| Baseline MCTest 186/200 | `baseline/5373d135038f44839998bb9d/baseline_mctest.json` |
+| Sweep Windows a 30 token | `steering_prompt_density/c7a91acec937dd495ba7a85e/` |
+| Sweep Windows a 100 token | `steering_prompt_density/f0b13cb2b7fb72d1fe361a7a/` |
 
-→ la 9501 codifica le **parole con la maiuscola**. Lo steering ha corretto un'interpretazione sbagliata basata su un solo esempio: è l'argomento principale a favore del metodo.
+Per condividere la selezione bastano `manifest.json` e `selected_features_prompt_density.json` nella cartella dell'estrazione. Per riprodurre le tabelle e leggere le continuazioni servono anche `manifest.json` e `steering.json` di entrambi gli sweep. Conservare i percorsi relativi e la versione del codice. `summary.json` e `summary.csv` riportano le medie e la percentuale di vittorie. I file `items/` permettono la ripresa locale ma non servono per leggere risultati già aggregati.
 
-**4.4 Feature del token `Answer:` → risultato negativo (vedi §5)**
-Selezione: per ogni prompt, feature sull'ultimo token (`Answer:`); escluse 11 feature "sempre accese" (densità > 20%); prese le 50 con attivazione media più alta. Le prime 20 sono attive in **tutti** i 200 prompt su `Answer:` e raramente altrove (densità per lo più intorno all'1%).
+`sweep` passa `max_new_tokens` a steering, random e baseline. Il notebook usa `SWEEP_MAX_NEW_TOKENS` sia nella chiamata sia nel manifest dello sweep. `Run` usa un hash del manifest per scegliere la cartella e salva in modo atomico la baseline e ogni coppia feature–α. Revisioni, selezione, ambiente e lunghezza contribuiscono all'identità del run. Su Colab si possono quindi usare gli stessi ID creando un run distinto se cambiano GPU, dtype o versioni delle librerie.
 
-Steering + controllo casuale (`steering_50_summary.csv`): lo **score** è l'attivazione massima della feature quando il modello rilegge (senza steering) il testo generato.
+### Interruzione dello sweep a 100 token
 
-| α | score feature | score random | score baseline (α=0) | % feature > random |
-|---|---|---|---|---|
-| 0.25 | 1.51 | 1.92 | 2.26 | 10% |
-| 0.50 | 2.55 | 1.64 | 2.26 | 24% |
+Lo sweep ha incontrato un errore CUDA durante la generazione e Windows ha registrato `0x116 VIDEO_TDR_FAILURE`. La causa precisa dell'errore CUDA non è stata isolata. La baseline e **67 coppie** erano già salvate con il driver NVIDIA **577.13**. Dopo l'aggiornamento a **621.47** è riuscita una prova sulla prima generazione mancante, feature 25036 a α = 0,5, e lo sweep ha completato le **33 coppie rimanenti** nella stessa cartella. Il driver non è incluso nel manifest attuale. Questa differenza di esecuzione va riportata quando si usa il run nel paper. [Documentazione Microsoft sul codice 0x116][tdr]
 
-Lo steering di queste feature **non batte il caso**.
+## 6. Stato scientifico e prossimi passi
 
----
+- **SQ1.** Il pilota 9501 dimostra la fattibilità della procedura sul testo e fornisce un esempio con un controllo mirato. Il caso 25036 è un secondo candidato esplorativo da verificare.
+- **SQ2.** Riportare tutti i casi, compresi i pareggi a zero, e mantenere il confronto appaiato. L'aumento della lunghezza rende più frequenti le riattivazioni anche nel controllo. Un massimo sul testo intero rimane sensibile alla lunghezza e al prompt usato.
+- **Passo immediato.** Localizzare il picco di 25036 e verificare le ipotesi su frasi di controllo. Nel paper riportare il criterio di selezione a posteriori e la differenza di driver.
+- **Collaborazione.** Condividere gli artefatti di riferimento e la versione del codice. Se Clelia rigenera la selezione su Colab, misurare la sovrapposizione per ID. Tenere separati i risultati di eventuali repliche e documentare l'ambiente.
+- **Estensioni.** Indagare la differenza fra le baseline MCTest, valutare le feature `answer` in un contesto di quiz e rivedere la compatibilità dei notebook precedenti con le API attuali.
 
-## 5. Il problema aperto: le feature di `Answer:`
+## Riferimenti
 
-- Le feature scelte sul token `Answer:` sono accese **in ogni quiz in quel punto e quasi mai altrove** → probabilmente codificano il **formato del compito** ("ora rispondo con una lettera A/B/C/D"), non il contenuto della storia.
-- Le abbiamo valutate con steering su **testo libero** ("I am thinking about ...") e controllando se il testo generato le **riaccende**.
-- Un testo libero non contiene nessun quiz → queste feature **non possono riaccendersi**, qualunque cosa scriva il modello. Lo score basso dipende probabilmente dalla **misura**, non necessariamente dallo steering.
-- In sintesi: **la selezione (dentro i quiz) e la valutazione (fuori dai quiz) non sono compatibili.**
+- Cunningham, Ewart, Riggs, Huben e Sharkey (2023, ICLR 2024), [*Sparse Autoencoders Find Highly Interpretable Features in Language Models*][cunningham].
+- Qwen Team (2026), [*Qwen-Scope: Turning Sparse Features into Development Tools for Large Language Models*][qwen].
+- Ferrando et al. (2026), [*Language Models Can Explain Visual Features via Steering*][ferrando].
+- Richardson, Burges e Renshaw (2013), [*MCTest: A Challenge Dataset for the Open-Domain Machine Comprehension of Text*][mctest].
 
-**Decisione presa:**
-1. **Esperimento principale** → feature di **contenuto**: 50 feature scelte **a caso** (seed 0) tra quelle accese sullo 0.5–5% di tutti i token MCTest (4.179 candidate). Si valutano bene con il metodo attuale. File: `selected_features_story.json`.
-2. **Feature di `Answer:`** → nel paper come **risultato/limite**: lo steering su testo libero non basta per feature legate al formato del compito.
-3. **Estensione opzionale (se c'è tempo):** valutarle **dentro i quiz** — spingere la feature mentre il modello risponde a una domanda MCTest e misurare se cambiano le probabilità di A/B/C/D (usare lo split **test** per non avere leakage).
-
----
-
-## 6. Prossimi passi (in ordine)
-
-1. **[GPU] Steering sulle feature delle storie** → `results/steering_50_story.json`
-   Stessa procedura del §4.4 (cella G del notebook 02) con:
-   ```python
-   selected = [x["feature"] for x in json.load(open("results/selected_features_story.json"))]
-   OUT = "results/steering_50_story.json"
-   ```
-   Il ciclo salva dopo ogni feature e riparte da dove si era fermato.
-2. **[CPU] Tabella dei risultati** (cella H) → `results/steering_50_story_summary.csv`.
-   Il metodo funziona se `score_feature` > `score_random` e `score_baseline`, e `% feature > random` è ben sopra il 50%.
-3. **[GPU, 2 minuti] Controllo della misura sulla 9501** (cella I): spingendo la 9501 lo score deve essere **alto** rispetto alla baseline. Se è basso, la misura è da rivedere.
-4. **[CPU] Lettura qualitativa**: leggere `feature_text` vs `random_text` in `steering_50_story.json`, scegliere 3–4 esempi chiari per il paper.
-5. **Paper**: introduzione, related work, metodo, setup, risultati (§4 + nuovi), limiti (§5), caso di studio 9501.
-
----
-
-## 7. Regole pratiche (GPU e salvataggi)
-
-- La GPU di Colab consuma quota **finché il server è collegato**, anche se non esegui niente → **rimuovi il server** quando hai finito (`Cmd/Ctrl+Shift+P` → *Colab: Remove Server*).
-- Su **CPU** si fa tutto tranne: baseline su molti prompt, feature su molti prompt, **generazione di testo (steering)**.
-- Ogni server nuovo è vuoto: variabili e file scaricati spariscono. **Ogni risultato va salvato in `results/` e copiato fuori dal server** (download o `git push`) prima di chiudere.
-- Ripartenza su un server nuovo: clonare il repo, `sys.path.append("<repo>/src")`, `from sae import load_model, load_sae, get_feature_acts`, poi ricaricare i risultati dai file in `results/`.
-
----
-
-## 8. Riferimenti
-
-- Cunningham et al. (2023), *Sparse Autoencoders Find Highly Interpretable Features in Language Models* — arXiv:2309.08600
-- Qwen Team (2026), *Qwen-Scope: Turning Sparse Features into Development Tools for LLMs* — arXiv:2605.11887
-- Ferrando et al. (2026), *Language Models Can Explain Visual Features via Steering* — arXiv:2603.22593
-- MCTest: Richardson et al. (2013) — dataset `sagnikrayc/mctest` su Hugging Face
+[cunningham]: https://arxiv.org/abs/2309.08600
+[qwen]: https://arxiv.org/abs/2605.11887
+[ferrando]: https://arxiv.org/abs/2603.22593
+[mctest]: https://aclanthology.org/D13-1020/
+[sae-model]: https://huggingface.co/Qwen/SAE-Res-Qwen3-1.7B-Base-W32K-L0_100
+[tdr]: https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-0x116---video-tdr-failure

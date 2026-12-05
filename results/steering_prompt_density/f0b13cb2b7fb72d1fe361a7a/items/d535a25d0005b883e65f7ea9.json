@@ -1,0 +1,15 @@
+{
+  "key": [
+    2449,
+    0.5
+  ],
+  "value": {
+    "feature": 2449,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let $f$ be a function that is defined on the set of all positive integers. The function $f$ is defined as follows: for any positive integer $n$, the number of distinct prime factors of $n$ is the number of distinct prime factors of the number of distinct prime factors of $n$ (i.e., the number of distinct prime factors of the number of distinct prime factors of $n$). For example, the number of distinct prime factors of the",
+    "random_text": " a number. If I add 2 to it and then multiply the result by 2, I get 10. How can I find the number?\n\nTo find the number, let's denote it as \\( x \\). According to the problem, if you add 2 to the number and then multiply the result by 2, you get 10. This can be written as the equation \\( 2(x + 2) = 10 \\). To solve for \\( x",
+    "score_feature": 6.064892768859863,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

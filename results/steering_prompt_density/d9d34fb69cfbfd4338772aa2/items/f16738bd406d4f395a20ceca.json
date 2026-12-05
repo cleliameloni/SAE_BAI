@@ -1,0 +1,15 @@
+{
+  "key": [
+    9225,
+    0.5
+  ],
+  "value": {
+    "feature": 9225,
+    "alpha": 0.5,
+    "feature_text": " using a 100000000000000000000000000",
+    "random_text": " the following question: If I have a function \\( f(x) \\) that is not differentiable at \\( x = 0 \\), can I",
+    "score_feature": 0.0,
+    "score_random": 3.34468412399292,
+    "score_baseline": 0.0
+  }
+}

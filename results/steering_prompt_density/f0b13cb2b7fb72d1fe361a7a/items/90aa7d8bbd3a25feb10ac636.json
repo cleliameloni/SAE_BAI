@@ -1,0 +1,15 @@
+{
+  "key": [
+    15640,
+    0.5
+  ],
+  "value": {
+    "feature": 15640,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to it and then subtract 5, the result is 15. What is the original number? Can you show me how to solve this step by step? Also, I tried solving it again and got 10. Is that correct? What if I subtract 5 from 15 and then add 10, and I get 25? Why is 25 not the correct answer? How can I figure out the correct",
+    "random_text": " buying a house in the future. What are the key factors I should consider, and what are the potential risks and benefits of buying a house in the future? Additionally, how can I determine if buying a house in the future is a good idea, and what are the potential risks of buying a house in the future? How can I determine if buying a house in the future is a good idea, and what are the potential risks of buying a house in the future? How can I determine if buying",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 2.2918238639831543
+  }
+}

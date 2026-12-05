@@ -1,0 +1,15 @@
+{
+  "key": [
+    4978,
+    0.5
+  ],
+  "value": {
+    "feature": 4978,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 3 to it, the result is 12. What is the number? Additionally, if I subtract 3",
+    "random_text": " buying a house in the UK. I have a mortgage with a 10-year term, and I have been paying for 5 years. I",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

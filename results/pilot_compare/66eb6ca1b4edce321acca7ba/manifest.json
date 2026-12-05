@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "model": "Qwen/Qwen3-1.7B-Base",
+  "model_revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+  "dtype": "torch.bfloat16",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "cuda": "12.8",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "huggingface_hub": "2.5.0",
+    "psutil": "7.2.2"
+  },
+  "sae": "Qwen/SAE-Res-Qwen3-1.7B-Base-W32K-L0_100",
+  "sae_revision": "2756a49850d1d0288a18e561783deae0d810791e",
+  "layer": 14,
+  "top_k": 100,
+  "sae_dtype": "float32",
+  "skip_first": true,
+  "reference": "The Eiffel Tower is one of the most famous monuments in Paris.",
+  "generation": {
+    "sampling": false,
+    "max_new_tokens": 30
+  },
+  "features": [
+    12503,
+    10568,
+    7984
+  ],
+  "prompt": "I am thinking about",
+  "alphas": [
+    0.25,
+    0.5
+  ],
+  "res_norm": 190.25924682617188,
+  "random_seed": 0
+}

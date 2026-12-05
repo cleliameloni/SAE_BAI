@@ -1,0 +1,15 @@
+{
+  "key": [
+    14148,
+    0.25
+  ],
+  "value": {
+    "feature": 14148,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 3 to it, I get 10. What is the number?\n\nTo find the number, we can set up an equation. Let's call the number \\( x \\). According to the problem, if we add 3 to this number, we get 10. So, we can write the equation as \\( x + 3 = 10 \\). To solve for \\( x \\), we need to isolate \\( x \\) on one side",
+    "random_text": " a number. When I add 10 to it, I get 100. What is the number? Additionally, I have a few more questions: \n1. What is the result of 100 - 10?\n2. What is the result of 100 - 100?\n3. What is the result of 100 - 1000?\n4. What is the result of 100 - 10",
+    "score_feature": 9.716970443725586,
+    "score_random": 8.352309226989746,
+    "score_baseline": 12.237425804138184
+  }
+}

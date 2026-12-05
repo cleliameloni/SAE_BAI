@@ -1,0 +1,15 @@
+{
+  "key": [
+    14829,
+    0.5
+  ],
+  "value": {
+    "feature": 14829,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo solve this, we need to determine what number, when 10 is added to it, results in 100. The equation for this problem is \\( x + 10 = 100 \\). Let's break it down step by step. First, we need to find the value of \\( x \\) in the equation \\( x + 1",
+    "random_text": " the following problem: I have a set of 1000 numbers, and I want to find the 1000th smallest number. How can I do this efficiently? Additionally, I want to know how to find the 1000th largest number in the same set. I also want to understand how to find the 1000th smallest number in a sorted list. Lastly, I want to know how to find the 1000th smallest",
+    "score_feature": 0.0,
+    "score_random": 3.7115578651428223,
+    "score_baseline": 0.0
+  }
+}

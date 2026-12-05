@@ -1,0 +1,15 @@
+{
+  "key": [
+    590,
+    0.25
+  ],
+  "value": {
+    "feature": 590,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 6, the remainder is 5. When I divide it by 7, the remainder is 6",
+    "random_text": " a number. When I divide it by 4, I get a remainder of 3. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

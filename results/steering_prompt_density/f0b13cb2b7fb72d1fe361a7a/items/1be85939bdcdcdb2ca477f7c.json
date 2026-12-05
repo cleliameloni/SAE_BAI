@@ -1,0 +1,15 @@
+{
+  "key": [
+    4356,
+    0.5
+  ],
+  "value": {
+    "feature": 4356,
+    "alpha": 0.5,
+    "feature_text": " a number. I multiply it by 2, then subtract 10, and finally add 10. The result is 20. What is the number?\n\nTo find the number, we can work backwards from the given operations. First, we add 10, then subtract 10, and finally multiply by 2. Let's go through each step carefully:\n\n1. **Add 10**: The number is 20.\n2. **Subtract 1",
+    "random_text": " using a 1000W solar panel to power a 1000W inverter to power a 1000W load. How can I ensure the system is safe and efficient, and what are the advantages of using a 1000W solar panel over a 2000W one? Additionally, how does the inverter affect the system's efficiency, and what are the benefits of using a 1000W solar panel for a",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    14512,
+    0.5
+  ],
+  "value": {
+    "feature": 14512,
+    "alpha": 0.5,
+    "feature_text": " a number. The number is 42. I am thinking of a number that is 10 more than 20. How do I",
+    "random_text": " a number. When I add 10 to it, I get 100. How can I find the number, and what is the",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

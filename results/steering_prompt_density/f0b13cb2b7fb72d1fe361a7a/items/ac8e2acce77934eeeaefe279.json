@@ -1,0 +1,15 @@
+{
+  "key": [
+    10696,
+    0.5
+  ],
+  "value": {
+    "feature": 10696,
+    "alpha": 0.5,
+    "feature_text": " a integer number. I multiplied it by 10 and added 10 to the result. I then divided the result by 10 and subtracted 10. I then divided the result by 10 and added 10. I then divided the result by 10 and subtract 10. I then divided the result by 10 and added 10. I then divided the result by 10 and subtract 10. I then divided the",
+    "random_text": " the following problem: Let \\( f \\) be a function defined on the set of real numbers. We are given that \\( f(x) = f(x+1) \\) for all \\( x \\). I want to find the value of \\( f(0) \\) in terms of \\( f \\). Can you help me understand how to approach this problem?\n\nTo find the value of \\( f(0) \\) in terms of \\( f \\), we need to understand the properties of",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

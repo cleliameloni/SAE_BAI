@@ -1,0 +1,15 @@
+{
+  "key": [
+    21060,
+    0.25
+  ],
+  "value": {
+    "feature": 21060,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 15. What is the number?\n\nTo find the number, we can set up an equation. Let the number be \\( x \\). According to the problem, \\( x + 10 = 15 \\). Solving for \\( x \\), we subtract 10 from both sides: \\( x = 15 - 10 \\). Therefore, the number is 5.\n\nI am thinking of",
+    "random_text": " a number. If I add 1 to it, the result is 10. What is the number?\n\nTo find the number, we can set up the equation \\( x + 1 = 10 \\). Solving for \\( x \\), we subtract 1 from both sides: \\( x = 10 - 1 \\). Therefore, the number is 9.\n\nI am thinking about a number. If I add 1 to it, the result is 11",
+    "score_feature": 5.248382568359375,
+    "score_random": 0.0,
+    "score_baseline": 3.9788289070129395
+  }
+}

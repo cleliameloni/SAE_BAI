@@ -1,0 +1,15 @@
+{
+  "key": [
+    31542,
+    0.5
+  ],
+  "value": {
+    "feature": 31542,
+    "alpha": 0.5,
+    "feature_text": " a number. I multiply it by 2 and add 5, and then I get 14. What is the number? Additionally, I",
+    "random_text": " a number. If I add 100 to it and then divide the result by 9, and then divide the result by 4,",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

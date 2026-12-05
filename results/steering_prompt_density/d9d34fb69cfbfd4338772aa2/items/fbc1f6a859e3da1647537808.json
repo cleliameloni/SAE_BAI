@@ -1,0 +1,15 @@
+{
+  "key": [
+    6304,
+    0.25
+  ],
+  "value": {
+    "feature": 6304,
+    "alpha": 0.25,
+    "feature_text": " buying a house in the UK. Can you provide me with information on the average cost of a house, the typical size of a family, the number",
+    "random_text": " a number. If I add 3 to it, I get 10. What is the number?\n\nTo find the number, we can set",
+    "score_feature": 13.654329299926758,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

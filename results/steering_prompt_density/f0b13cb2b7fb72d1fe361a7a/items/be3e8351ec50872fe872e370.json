@@ -1,0 +1,15 @@
+{
+  "key": [
+    31629,
+    0.25
+  ],
+  "value": {
+    "feature": 31629,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we can set up the equation \\( x + 1 = 10 \\). To solve for \\( x \\), we subtract 1 from both sides of the equation: \\( x = 10 - 1 \\). Therefore, the number is 9.\n\nI am thinking about a number. If I add 1 to it, I get 1",
+    "random_text": " a number. When I multiply it by 17 and then subtract 15, I get 182. What is the number?\n\nTo find the number, let's denote it as \\( x \\). According to the problem, the equation is \\( 17x - 15 = 182 \\). First, we add 15 to both sides of the equation to isolate the term with \\( x \\):\n\\[ 17x - 15 +",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

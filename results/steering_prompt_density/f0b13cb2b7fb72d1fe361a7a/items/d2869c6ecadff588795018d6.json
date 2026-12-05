@@ -1,0 +1,15 @@
+{
+  "key": [
+    30117,
+    0.25
+  ],
+  "value": {
+    "feature": 30117,
+    "alpha": 0.25,
+    "feature_text": " a number. When I add 10 to it, I get 100. What is the number?\n\nTo find the number, we can set up the equation \\( x + 10 = 100 \\). To solve for \\( x \\), we subtract 10 from both sides of the equation: \\( x = 100 - 10 \\). Therefore, the number is 90.\n\nI am thinking about a number. When I add ",
+    "random_text": " a number. If I add 3 to it, multiply the result by 3, subtract 3, and then divide by 3, I get 3. What is the number I am thinking of?\n\nLet's denote the number you are thinking of as \\( x \\). According to the problem, the operations you perform on \\( x \\) are: add 3, multiply by 3, subtract 3, and then divide by 3, resulting in 3. We can",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    29083,
+    0.25
+  ],
+  "value": {
+    "feature": 29083,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to the number, I get 10. What is the number? Also, if I subtract 1 from the number, I get 9. What is the number? Additionally, if I add 10 to the number, I get 11. What is the number? Furthermore, if I subtract 10 from the number, I get 9. What is the number? Lastly, if I add 100 to the",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we need to determine what number, when increased by 1, equals 10. This can be represented by the equation \\( x + 1 = 10 \\). To solve for \\( x \\), we subtract 1 from both sides of the equation: \\( x = 10 - 1 \\). Therefore, \\( x = 9 \\",
+    "score_feature": 7.111923694610596,
+    "score_random": 9.296351432800293,
+    "score_baseline": 9.873839378356934
+  }
+}

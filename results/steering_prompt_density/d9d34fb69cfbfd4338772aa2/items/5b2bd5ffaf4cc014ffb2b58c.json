@@ -1,0 +1,15 @@
+{
+  "key": [
+    422,
+    0.5
+  ],
+  "value": {
+    "feature": 422,
+    "alpha": 0.5,
+    "feature_text": " the following question: \"What is the best way to learn a language for a child?\" for a 10-year-old child. What is the",
+    "random_text": " a number. If I add 10 to it, I get 100. If I subtract 10 from it, I get",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

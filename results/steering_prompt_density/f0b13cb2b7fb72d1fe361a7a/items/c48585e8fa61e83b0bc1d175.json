@@ -1,0 +1,15 @@
+{
+  "key": [
+    31564,
+    0.5
+  ],
+  "value": {
+    "feature": 31564,
+    "alpha": 0.5,
+    "feature_text": " a number. When I add 1 to it, the result is 10. What is the number?\n\nTo find the number, we need to determine what number, when increased by 1, equals 10. Let's call the number \\( x \\). According to the information provided, \\( x + 1 = 10 \\). To solve for \\( x \\), we need to determine what number, when increased by 1, equals 10. This means that",
+    "random_text": " a number. When I divide it by 10, I get a number that is 10 times smaller than the number I get when I divide it by 100. What number am I thinking about?\n\nLet's denote the number you are thinking about as \\( x \\). According to the problem, when you divide \\( x \\) by 10, you get a number that is 10 times smaller than the number you get when you divide it by 10",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    11171,
+    0.5
+  ],
+  "value": {
+    "feature": 11171,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number? Also, can you explain how to find the number of sides in a polygon if the sum of its interior angles is 1800 degrees? Additionally, what is the value of \\( x \\) in the equation \\( 2x + 3 = 10 \\)? Lastly, how do I find the value of \\( x \\) in the equation \\( 2",
+    "random_text": " the following problem: Given a set of points in a plane, how can I find the point that minimizes the sum of the distances to all the points? This problem is known as the \"closest point problem\" or \"minimizing the sum of distances.\" The goal is to find a point that minimizes the sum of the distances to all the given points. This problem is a specific case of the more general problem of finding the closest point to a set of points in a plane.\n\nThe",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

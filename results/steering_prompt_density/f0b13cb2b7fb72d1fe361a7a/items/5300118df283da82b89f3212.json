@@ -1,0 +1,15 @@
+{
+  "key": [
+    29736,
+    0.5
+  ],
+  "value": {
+    "feature": 29736,
+    "alpha": 0.5,
+    "feature_text": " a number. If I multiply it by 3 and add 1, the result is 10. What is the number?\n\nTo find the number, we can set up the equation \\(3x + 1 = 10\\). Solving for \\(x\\), we get \\(x = 3\\).\n\nI am thinking about a number. If I multiply it by 3 and add 1, the result is 10. What is the number?\n\nTo find the",
+    "random_text": " the following problem: Let $X$ be a topological space and $Y$ be a topological space such that $X \\subset Y$ and $X$ is a closed subset of $Y$. I want to know if the following statement is true: If $X$ is a closed subset of $Y$ and $X$ is a topological space, then $X$ is a closed subset of $Y$ and $X$ is a topological space. I know that",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    12733,
+    0.5
+  ],
+  "value": {
+    "feature": 12733,
+    "alpha": 0.5,
+    "feature_text": " a number. It is greater than 10 and less than 20. It is a multiple of 3. What is the number? Can you explain how you arrived at your answer?\n\nTo find the number, we need to check the multiples of 3 between 10 and 20. The multiples of 3 between 10 and 20 are 12, 15, and 18. Since the number must be greater than 10",
+    "random_text": " buying a house. What should I consider when choosing a location, and how can I ensure I make an informed decision?\n\nWhen considering a location for a house purchase, it's important to evaluate several factors:\n\n1. **Location**: Choose a location that is convenient for you, but also consider the neighborhood's growth potential. Look for areas with stable population growth and a mix of residential and commercial development. Avoid areas with high crime rates or limited access to amenities like schools, parks, and public transportation.\n\n",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

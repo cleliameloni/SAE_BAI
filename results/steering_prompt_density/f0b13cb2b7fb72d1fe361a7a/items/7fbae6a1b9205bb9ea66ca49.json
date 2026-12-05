@@ -1,0 +1,15 @@
+{
+  "key": [
+    28441,
+    0.25
+  ],
+  "value": {
+    "feature": 28441,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 2, I get a number that is 2 more than the quotient when I divide it by 3. What is the number?\n\nLet's denote the number as \\( x \\). According to the problem, when you divide \\( x \\) by 2, you get a number that is 2 more than the quotient when you divide \\( x \\) by 3. This can be expressed as:\n\\[ \\frac{x}{2} = \\",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we can set up an equation. Let \\( x \\) be the number. According to the problem, adding 1 to the number gives 10, so we can write the equation as \\( x + 1 = 10 \\). To solve for \\( x \\), we subtract 1 from both sides of the equation: \\( x + 1",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

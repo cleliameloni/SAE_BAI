@@ -1,0 +1,15 @@
+{
+  "key": [
+    21060,
+    0.5
+  ],
+  "value": {
+    "feature": 21060,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10, I get 15. If I add 10, I get 15. If I add 10, I get 15. If I add 10, I get 15. If I add 10, I get 15. If I add 10, I get 15. If I add 10, I get 15. If I add 10",
+    "random_text": " a number. It is a multiple of 10, and the sum of its digits is 10. What is the number?\n\nTo find the number, we need to consider the conditions: the number must be a multiple of 10 and the sum of its digits must be 10. The only way for the sum of the digits to be 10 is if one of the digits is 0 (since 10 is the sum of 0 and 10",
+    "score_feature": 5.573844909667969,
+    "score_random": 4.390353679656982,
+    "score_baseline": 3.9788289070129395
+  }
+}

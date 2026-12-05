@@ -1,0 +1,15 @@
+{
+  "key": [
+    24645,
+    0.5
+  ],
+  "value": {
+    "feature": 24645,
+    "alpha": 0.5,
+    "feature_text": " a number. When I multiply it by 5 and then subtract 10, the result is 20. How can I find the number",
+    "random_text": " the following question. Let $X$ be a topological space. Is it true that if $X$ is a Hausdorff space,",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

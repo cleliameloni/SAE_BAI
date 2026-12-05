@@ -1,0 +1,15 @@
+{
+  "key": [
+    10290,
+    0.5
+  ],
+  "value": {
+    "feature": 10290,
+    "alpha": 0.5,
+    "feature_text": " have a new car. I have a car that is 10 years old. I have a car that is 10 years old. I",
+    "random_text": " a number. When I multiply it by 3, I get a number that is 12 less than the number I get when I multiply it",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

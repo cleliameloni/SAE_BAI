@@ -1,0 +1,15 @@
+{
+  "key": [
+    27259,
+    0.5
+  ],
+  "value": {
+    "feature": 27259,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let \\( f \\) be a function defined on the interval \\([0,1]\\) and continuous on \\([0,",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number? Also, if the number is",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

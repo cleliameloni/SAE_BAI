@@ -1,0 +1,15 @@
+{
+  "key": [
+    7867,
+    0.25
+  ],
+  "value": {
+    "feature": 7867,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, then multiply by 3, and then subtract 1, the result is 10. What is the number?\n\nLet's denote the number as \\( x \\). According to the problem, we can set up the equation as follows: \\( 3(x + 1) - 1 = 10 \\). To solve for \\( x \\), we first add 1 to both sides of the equation to isolate the term with \\(",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number? Additionally, I have a few more questions related to numbers. Can you help me understand how to solve them?\n\nCertainly! Let's start with your first question. To find the number, we can set up the equation \\( x + 10 = 100 \\). To solve for \\( x \\), we need to isolate \\( x \\) on one side of the",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    14512,
+    0.5
+  ],
+  "value": {
+    "feature": 14512,
+    "alpha": 0.5,
+    "feature_text": " a number. The number is 42. I am thinking of a number that is 10 more than 20. How do I find the number?\n\nTo find the number, we need to determine the value of \\( x \\) using the equation \\( x + 10 = 20 \\). First, we need to solve for \\( x \\) by isolating it on one side of the equation. To do this, we subtract 10 from both sides of",
+    "random_text": " a number. When I add 10 to it, I get 100. How can I find the number, and what is the number?\n\nTo find the number, you need to subtract 10 from 100. This operation helps you isolate the original number. Since you know that adding 10 to the original number results in 100, you can determine the original number by subtracting 10 from 100. The result of this",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    9198,
+    0.5
+  ],
+  "value": {
+    "feature": 9198,
+    "alpha": 0.5,
+    "feature_text": " I am thinking about I am thinking about I am thinking about I am thinking about I am thinking about I am thinking about I am thinking about I am",
+    "random_text": " a number. When I divide it by 2, I get a number that is 4 less than the number I get when I divide it by",
+    "score_feature": 0.0,
+    "score_random": 14.804669380187988,
+    "score_baseline": 22.117233276367188
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    14512,
+    0.25
+  ],
+  "value": {
+    "feature": 14512,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 4, I get a number that is 2 less than the number I get when I divide it by",
+    "random_text": " a number. When I divide it by 3, the remainder is 1. When I divide it by 4, the remainder is 2",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

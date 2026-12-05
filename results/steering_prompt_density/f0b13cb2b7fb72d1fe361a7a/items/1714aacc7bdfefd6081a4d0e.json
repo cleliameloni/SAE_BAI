@@ -1,0 +1,15 @@
+{
+  "key": [
+    25036,
+    0.25
+  ],
+  "value": {
+    "feature": 25036,
+    "alpha": 0.25,
+    "feature_text": " a number. When I add the number to itself, I get 100. What is the number?\n\nTo find the number, let's denote it as \\( x \\). According to the problem, when you add the number to itself, you get 100. This can be written as the equation \\( x + x = 100 \\). Simplifying this, we get \\( 2x = 100 \\). To solve for \\( x \\), divide",
+    "random_text": " a number. When I divide it by 2, I get a remainder of 1. When I divide it by 3, I get a remainder of 2. When I divide it by 4, I get a remainder of 3. When I divide it by 5, I get a remainder of 4. When I divide it by 6, I get a remainder of 5. When I divide it by 7, I get a remainder of 6. When",
+    "score_feature": 2.8941922187805176,
+    "score_random": 3.9404373168945312,
+    "score_baseline": 0.0
+  }
+}

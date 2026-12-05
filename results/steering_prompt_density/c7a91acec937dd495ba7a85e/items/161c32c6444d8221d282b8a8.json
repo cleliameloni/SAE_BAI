@@ -1,0 +1,15 @@
+{
+  "key": [
+    30736,
+    0.5
+  ],
+  "value": {
+    "feature": 30736,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to it, and then multiply by 3, and then subtract 10, and finally divide by",
+    "random_text": " a number. If I add 1 to it, the result is divisible by 2. If I add 2 to it, the result is",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

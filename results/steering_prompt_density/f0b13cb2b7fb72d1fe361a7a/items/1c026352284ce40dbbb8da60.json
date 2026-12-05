@@ -1,0 +1,15 @@
+{
+  "key": [
+    14829,
+    0.25
+  ],
+  "value": {
+    "feature": 14829,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we can set up the equation \\( x + 1 = 10 \\). Solving for \\( x \\), we subtract 1 from both sides of the equation: \\( x = 10 - 1 \\). Therefore, the number is 9.\n\nI am thinking about a number. If I add 1 to it, I get 1",
+    "random_text": " a number. If I add 1 to it, multiply the result by 2, subtract 1, and then divide by 2, I get 1. What is the number?\n\nLet's denote the number as \\( x \\). According to the problem, the operations performed on \\( x \\) are as follows:\n1. Add 1 to \\( x \\): \\( x + 1 \\)\n2. Multiply the result by 2: \\( 2(x + 1)",
+    "score_feature": 4.722394943237305,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    4492,
+    0.5
+  ],
+  "value": {
+    "feature": 4492,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that \\(",
+    "random_text": " the following question: If I have a set of points in the plane, how can I find the convex hull? Could you explain the process in detail",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

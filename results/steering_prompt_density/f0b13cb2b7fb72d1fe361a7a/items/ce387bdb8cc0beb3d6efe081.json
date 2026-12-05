@@ -1,0 +1,15 @@
+{
+  "key": [
+    4374,
+    0.25
+  ],
+  "value": {
+    "feature": 4374,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 4, I get a remainder of 3. When I divide it by 5, I get a remainder of 4. When I divide it by 6, I get a remainder of 5. What is the smallest number that satisfies these conditions? Additionally, I have a few more questions. If I divide 100 by 7, what is the remainder? If I divide 100 by 9, what is the",
+    "random_text": " a number. If I add 10 to it, the result is 100. What is the number?\n\nTo find the number, we can set up the equation \\( x + 10 = 100 \\). Solving for \\( x \\), we subtract 10 from both sides: \\( x = 100 - 10 \\). Therefore, the number is 90.\n\nI am thinking about a number. If I add 10",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

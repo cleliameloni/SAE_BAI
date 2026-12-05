@@ -1,0 +1,15 @@
+{
+  "key": [
+    13365,
+    0.5
+  ],
+  "value": {
+    "feature": 13365,
+    "alpha": 0.5,
+    "feature_text": " the \"right\" way to think about the \"right\" way to think about the \"right\" way to think about the \"right\" way to think about the \"right\" way to think about the \"right\" way to think about the \"right\" way to think about the \"right\" way to think about the \"right\" way to think about the \"right\" way to think about the \"right\" way to think about the \"right\" way to think about the \"right\"",
+    "random_text": " a number. This number is a two-digit number, and the sum of its digits is 10. The number is also a multiple of 3. What is the number?\n\nTo find the number, we need to identify a two-digit number where the sum of its digits is 10 and it is a multiple of 3. Let's denote the number as \\( AB \\), where \\( A \\) is the tens digit and \\( B \\) is the units digit. We know",
+    "score_feature": 3.466216802597046,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

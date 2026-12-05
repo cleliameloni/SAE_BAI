@@ -1,0 +1,15 @@
+{
+  "key": [
+    30874,
+    0.25
+  ],
+  "value": {
+    "feature": 30874,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 15. What is the number?\n\nTo find the number, we can set up an equation. Let's call the number \\( x \\). According to the problem, adding 10 to \\( x \\) gives us 15. So, we can write the equation as \\( x + 10 = 15 \\). To solve for \\( x \\), we need to isolate \\( x \\) on",
+    "random_text": " a number. If I add 10 to it, then divide by 2, and subtract 12, I get 10. What is the number?\n\nLet's denote the number as \\( x \\). According to the problem, we can set up the equation: \\(\\frac{x + 10}{2} - 12 = 10\\). To solve for \\( x \\), we first isolate the fraction by adding 12 to both sides of the",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

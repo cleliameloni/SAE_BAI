@@ -1,0 +1,15 @@
+{
+  "key": [
+    12267,
+    0.5
+  ],
+  "value": {
+    "feature": 12267,
+    "alpha": 0.5,
+    "feature_text": " the following question. I have a set of points in the plane. How can I find the number of points in the set? I am not sure how to answer this question. Can you help me understand how to answer this question? I am not sure how to answer this question. Can you help me understand how to answer this question? I am not sure how to answer this question. Can you help me understand how to answer this question? I am not sure how to answer this question. Can",
+    "random_text": " a number. When I divide it by 4, I get a remainder of 3. When I divide it by 5, I get a remainder of 3. When I divide it by 6, I get a remainder of 3. What is the smallest number that satisfies these conditions?\n\nTo find the smallest number that satisfies the given conditions, we can use the concept of the least common multiple (LCM) of the divisors. The number we are looking for must be a",
+    "score_feature": 4.414289951324463,
+    "score_random": 5.402720928192139,
+    "score_baseline": 0.0
+  }
+}

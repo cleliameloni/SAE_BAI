@@ -1,0 +1,15 @@
+{
+  "key": [
+    13724,
+    0.5
+  ],
+  "value": {
+    "feature": 13724,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a continuous function. How",
+    "random_text": " the following problem: Given a set of points in the plane, find the minimum distance between any two points. I have a solution that involves calculating the",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

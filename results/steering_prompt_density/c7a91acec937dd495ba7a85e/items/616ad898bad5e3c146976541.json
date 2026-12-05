@@ -1,0 +1,15 @@
+{
+  "key": [
+    12733,
+    0.5
+  ],
+  "value": {
+    "feature": 12733,
+    "alpha": 0.5,
+    "feature_text": " a number. It is greater than 10 and less than 20. It is a multiple of 3. What is the number?",
+    "random_text": " buying a house. What should I consider when choosing a location, and how can I ensure I make an informed decision?\n\nWhen considering a location for a",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

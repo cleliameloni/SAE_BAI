@@ -1,0 +1,15 @@
+{
+  "key": [
+    12050,
+    0.5
+  ],
+  "value": {
+    "feature": 12050,
+    "alpha": 0.5,
+    "feature_text": " buying a house. I have a mortgage for $100,000. I can afford to pay $1,000 per",
+    "random_text": " a number. I multiply it by 3, add 10, and then multiply by 2. The result is 26. What",
+    "score_feature": 4.844063758850098,
+    "score_random": 3.7195825576782227,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    6335,
+    0.5
+  ],
+  "value": {
+    "feature": 6335,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let $f$ be a function such that $f(x) = x$ for all $x$ in the domain of $f$. Then $f(x) = x$ for all $x$ in the domain of $f$ is trivially true. Is this a valid statement? If so, then why is it trivially true?\n\nYes, the statement \"Let $f$ be a function such that $f(x) = x$ for all $x$",
+    "random_text": " a number. If I add 10 to this number, I get 12. What is the number I am thinking of? Also, I have a number. If I subtract 5 from this number, I get 15. What is the number I have? Additionally, I have a number. If I multiply this number by 3, I get 18. What is the number I have? Lastly, I have a number. If I divide this number by ",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 3.8035545349121094
+  }
+}

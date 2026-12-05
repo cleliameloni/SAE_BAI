@@ -1,0 +1,15 @@
+{
+  "key": [
+    26954,
+    0.5
+  ],
+  "value": {
+    "feature": 26954,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to it, I get 100. How can I find the number? Also, what is the number if I add 10 to it and get 100? Can you explain how to find the number? What is the number if I add 10 to it and get 100? What is the number if I add 10 to it and get 1000? What is the number if",
+    "random_text": " a number. When I add 1 to it, I get 10. What is the number? Also, what is the number when I add 1 to it, and what is the number when I add 1 to it again? Can you provide a general rule for this pattern?\n\nLet's break this down step by step. First, if you add 1 to a number and get 10, then the number must be 9. This is because \\(9 + ",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

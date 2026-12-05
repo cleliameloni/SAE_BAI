@@ -1,0 +1,16 @@
+[
+  {
+    "score_feature": 0.7061477375030517,
+    "score_random": 0.5953084182739258,
+    "score_baseline": 0.4352076435089111,
+    "alpha": 0.25,
+    "pct_feature_gt_random": 2.0
+  },
+  {
+    "score_feature": 2.099716739654541,
+    "score_random": 0.9465970516204834,
+    "score_baseline": 0.4352076435089111,
+    "alpha": 0.5,
+    "pct_feature_gt_random": 16.0
+  }
+]

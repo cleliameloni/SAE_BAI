@@ -1,0 +1,15 @@
+{
+  "key": [
+    10696,
+    0.5
+  ],
+  "value": {
+    "feature": 10696,
+    "alpha": 0.5,
+    "feature_text": " a integer number. I multiplied it by 10 and added 10 to the result. I then divided the result by 10 and",
+    "random_text": " the following problem: Let \\( f \\) be a function defined on the set of real numbers. We are given that \\( f(x) = f",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

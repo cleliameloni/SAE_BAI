@@ -1,0 +1,15 @@
+{
+  "key": [
+    22979,
+    0.5
+  ],
+  "value": {
+    "feature": 22979,
+    "alpha": 0.5,
+    "feature_text": " the following question: Is there a way to find the value of the function \\( f(x) \\) at \\( x = 0 \\) using",
+    "random_text": " a number. If I add 1 to it, I get 1. What is the number?\n\nThe number you are thinking of is 0",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

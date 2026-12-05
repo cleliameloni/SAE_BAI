@@ -1,0 +1,15 @@
+{
+  "key": [
+    26851,
+    0.5
+  ],
+  "value": {
+    "feature": 26851,
+    "alpha": 0.5,
+    "feature_text": " the following problem: I have a set of points in 3D space, and I want to calculate the distance between each pair of points. How",
+    "random_text": " a number. If I add 2 to it, I get 10. What is the number?\n\nTo find the number, we need to",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

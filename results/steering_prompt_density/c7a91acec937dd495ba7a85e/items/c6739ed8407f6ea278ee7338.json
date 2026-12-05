@@ -1,0 +1,15 @@
+{
+  "key": [
+    11171,
+    0.5
+  ],
+  "value": {
+    "feature": 11171,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number? Also, can you explain how",
+    "random_text": " the following problem: Given a set of points in a plane, how can I find the point that minimizes the sum of the distances to all the",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    26603,
+    0.5
+  ],
+  "value": {
+    "feature": 26603,
+    "alpha": 0.5,
+    "feature_text": " the following question: Let $X$ be a topological space and $A\\subset X$ be a subset. If $A$ is closed in $X$, then $A$ is closed in $ to $X$? \nA: If $X$ is a top space, then $A$ is closed in $X$ if and to $X$.\nB: If $X$ is a top space, then $A$ is closed in $X$ if and",
+    "random_text": " buying a new car. I have a current car that is 5 years old and has 100,000 miles on it. I have a new car that I want to buy for $15,000. The current car is worth $5,000, and I estimate that it will be worth $2,000 in 5 years. The new car will be driven 15,000 miles per year and will be worth",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

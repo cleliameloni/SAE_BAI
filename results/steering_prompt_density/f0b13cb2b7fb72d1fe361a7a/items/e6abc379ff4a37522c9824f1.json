@@ -1,0 +1,15 @@
+{
+  "key": [
+    9302,
+    0.5
+  ],
+  "value": {
+    "feature": 9302,
+    "alpha": 0.5,
+    "feature_text": " the following question: If the probability of a person is 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "random_text": " a number. If I add 10 to it and then multiply by 3, and then subtract 10, and then multiply by 3, and then subtract 10, and then multiply by 3, and then subtract 10, and then multiply by 3, and then subtract 10, and then multiply by 3, and then subtract 10, and then multiply by 3, and then subtract 10, and then multiply by ",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

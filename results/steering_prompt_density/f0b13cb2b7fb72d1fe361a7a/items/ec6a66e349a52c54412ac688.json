@@ -1,0 +1,15 @@
+{
+  "key": [
+    24802,
+    0.25
+  ],
+  "value": {
+    "feature": 24802,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 15. What is the number?\n\nTo find the number, we need to solve the equation \\( x + 10 = 15 \\). Subtracting 10 from both sides gives us \\( x = 15 - 10 \\), so the number is 5.\n\nI am thinking about a number. If I subtract 10 from it, I get 15. What is the",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we need to determine what value, when added to 10, results in 100. This can be represented by the equation \\( x + 10 = 100 \\), where \\( x \\) is the unknown number. To solve for \\( x \\), we subtract 10 from both sides of the equation: \\(",
+    "score_feature": 7.056474208831787,
+    "score_random": 2.448215961456299,
+    "score_baseline": 7.01803731918335
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    9225,
+    0.25
+  ],
+  "value": {
+    "feature": 9225,
+    "alpha": 0.25,
+    "feature_text": " using a 1000W inverter to power a 1000W LED light. I have a 12V battery",
+    "random_text": " a number. When I divide it by 4, I get a remainder of 3. When I divide it by 3, I get a",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

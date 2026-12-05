@@ -1,0 +1,87 @@
+{
+  "accuracy": 1.0,
+  "correct": 5,
+  "n": 5,
+  "results": [
+    {
+      "idx": {
+        "story": "mc160.train.24",
+        "question": 0
+      },
+      "prompt": "Story: Chocolate was a box turtle.  Lauren found her one day on the side of the road, hiding in her old, worn shell, frightened by the cars going by.  Lauren picked Chocolate up to help her cross the street, because Lauren knew that turtles are very slow and cars are very fast.  After Lauren got Chocolate to the other side of the road, Chocolate peeked her head out of her shell and looked at the little girl.  Lauren saw that not only was Chocolate's shell worn, one of her eyes was shut.  Lauren thought Chocolate needed more help from her, so Lauren took the turtle home.  Lauren hid Chocolate in her bathtub, because she was worried that her mother would be mad. Lauren went to look up what turtles like to eat and left Chocolate alone in the bathtub.  Lauren was still looking up  turtle facts when she heard her mother call out, \"Lauren, get in here now!\"  Lauren knew she was in trouble.  But when Lauren came into the bathroom, her mother was smiling.  Lauren's mom told her that she had a turtle when she was a little girl.  Lauren and her mom took Chocolate to an animal doctor who treated sick turtles.  The doctor gave them special drops to put in Chocolate's eyes.  Lauren put the drops in Chocolate's eyes, like the doctor told her and soon the turtle's eyes were all better. Chocolate's shell was still old and worn looking, like an old shoe, but now her eyes were beautiful, like the golden jewels on Grandma's earrings. Lauren was glad that she helped Chocolate.\nQuestion: Who was Chocolate?\nA) a cat\nB) a dog\nC) a lizard\nD) a turtle\nAnswer:",
+      "ground_truth": "D",
+      "prediction": "D",
+      "logits": {
+        "A": 31.375,
+        "B": 30.0,
+        "C": 32.0,
+        "D": 37.75
+      },
+      "correct": true
+    },
+    {
+      "idx": {
+        "story": "mc160.train.37",
+        "question": 0
+      },
+      "prompt": "Story: The other day Mitch went to the store to buy his mother a big turkey. Inside the store there was food all over! Mitch could not believe his own little eyes. From the first time Mitch woke up this morning he knew that he'd be a big man someday, and getting a big turkey for his mother was the way in which he could show that he is a big man. The store had all kinds of food from chocolate bars to yummy radish. Mitch ran for the turkey section of the store with much force. \"Turkeys are good, yummy yummy in my tummy, I want to eat a big old turkey and then go to the bathroom several times!\" Mitch would cry out to strangers he met in the turkey section of the store. Then, four and a half seconds later, Mitch turned into a giant Walrus named Ted! No one knew how this could have happened, but the Walrus knew. A few years later, Mitch the now giant Walrus named Ted joined the circus and became a rich man with green in his heart. He could not think of anything else but making more money at his circus. One day Ted the giant Walrus, also known as Mitch the happy boy, remembered that his mother still wanted a big turkey for her late night breakfast. Now that Ted was a giant walrus making money hand over fist, he could buy his mommy a big old turkey for their night time breakfast. Ted the walrus also remembered that he had earlier built a time machine. Ted the giant walrus used his time machine to go back in time to buy his mother who was now a dog named Herbert. Ted's mother, Herbert loved the big turkey, but there was a small problem. Herbert the dog didn't have any teeth!\nQuestion: What are the different types of food found in the store?\nA) no food is in the story.\nB) Turkey and radishes.\nC) Turkey, chocolate, and radishes.\nD) Chocolate.\nAnswer:",
+      "ground_truth": "C",
+      "prediction": "C",
+      "logits": {
+        "A": 31.75,
+        "B": 34.75,
+        "C": 36.25,
+        "D": 32.0
+      },
+      "correct": true
+    },
+    {
+      "idx": {
+        "story": "mc160.train.20",
+        "question": 0
+      },
+      "prompt": "Story: There once was a woman named Mary. Mary's best friend was a dog named Buddy. Mary and Buddy went everywhere together. They had a lot in common. They both liked to play games like fetch and hide and seek. Neither of them liked to take a bath. Mary and Buddy enjoyed smelling flowers and eating hamburgers. But they also were very different from one another. For one thing, Buddy was a dog! Buddy liked talking to strangers and visiting new places. But Mary was shy. One day a man named John came by. Mary hid behind a tree when she saw him. Buddy tried to tell her it was okay, but she was too scared to listen. So Buddy went out to say hello to John. John was very nice and he liked the same games as Buddy. Mary watched Buddy chase after a ball John threw. She could tell John was a nice man. She wanted to play too. Buddy saw her watching and led his new friend over to Mary. John waved to Mary and brought her a flower. Mary smiled at him. She thought he was very kind and she wasn't as nervous as before. Buddy barked happily. Yay for new friends!\nQuestion: How did Mary know John was a nice man?\nA) He played with Buddy and brought her a flower.\nB) John was Mary's best friend.\nC) He liked to chase balls.\nD) He was shy.\nAnswer:",
+      "ground_truth": "A",
+      "prediction": "A",
+      "logits": {
+        "A": 37.5,
+        "B": 31.25,
+        "C": 32.25,
+        "D": 30.875
+      },
+      "correct": true
+    },
+    {
+      "idx": {
+        "story": "mc160.train.4",
+        "question": 3
+      },
+      "prompt": "Story: Two best friends lived in a small town. They grew up together and did everything together. One boy was named James, and he was a cute, fat kid who was always picked on. And then the other boy was named Alex, and he was handsome and cool. They were opposites, but they didn't care. Alex would always protect James from the bullies because James was weak.  One day, James was being teased by the bullies, Gordon and Johnny, but Alex wasn't there to save him. James didn't know what to do and was scared. But then he remembered all of the times Alex stood up for him. James looked up to Alex and he thought of him as his hero. James wanted to protect himself and not have Alex always come to help. So this time, James got up and was brave. He stood up to Gordon and Johnny and told them that he wasn't scared. The bullies didn't know what to do and then gave up. They went away to look for more fun things to do. Alex saw the whole thing and was proud of James for being brave.  Now James and Alex protect each other and stand up for each other. They still are the best of friends.\nQuestion: Why did James stand up to the bullies?\nA) Because he was weak. He wanted to be the opposite.\nB) He wanted to protect himself. He didn't want Alex to always help him.\nC) Because they grew up together. They were best friends.\nD) He wanted to not be scared. He wanted someone to be proud of him.\nAnswer:",
+      "ground_truth": "B",
+      "prediction": "B",
+      "logits": {
+        "A": 31.625,
+        "B": 37.25,
+        "C": 32.25,
+        "D": 32.75
+      },
+      "correct": true
+    },
+    {
+      "idx": {
+        "story": "mc160.train.50",
+        "question": 0
+      },
+      "prompt": "Story: Billy had a pet turtle that he took good care of, everyday.  His turtle's name was Tumble.  Tumble liked to walk around outside in the garden and dig small holes to sleep in.  Billy loved Tumble and would visit him outside when he got home from school. Tumble's favorite food was oatmeal.  So, every day after school, Billy would make Tumble a big bowl of oatmeal and take it outside for Tumble to enjoy.  Tumble would see Billy and walk up to him as fast as a turtle can go.  Billy would put the bowl down and wait for Tumble to come up to the bowl to eat from it. When Tumble reached the bowl, he put his nose on it.  But, the oatmeal was too hot to eat.  Billy reached down and blew on the hot oatmeal, to cool it down for Tumble to eat.  Once the oatmeal was cool enough, Tumble could dig in and eat his big bowl of oatmeal.  Billy loved to watch as Tumble ate his bowl of oatmeal, because Billy took good care of Tumble, everyday.\nQuestion: Why couldn't Tumble eat his oatmeal, at first?\nA) The oatmeal was too hot to eat\nB) he didn't like hot oatmeal\nC) it wasn't his turtle bowl\nD) his nose was too big for the bowl\nAnswer:",
+      "ground_truth": "A",
+      "prediction": "A",
+      "logits": {
+        "A": 37.25,
+        "B": 30.625,
+        "C": 30.25,
+        "D": 30.125
+      },
+      "correct": true
+    }
+  ]
+}

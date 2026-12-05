@@ -1,0 +1,15 @@
+{
+  "key": [
+    24950,
+    0.5
+  ],
+  "value": {
+    "feature": 24950,
+    "alpha": 0.5,
+    "feature_text": " a number. I will call it \\( A \\). I will call it a \"good number.\" If I choose a good number, I will call it a \"good number.\" If I choose a good number, I will call it a \"good number.\" If I choose a good number, I will call it a \"good number.\" If I choose a good number, I will call it a \"good number.\" If I choose a good number, I will call it a \"good number.\"",
+    "random_text": " a number. If I add 1000 to the number, it becomes 10000. What is the number?\n\nTo find the number, we need to understand the relationship between the given numbers. The problem states that if you add 1000 to a number, it becomes 10000. This can be written as an equation: \\( x + 1000 = 10000 \\). To solve for \\( x",
+    "score_feature": 3.5010178089141846,
+    "score_random": 0.0,
+    "score_baseline": 8.35323715209961
+  }
+}

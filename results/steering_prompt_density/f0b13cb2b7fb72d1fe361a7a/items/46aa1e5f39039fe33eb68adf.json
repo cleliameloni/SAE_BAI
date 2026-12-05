@@ -1,0 +1,15 @@
+{
+  "key": [
+    10290,
+    0.25
+  ],
+  "value": {
+    "feature": 10290,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, multiply the result by 2, subtract 1, and then divide by 2, I get 1. What is the number?\n\nLet's denote the number as \\( x \\). According to the problem, we can set up the following equation based on the operations described:\n\n1. Add 1 to \\( x \\): \\( x + 1 \\)\n2. Multiply the result by 2: \\( 2(x + 1",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we need to solve the equation \\( x + 10 = 100 \\). We can do this by subtracting 10 from both sides of the equation. This gives us \\( x = 100 - 10 \\), which simplifies to \\( x = 90 \\). Therefore, the number is 9",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 5.5059356689453125
+  }
+}

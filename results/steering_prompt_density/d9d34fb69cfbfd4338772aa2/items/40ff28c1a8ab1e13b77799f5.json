@@ -1,0 +1,15 @@
+{
+  "key": [
+    27507,
+    0.5
+  ],
+  "value": {
+    "feature": 27507,
+    "alpha": 0.5,
+    "feature_text": " a number that is 100 more than 100. What is the number?\n\nThe number is 100 + 1",
+    "random_text": " the following problem: Let \\( f \\) be a continuous function on \\([0,1]\\) and \\( f(0) = 0",
+    "score_feature": 0.0,
+    "score_random": 19.021820068359375,
+    "score_baseline": 0.0
+  }
+}

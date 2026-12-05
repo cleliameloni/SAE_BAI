@@ -1,0 +1,15 @@
+{
+  "key": [
+    21060,
+    0.5
+  ],
+  "value": {
+    "feature": 21060,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10, I get 15. If I add 10, I get 15. If",
+    "random_text": " a number. It is a multiple of 10, and the sum of its digits is 10. What is the number?\n\nTo find",
+    "score_feature": 5.679327487945557,
+    "score_random": 0.0,
+    "score_baseline": 4.035830020904541
+  }
+}

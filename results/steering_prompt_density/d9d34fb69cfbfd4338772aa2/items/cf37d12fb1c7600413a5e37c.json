@@ -1,0 +1,15 @@
+{
+  "key": [
+    23327,
+    0.25
+  ],
+  "value": {
+    "feature": 23327,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 16, the remainder is 11. What is the smallest number I could be thinking of?\n\n",
+    "random_text": " a number. When I divide it by 4, then subtract 7, and finally add 24, I get 25. What",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

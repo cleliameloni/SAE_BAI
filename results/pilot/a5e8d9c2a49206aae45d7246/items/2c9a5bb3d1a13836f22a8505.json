@@ -1,0 +1,12 @@
+{
+  "key": [
+    "I am thinking about",
+    0
+  ],
+  "value": {
+    "prompt": "I am thinking about",
+    "alpha": 0,
+    "text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we can set",
+    "score": 18.170576095581055
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    31564,
+    0.25
+  ],
+  "value": {
+    "feature": 31564,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we need to determine what number, when increased by 1, equals 10. Let's call the number \\( x \\). According to the problem, \\( x + 1 = 10 \\). To solve for \\( x \\), we subtract 1 from both sides of the equation: \\( x = 10 - 1 \\). Therefore",
+    "random_text": " a number. When I divide it by 4, the remainder is 3. When I divide it by 5, the remainder is 4. When I divide it by 6, the remainder is 5. What is the smallest number that satisfies these conditions?\n\nTo find the smallest number that satisfies these conditions, we can use the Chinese Remainder Theorem (CRT). Let's denote the number by \\( x \\). According to the problem, we have the following congruences:\n",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

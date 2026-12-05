@@ -1,0 +1,15 @@
+{
+  "key": [
+    23327,
+    0.5
+  ],
+  "value": {
+    "feature": 23327,
+    "alpha": 0.5,
+    "feature_text": " the following problem: I have a set of data points that I want to plot on a graph, and I want to see that the data is not",
+    "random_text": " a number. When I divide it by 4, then subtract 7, and add 24, I get 25. What number",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    16707,
+    0.5
+  ],
+  "value": {
+    "feature": 16707,
+    "alpha": 0.5,
+    "feature_text": " a number. If I multiply it by 3, add 10, and then divide the result by 2, I get 10",
+    "random_text": " the following problem: I have a set of points in the plane, and I want to find a set of points that are as close to the original",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

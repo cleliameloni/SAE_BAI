@@ -1,0 +1,302 @@
+[
+  {
+    "feature": 7984,
+    "density": 0.011545444838702679,
+    "freq_answer": 1.0,
+    "mean_answer": 30.8751163482666
+  },
+  {
+    "feature": 21588,
+    "density": 0.007006064057350159,
+    "freq_answer": 1.0,
+    "mean_answer": 19.080190658569336
+  },
+  {
+    "feature": 5192,
+    "density": 0.01274452731013298,
+    "freq_answer": 1.0,
+    "mean_answer": 18.90015411376953
+  },
+  {
+    "feature": 23938,
+    "density": 0.004213916137814522,
+    "freq_answer": 1.0,
+    "mean_answer": 16.94078826904297
+  },
+  {
+    "feature": 17556,
+    "density": 0.043269723653793335,
+    "freq_answer": 1.0,
+    "mean_answer": 15.428051948547363
+  },
+  {
+    "feature": 2721,
+    "density": 0.007982458919286728,
+    "freq_answer": 1.0,
+    "mean_answer": 15.346173286437988
+  },
+  {
+    "feature": 5043,
+    "density": 0.005721333436667919,
+    "freq_answer": 1.0,
+    "mean_answer": 14.784075736999512
+  },
+  {
+    "feature": 9647,
+    "density": 0.004368084017187357,
+    "freq_answer": 1.0,
+    "mean_answer": 13.895352363586426
+  },
+  {
+    "feature": 4993,
+    "density": 0.15785056352615356,
+    "freq_answer": 1.0,
+    "mean_answer": 13.055785179138184
+  },
+  {
+    "feature": 8311,
+    "density": 0.011802391149103642,
+    "freq_answer": 1.0,
+    "mean_answer": 11.288536071777344
+  },
+  {
+    "feature": 27046,
+    "density": 0.005515776574611664,
+    "freq_answer": 1.0,
+    "mean_answer": 10.656450271606445
+  },
+  {
+    "feature": 9393,
+    "density": 0.004213916137814522,
+    "freq_answer": 1.0,
+    "mean_answer": 9.41320514678955
+  },
+  {
+    "feature": 5692,
+    "density": 0.017626503482460976,
+    "freq_answer": 1.0,
+    "mean_answer": 9.033068656921387
+  },
+  {
+    "feature": 5032,
+    "density": 0.07122546434402466,
+    "freq_answer": 1.0,
+    "mean_answer": 8.942937850952148
+  },
+  {
+    "feature": 25159,
+    "density": 0.013361197896301746,
+    "freq_answer": 1.0,
+    "mean_answer": 8.717098236083984
+  },
+  {
+    "feature": 3707,
+    "density": 0.008993113413453102,
+    "freq_answer": 1.0,
+    "mean_answer": 8.523496627807617
+  },
+  {
+    "feature": 3342,
+    "density": 0.010963033884763718,
+    "freq_answer": 1.0,
+    "mean_answer": 8.48217487335205
+  },
+  {
+    "feature": 970,
+    "density": 0.01654732972383499,
+    "freq_answer": 1.0,
+    "mean_answer": 8.416672706604004
+  },
+  {
+    "feature": 2789,
+    "density": 0.046113260090351105,
+    "freq_answer": 1.0,
+    "mean_answer": 7.954365253448486
+  },
+  {
+    "feature": 32294,
+    "density": 0.06704580783843994,
+    "freq_answer": 1.0,
+    "mean_answer": 7.7726945877075195
+  },
+  {
+    "feature": 16942,
+    "density": 0.0034259480889886618,
+    "freq_answer": 1.0,
+    "mean_answer": 7.5571417808532715
+  },
+  {
+    "feature": 5490,
+    "density": 0.09585803002119064,
+    "freq_answer": 1.0,
+    "mean_answer": 7.026912212371826
+  },
+  {
+    "feature": 8753,
+    "density": 0.00484771654009819,
+    "freq_answer": 1.0,
+    "mean_answer": 6.652677536010742
+  },
+  {
+    "feature": 23059,
+    "density": 0.005704203620553017,
+    "freq_answer": 1.0,
+    "mean_answer": 6.6356658935546875
+  },
+  {
+    "feature": 7444,
+    "density": 0.04933365434408188,
+    "freq_answer": 1.0,
+    "mean_answer": 6.288179874420166
+  },
+  {
+    "feature": 24476,
+    "density": 0.07929357141256332,
+    "freq_answer": 1.0,
+    "mean_answer": 6.2836809158325195
+  },
+  {
+    "feature": 24548,
+    "density": 0.012230634689331055,
+    "freq_answer": 1.0,
+    "mean_answer": 5.646661281585693
+  },
+  {
+    "feature": 14258,
+    "density": 0.018397340551018715,
+    "freq_answer": 1.0,
+    "mean_answer": 5.515400409698486
+  },
+  {
+    "feature": 13860,
+    "density": 0.08558018505573273,
+    "freq_answer": 1.0,
+    "mean_answer": 5.475975513458252
+  },
+  {
+    "feature": 25187,
+    "density": 0.04986467584967613,
+    "freq_answer": 0.9950000047683716,
+    "mean_answer": 5.283672332763672
+  },
+  {
+    "feature": 5307,
+    "density": 0.0071944911032915115,
+    "freq_answer": 0.9950000047683716,
+    "mean_answer": 5.1851301193237305
+  },
+  {
+    "feature": 12442,
+    "density": 0.010466271080076694,
+    "freq_answer": 1.0,
+    "mean_answer": 5.1350226402282715
+  },
+  {
+    "feature": 24556,
+    "density": 0.006903285626322031,
+    "freq_answer": 0.9800000190734863,
+    "mean_answer": 4.6838603019714355
+  },
+  {
+    "feature": 11166,
+    "density": 0.04025489091873169,
+    "freq_answer": 0.9900000095367432,
+    "mean_answer": 4.627676486968994
+  },
+  {
+    "feature": 32487,
+    "density": 0.04577066749334335,
+    "freq_answer": 0.9850000143051147,
+    "mean_answer": 4.6171722412109375
+  },
+  {
+    "feature": 29382,
+    "density": 0.0811435803771019,
+    "freq_answer": 0.8450000286102295,
+    "mean_answer": 4.5881428718566895
+  },
+  {
+    "feature": 24611,
+    "density": 0.03686320036649704,
+    "freq_answer": 0.9549999833106995,
+    "mean_answer": 4.577988624572754
+  },
+  {
+    "feature": 6393,
+    "density": 0.0413169339299202,
+    "freq_answer": 0.9900000095367432,
+    "mean_answer": 4.466783046722412
+  },
+  {
+    "feature": 20109,
+    "density": 0.00793106947094202,
+    "freq_answer": 0.9399999976158142,
+    "mean_answer": 4.376225471496582
+  },
+  {
+    "feature": 29174,
+    "density": 0.005344478879123926,
+    "freq_answer": 0.9300000071525574,
+    "mean_answer": 4.370761871337891
+  },
+  {
+    "feature": 10398,
+    "density": 0.005704203620553017,
+    "freq_answer": 0.9049999713897705,
+    "mean_answer": 4.361487865447998
+  },
+  {
+    "feature": 10126,
+    "density": 0.05257117375731468,
+    "freq_answer": 0.9800000190734863,
+    "mean_answer": 4.185170650482178
+  },
+  {
+    "feature": 11230,
+    "density": 0.00637226365506649,
+    "freq_answer": 0.9750000238418579,
+    "mean_answer": 4.161974906921387
+  },
+  {
+    "feature": 1194,
+    "density": 0.010997293516993523,
+    "freq_answer": 0.9700000286102295,
+    "mean_answer": 4.151592254638672
+  },
+  {
+    "feature": 9676,
+    "density": 0.008496351540088654,
+    "freq_answer": 0.9150000214576721,
+    "mean_answer": 4.1391730308532715
+  },
+  {
+    "feature": 5670,
+    "density": 0.0037856725975871086,
+    "freq_answer": 0.9100000262260437,
+    "mean_answer": 4.083562850952148
+  },
+  {
+    "feature": 27851,
+    "density": 0.014834355562925339,
+    "freq_answer": 0.949999988079071,
+    "mean_answer": 4.05524206161499
+  },
+  {
+    "feature": 515,
+    "density": 0.009198670275509357,
+    "freq_answer": 0.9599999785423279,
+    "mean_answer": 4.039198398590088
+  },
+  {
+    "feature": 13287,
+    "density": 0.018482990562915802,
+    "freq_answer": 0.9399999976158142,
+    "mean_answer": 4.031132698059082
+  },
+  {
+    "feature": 16294,
+    "density": 0.04529103264212608,
+    "freq_answer": 0.9850000143051147,
+    "mean_answer": 3.993356943130493
+  }
+]

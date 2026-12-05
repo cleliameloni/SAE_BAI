@@ -1,0 +1,15 @@
+{
+  "key": [
+    11171,
+    0.25
+  ],
+  "value": {
+    "feature": 11171,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nLet's denote the number you are thinking of as \\( x \\). According to the problem, if you add 1 to this number, you get 10. This can be written as the equation \\( x + 1 = 10 \\). To find \\( x \\), we need to isolate it on one side of the equation. We do this by subtracting 1",
+    "random_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that \\( f(x) = f(2x) \\) for all \\( x \\in \\mathbb{R} \\). How can I prove that \\( f \\) is a constant function? Additionally, I have a few related questions: \n1. Is the function \\( f(x) = x^2 \\) a solution to the functional equation",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

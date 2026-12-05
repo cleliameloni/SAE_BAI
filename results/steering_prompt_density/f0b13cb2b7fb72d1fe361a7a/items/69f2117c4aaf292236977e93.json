@@ -1,0 +1,15 @@
+{
+  "key": [
+    29083,
+    0.5
+  ],
+  "value": {
+    "feature": 29083,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 1 to it, I get 10. How do I find the original number? Also, how do I find the number if I add 10 to it and get 11? And how do I find the number if I add 1 to it and get 10? Finally, how do I find the number if I add 10 to it and get 11?\n\nTo find the original number, you can subtract 1",
+    "random_text": " a number. If I add 3 to it, the result is 10. What is the number?\n\nTo find the number, we need to determine what number, when added to 3, equals 10. We can represent this situation with an equation: \\( x + 3 = 10 \\). To solve for \\( x \\), we need to isolate \\( x \\) on one side of the equation. This means we need to find the value of \\( x \\",
+    "score_feature": 7.754756450653076,
+    "score_random": 5.578855514526367,
+    "score_baseline": 9.873839378356934
+  }
+}

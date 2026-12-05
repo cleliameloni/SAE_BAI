@@ -1,0 +1,15 @@
+{
+  "key": [
+    22979,
+    0.5
+  ],
+  "value": {
+    "feature": 22979,
+    "alpha": 0.5,
+    "feature_text": " the following question: Is there a way to find the value of the function \\( f(x) \\) at \\( x = 0 \\) using the Taylor series expansion of the function \\( f(x) \\)? Specifically, I want to know if the Taylor series expansion of \\( f(x) \\) is \\( \\frac{1}{2} \\) or \\( \\frac{1}{2} - \\frac{1}{2} \\). How can I determine the value of \\( f",
+    "random_text": " a number. If I add 1 to it, I get 1. What is the number?\n\nThe number you are thinking of is 0. Adding 1 to 0 results in 1, which is a common starting point in mathematics. However, in many contexts, 0 is not considered a valid number due to its unique properties. For example, 0 is not a valid number in the context of real numbers because it does not satisfy the properties of a number in the same",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

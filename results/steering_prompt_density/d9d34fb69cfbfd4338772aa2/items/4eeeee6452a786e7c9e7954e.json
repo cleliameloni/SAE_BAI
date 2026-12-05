@@ -1,0 +1,15 @@
+{
+  "key": [
+    4410,
+    0.5
+  ],
+  "value": {
+    "feature": 4410,
+    "alpha": 0.5,
+    "feature_text": " of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of",
+    "random_text": " the following problem: Given a set of points in the plane, find the convex hull of the set. I have a solution that works, but I",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

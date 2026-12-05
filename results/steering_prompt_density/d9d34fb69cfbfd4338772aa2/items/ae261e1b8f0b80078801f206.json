@@ -1,0 +1,15 @@
+{
+  "key": [
+    9661,
+    0.5
+  ],
+  "value": {
+    "feature": 9661,
+    "alpha": 0.5,
+    "feature_text": " using a 1000W solar panel to charge a 12V 100Ah battery. How can I calculate the amount",
+    "random_text": " a number. When I divide it by 2, 3, 4, 5, and 6, the remainders are 1",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

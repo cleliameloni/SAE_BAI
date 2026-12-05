@@ -1,0 +1,15 @@
+{
+  "key": [
+    12050,
+    0.5
+  ],
+  "value": {
+    "feature": 12050,
+    "alpha": 0.5,
+    "feature_text": " buying a house. I have a mortgage for $100,000. I can afford to pay $1,000 per month. How much can I afford to pay? Additionally, I can afford to pay $1,000 per month. How much can I afford to pay? I can afford to pay $1,000 per month. How much can I afford to pay? I can afford to pay $1,000 per month.",
+    "random_text": " a number. I multiply it by 3, add 10, and then multiply by 2. The result is 26. What is the number?\n\nTo find the number, we can set up the equation \\( 2(3x + 10) = 26 \\). First, distribute the 2 inside the parentheses: \\( 2(3x + 10) = 6x + 20 \\). Next, divide both sides by ",
+    "score_feature": 7.240176200866699,
+    "score_random": 10.300525665283203,
+    "score_baseline": 3.0809872150421143
+  }
+}

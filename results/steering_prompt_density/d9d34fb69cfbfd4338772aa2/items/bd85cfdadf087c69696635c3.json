@@ -1,0 +1,15 @@
+{
+  "key": [
+    17316,
+    0.5
+  ],
+  "value": {
+    "feature": 17316,
+    "alpha": 0.5,
+    "feature_text": " a number. I think of a number that is 1000 more than 1000. What number am I thinking of?",
+    "random_text": " a number. If I add 10 to it, I get 15. If I subtract 10 from it, I get ",
+    "score_feature": 4.795553684234619,
+    "score_random": 5.164874076843262,
+    "score_baseline": 6.757663249969482
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "direction": "12503",
+    "alpha": 0.25,
+    "output": " a number. When I multiply it by 10, I get a number that is 100 less than 200. What"
+  },
+  {
+    "direction": "12503",
+    "alpha": 0.5,
+    "output": " a number. When I multiply it by 2, add 1, and divide by 2, the result is 1. What is the"
+  },
+  {
+    "direction": "10568",
+    "alpha": 0.25,
+    "output": " a number. If I add 10 to it, the result is 100. What is the number?\n\nTo find the number,"
+  },
+  {
+    "direction": "10568",
+    "alpha": 0.5,
+    "output": " the following problem: I have a set of 1000 numbers, and I want to know how many of them are greater than 1"
+  },
+  {
+    "direction": "7984",
+    "alpha": 0.25,
+    "output": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we"
+  },
+  {
+    "direction": "7984",
+    "alpha": 0.5,
+    "output": " a number \\( x \\). I add 1 to \\( x \\). I multiply the result by 2 and subtract 1 from the result to"
+  },
+  {
+    "direction": "random",
+    "alpha": 0.25,
+    "output": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we"
+  },
+  {
+    "direction": "random",
+    "alpha": 0.5,
+    "output": " a number. If I add 10 to it, I get 10 more than the number I am thinking of. What is the number"
+  }
+]

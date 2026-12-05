@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "model": "Qwen/Qwen3-1.7B-Base",
+  "model_revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+  "dtype": "torch.bfloat16",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "cuda": "12.8",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "huggingface_hub": "2.5.0",
+    "psutil": "7.2.2",
+    "datasets": "5.2.0",
+    "pyarrow": "25.0.1"
+  },
+  "dataset": "sagnikrayc/mctest",
+  "data_revision": "89fd33c1e1dc2b33449642372abc98ec88c25424",
+  "config": "mc160",
+  "split": "train",
+  "seed": 42,
+  "n": 5,
+  "rows_sha256": "0ed338925fd4fe13f8ed55c9d37aca5c3d1080a772fe0831748f6af2bc82bd29"
+}

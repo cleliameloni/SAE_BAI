@@ -1,0 +1,15 @@
+{
+  "key": [
+    28441,
+    0.5
+  ],
+  "value": {
+    "feature": 28441,
+    "alpha": 0.5,
+    "feature_text": " selling my old car. What are the potential profits, and how can I maximize them? Additionally, what are the risks involved, and how can I",
+    "random_text": " the following problem: Let \\( f \\) be a function defined on the interval \\([0,1]\\) and let \\( f \\) be",
+    "score_feature": 12.516409873962402,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

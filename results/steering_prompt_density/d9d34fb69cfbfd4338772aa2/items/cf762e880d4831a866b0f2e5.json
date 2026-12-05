@@ -1,0 +1,15 @@
+{
+  "key": [
+    18111,
+    0.5
+  ],
+  "value": {
+    "feature": 18111,
+    "alpha": 0.5,
+    "feature_text": " buy a new car. I have two options: a new car with a 100,000 miles on it, or a used",
+    "random_text": " the following problem: Let \\( x \\) be a real number such that \\( x^2 = 2 \\). How can I prove that \\(",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

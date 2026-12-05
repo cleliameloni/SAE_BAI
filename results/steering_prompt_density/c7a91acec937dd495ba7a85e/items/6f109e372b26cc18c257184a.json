@@ -1,0 +1,15 @@
+{
+  "key": [
+    31629,
+    0.5
+  ],
+  "value": {
+    "feature": 31629,
+    "alpha": 0.5,
+    "feature_text": " a number. When he says, \"I is 1/2 of me\", I is 1/2 of him. What is he?",
+    "random_text": " a number. When I multiply it by 17 and then add 11, I get 100. What is the number?",
+    "score_feature": 37.71794128417969,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

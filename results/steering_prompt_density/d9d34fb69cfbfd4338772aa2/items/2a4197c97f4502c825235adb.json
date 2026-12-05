@@ -1,0 +1,15 @@
+{
+  "key": [
+    21569,
+    0.5
+  ],
+  "value": {
+    "feature": 21569,
+    "alpha": 0.5,
+    "feature_text": " a number. If I increase it by 3, I get the same number. What is the number?\nTo find the number that when increased by",
+    "random_text": " a number. If I add 10 to it, subtract 10, add 10, subtract 10, and so on",
+    "score_feature": 4.978287696838379,
+    "score_random": 4.978287696838379,
+    "score_baseline": 4.978287696838379
+  }
+}

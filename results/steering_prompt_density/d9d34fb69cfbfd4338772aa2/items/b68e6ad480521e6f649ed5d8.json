@@ -1,0 +1,15 @@
+{
+  "key": [
+    21839,
+    0.5
+  ],
+  "value": {
+    "feature": 21839,
+    "alpha": 0.5,
+    "feature_text": " a number. I am thinking about a number. I am thinking about a number. I am thinking about a number. I am thinking about a number",
+    "random_text": " a number. If I add 1 to it, I get a number that is 1 more than 1. What number am I thinking of",
+    "score_feature": 0.0,
+    "score_random": 4.027233600616455,
+    "score_baseline": 0.0
+  }
+}

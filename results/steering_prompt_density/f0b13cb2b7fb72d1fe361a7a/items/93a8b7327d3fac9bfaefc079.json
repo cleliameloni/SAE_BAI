@@ -1,0 +1,15 @@
+{
+  "key": [
+    24802,
+    0.5
+  ],
+  "value": {
+    "feature": 24802,
+    "alpha": 0.5,
+    "feature_text": " a number. When I divide it by 2, I get 2. What is the number? Also, how can I solve the equation \\( x + 2 = 2 \\)? Additionally, I have a problem where a number is increased by 2, and the result is 2. What is the number? Lastly, how can I solve the equation \\( x - 2 = 2 \\)?\n\nTo solve the problem of finding a number when it is divided by 2 and",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number I am thinking of?\n\nTo find the number you are thinking of, we can set up an equation. Let's denote the unknown number by \\( x \\). According to the problem, if we add 10 to this number, we get 100. Therefore, the equation we need to solve is \\( x + 10 = 100 \\).\n\nTo",
+    "score_feature": 6.491881370544434,
+    "score_random": 0.0,
+    "score_baseline": 7.01803731918335
+  }
+}

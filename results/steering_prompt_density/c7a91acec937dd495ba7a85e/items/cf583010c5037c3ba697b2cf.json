@@ -1,0 +1,15 @@
+{
+  "key": [
+    12267,
+    0.25
+  ],
+  "value": {
+    "feature": 12267,
+    "alpha": 0.25,
+    "feature_text": " the following problem. I have a set of points in the plane, and I want to find the convex hull of these points. I know that the",
+    "random_text": " a number. When I add 2 to it, I get 10. What is the number?\n\nTo find the number, we can set",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

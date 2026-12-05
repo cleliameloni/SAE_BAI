@@ -1,0 +1,15 @@
+{
+  "key": [
+    6304,
+    0.5
+  ],
+  "value": {
+    "feature": 6304,
+    "alpha": 0.5,
+    "feature_text": " moving to the UK. Can you help us with the visa process? Additionally, I have a few other questions about travel and accommodations. We are staying",
+    "random_text": " a number. When I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "score_feature": 20.51870346069336,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

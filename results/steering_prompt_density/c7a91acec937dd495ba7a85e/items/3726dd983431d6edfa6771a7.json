@@ -1,0 +1,15 @@
+{
+  "key": [
+    7867,
+    0.5
+  ],
+  "value": {
+    "feature": 7867,
+    "alpha": 0.5,
+    "feature_text": " a number. I multiply it by 2, then add 1, and then place it in a box. I then place the box in a",
+    "random_text": " the following problem: Let \\( X \\) be a topological space and \\( A \\) a subset of \\( X \\). How can I determine",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

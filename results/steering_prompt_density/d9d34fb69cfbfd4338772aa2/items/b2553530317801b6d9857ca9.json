@@ -1,0 +1,15 @@
+{
+  "key": [
+    24623,
+    0.25
+  ],
+  "value": {
+    "feature": 24623,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 4, I get a remainder of 3. When I divide it by 5, I get a",
+    "random_text": " a number. If I add 2 to it, multiply the result by 2, subtract 2, and then divide by 2, I",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

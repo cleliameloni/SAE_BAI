@@ -1,0 +1,15 @@
+{
+  "key": [
+    30736,
+    0.5
+  ],
+  "value": {
+    "feature": 30736,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to it, and then multiply by 3, and then subtract 10, and finally divide by 3, I get 40. What is my number?\n\nLet's denote the number as \\( x \\). According to the problem, we can set up the equation step by step:\n\n1. Add 10 to the number: \\( x + 10 \\)\n2. Multiply by 3: \\( 3(x + ",
+    "random_text": " a number. If I add 1 to it, the result is divisible by 2. If I add 2 to it, the result is divisible by 3. If I add 3 to it, the result is divisible by 4. If I add 4 to it, the result is divisible by 5. If I add 5 to it, the result is divisible by 6. If I add 6 to it, the result is divisible by 7. If",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

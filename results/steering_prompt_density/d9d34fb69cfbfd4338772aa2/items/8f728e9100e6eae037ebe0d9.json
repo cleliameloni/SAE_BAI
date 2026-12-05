@@ -1,0 +1,15 @@
+{
+  "key": [
+    19937,
+    0.5
+  ],
+  "value": {
+    "feature": 19937,
+    "alpha": 0.5,
+    "feature_text": " a number. If we multiply it by 3 and then subtract 10, the result is 10. How can we find the number",
+    "random_text": " a number. If I add 10 to it, the result is 100. What is the number? Additionally, can you explain",
+    "score_feature": 10.884740829467773,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

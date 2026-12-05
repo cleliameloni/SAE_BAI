@@ -1,0 +1,15 @@
+{
+  "key": [
+    15640,
+    0.25
+  ],
+  "value": {
+    "feature": 15640,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, the result is 100. What is the number?\n\nTo find the original number, we need to reverse the operation. Since adding 10 to the number results in 100, we can subtract 10 from 100 to find the original number. Therefore, the original number is \\( 100 - 10 = 90 \\).",
+    "random_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that \\( f(x) = f(2x) \\) for all \\( x \\in \\mathbb{R} \\). How can I prove that \\( f \\) is a constant function? Additionally, I am considering the possibility that \\( f \\) might be a constant function, but I am not sure how to proceed. Can you provide some",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 2.2918238639831543
+  }
+}

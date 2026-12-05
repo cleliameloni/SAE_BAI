@@ -1,0 +1,19 @@
+{
+  "key": 10,
+  "value": {
+    "idx": {
+      "story": "mc160.train.58",
+      "question": 3
+    },
+    "prompt": "Story: Molly likes animals. She has a cat. She has a dog. She has a bird. She has a hamster. She has a bunny. Her cat's name is Kitty. Her dog's name is Spike. Her bird's name is Polly. Her hamster's name is Barry. Her bunny's name is Snowball. Kitty plays with yarn. Spike plays with a ball. Polly plays in her cage. Barry runs on his wheel. Snowball eats carrots.\nQuestion: What does Molly's dog play with?\nA) ball\nB) fish\nC) mouse\nD) paper\nAnswer:",
+    "ground_truth": "A",
+    "prediction": "A",
+    "logits": {
+      "A": 36.25,
+      "B": 30.75,
+      "C": 30.125,
+      "D": 29.375
+    },
+    "correct": true
+  }
+}

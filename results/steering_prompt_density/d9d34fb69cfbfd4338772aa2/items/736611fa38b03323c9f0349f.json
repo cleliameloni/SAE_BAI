@@ -1,0 +1,15 @@
+{
+  "key": [
+    30870,
+    0.5
+  ],
+  "value": {
+    "feature": 30870,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let \\( f \\) be a function such that \\( \\int_0^1 f(x) \\, dx = 1",
+    "random_text": " a number. If I add 100 to it and subtract 100, I get 100. If I add ",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

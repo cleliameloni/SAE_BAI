@@ -1,0 +1,15 @@
+{
+  "key": [
+    13972,
+    0.25
+  ],
+  "value": {
+    "feature": 13972,
+    "alpha": 0.25,
+    "feature_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a continuous function. Pro",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we need to",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

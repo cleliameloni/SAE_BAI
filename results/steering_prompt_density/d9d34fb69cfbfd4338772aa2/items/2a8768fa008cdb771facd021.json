@@ -1,0 +1,15 @@
+{
+  "key": [
+    4704,
+    0.5
+  ],
+  "value": {
+    "feature": 4704,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let \\( f \\) be a function defined on the interval \\([0,1]\\) and let \\( g \\) be",
+    "random_text": " a number. It is a two-digit number. The sum of its digits is 10. The number is divisible by 5. What is",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

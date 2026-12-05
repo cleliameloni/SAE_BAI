@@ -1,0 +1,15 @@
+{
+  "key": [
+    29639,
+    0.5
+  ],
+  "value": {
+    "feature": 29639,
+    "alpha": 0.5,
+    "feature_text": " the following problem: I have a set of points in 3D space, and I want to find the closest point to each point. I want",
+    "random_text": " the following problem: Given a set of points in a 2D plane, how can I find the largest circle that can be inscribed in a",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    14305,
+    0.5
+  ],
+  "value": {
+    "feature": 14305,
+    "alpha": 0.5,
+    "feature_text": " the following question: Is the following statement true or false? \"The sum of the angles of a triangle is 180 degrees\" in the",
+    "random_text": " a number. If I add 10 to it, the result is 10. What is the number? Additionally, I have several other",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

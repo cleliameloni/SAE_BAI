@@ -1,0 +1,15 @@
+{
+  "key": [
+    8668,
+    0.5
+  ],
+  "value": {
+    "feature": 8668,
+    "alpha": 0.5,
+    "feature_text": " a number. When I multiply it by 10, I get a number that is 1000 more than the number I get when",
+    "random_text": " the following problem: Let $f(x)$ be a function defined on the interval $[0, 1]$ such that $f(x) =",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

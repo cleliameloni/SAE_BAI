@@ -1,0 +1,15 @@
+{
+  "key": [
+    19186,
+    0.25
+  ],
+  "value": {
+    "feature": 19186,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 4, I get a remainder of 3. When I divide it by 5, I get a remainder of 4. When I divide it by 6, I get a remainder of 5. What is the number?\n\nTo solve this problem, we need to find a number \\( x \\) that satisfies the following conditions:\n- \\( x \\equiv 3 \\pmod{4} \\)\n- \\( x \\equiv 4 \\",
+    "random_text": " a number. When I divide it by 4, the remainder is 3. When I divide it by 3, the remainder is 2. When I divide it by 2, the remainder is 1. What is the smallest number that satisfies these conditions?\n\nTo find the smallest number that satisfies these conditions, we need to solve the system of congruences:\n\\[ x \\equiv 3 \\pmod{4} \\]\n\\[ x \\equiv 2 \\pmod{",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

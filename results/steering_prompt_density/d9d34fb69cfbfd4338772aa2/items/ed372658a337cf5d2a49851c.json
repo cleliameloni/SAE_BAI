@@ -1,0 +1,15 @@
+{
+  "key": [
+    13093,
+    0.5
+  ],
+  "value": {
+    "feature": 13093,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let $f: \\mathbb{R} \\to \\mathbb{R}$ be a function such that $f(x",
+    "random_text": " a number. If I add 1 to it, I get the number 1. What is the number I am thinking about?\n\nLet's denote",
+    "score_feature": 2.912341594696045,
+    "score_random": 2.4857215881347656,
+    "score_baseline": 2.4857215881347656
+  }
+}

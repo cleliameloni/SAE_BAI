@@ -1,0 +1,15 @@
+{
+  "key": [
+    31629,
+    0.5
+  ],
+  "value": {
+    "feature": 31629,
+    "alpha": 0.5,
+    "feature_text": " a number. When he says, \"I is 1/2 of me\", I is 1/2 of him. What is he? To solve this problem, let's set up an equation based on the information given. Let \\( h \\ be the number he is thinking of. According says, \"He is 1/2 of him.\" This means that \\( h = \\frac{1}{2} \\times h \\.\n\nThis can be written as:\n\\[ h = \\",
+    "random_text": " a number. When I multiply it by 17 and then add 11, I get 100. What is the number? Additionally, I need to find the number of ways to arrange the letters in the word \"MATH\" and then multiply that by 17. I also need to find the number of ways to arrange the letters in the word \"MATH\" and then add 11. I need to find the number of ways to arrange the letters in",
+    "score_feature": 37.78608703613281,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

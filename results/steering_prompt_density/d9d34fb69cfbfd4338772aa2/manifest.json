@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "model": "Qwen/Qwen3-1.7B-Base",
+  "model_revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+  "dtype": "torch.bfloat16",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+  "cuda": "12.8",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "huggingface_hub": "2.5.0",
+    "psutil": "7.2.2"
+  },
+  "sae": "Qwen/SAE-Res-Qwen3-1.7B-Base-W32K-L0_100",
+  "sae_revision": "2756a49850d1d0288a18e561783deae0d810791e",
+  "layer": 14,
+  "top_k": 100,
+  "sae_dtype": "float32",
+  "skip_first": true,
+  "reference": "The Eiffel Tower is one of the most famous monuments in Paris.",
+  "generation": {
+    "sampling": false,
+    "max_new_tokens": 30
+  },
+  "extraction": "c45903ace5ae79b13823f6ac",
+  "selection": [
+    {
+      "feature": 23327,
+      "density": 0.010432012379169464
+    },
+    {
+      "feature": 32030,
+      "density": 0.012282024137675762
+    },
+    {
+      "feature": 8668,
+      "density": 0.010414882563054562
+    },
+    {
+      "feature": 17810,
+      "density": 0.011425537057220936
+    },
+    {
+      "feature": 2008,
+      "density": 0.005481516942381859
+    },
+    {
+      "feature": 21569,
+      "density": 0.010020898655056953
+    },
+    {
+      "feature": 26819,
+      "density": 0.015622323378920555
+    },
+    {
+      "feature": 17316,
+      "density": 0.005412998143583536
+    },
+    {
+      "feature": 12427,
+      "density": 0.0050018844194710255
+    },
+    {
+      "feature": 9225,
+      "density": 0.012144986540079117
+    },
+    {
+      "feature": 4492,
+      "density": 0.0053102197125554085
+    },
+    {
+      "feature": 4704,
+      "density": 0.006115317344665527
+    },
+    {
+      "feature": 27507,
+      "density": 0.018465859815478325
+    },
+    {
+      "feature": 5757,
+      "density": 0.011853780597448349
+    },
+    {
+      "feature": 4410,
+      "density": 0.00962691381573677
+    },
+    {
+      "feature": 19176,
+      "density": 0.0191339198499918
+    },
+    {
+      "feature": 18144,
+      "density": 0.007143101654946804
+    },
+    {
+      "feature": 30870,
+      "density": 0.006475042086094618
+    },
+    {
+      "feature": 21839,
+      "density": 0.006475042086094618
+    },
+    {
+      "feature": 25039,
+      "density": 0.021103840321302414
+    },
+    {
+      "feature": 24623,
+      "density": 0.008325054310262203
+    },
+    {
+      "feature": 27259,
+      "density": 0.006697728764265776
+    },
+    {
+      "feature": 6304,
+      "density": 0.0471067875623703
+    },
+    {
+      "feature": 18925,
+      "density": 0.01766076311469078
+    },
+    {
+      "feature": 8184,
+      "density": 0.006783377379179001
+    },
+    {
+      "feature": 12653,
+      "density": 0.006817637011408806
+    },
+    {
+      "feature": 13093,
+      "density": 0.01663297787308693
+    },
+    {
+      "feature": 11843,
+      "density": 0.014645928516983986
+    },
+    {
+      "feature": 608,
+      "density": 0.015108431689441204
+    },
+    {
+      "feature": 26336,
+      "density": 0.006149576976895332
+    },
+    {
+      "feature": 24528,
+      "density": 0.014012128114700317
+    },
+    {
+      "feature": 19937,
+      "density": 0.026825174689292908
+    },
+    {
+      "feature": 20479,
+      "density": 0.018191784620285034
+    },
+    {
+      "feature": 29639,
+      "density": 0.007125972304493189
+    },
+    {
+      "feature": 16707,
+      "density": 0.005515776574611664
+    },
+    {
+      "feature": 422,
+      "density": 0.009729692712426186
+    },
+    {
+      "feature": 26851,
+      "density": 0.005207441281527281
+    },
+    {
+      "feature": 20721,
+      "density": 0.006286615040153265
+    },
+    {
+      "feature": 14305,
+      "density": 0.009010243229568005
+    },
+    {
+      "feature": 26652,
+      "density": 0.03528726473450661
+    },
+    {
+      "feature": 18111,
+      "density": 0.006903285626322031
+    },
+    {
+      "feature": 24645,
+      "density": 0.02134365774691105
+    },
+    {
+      "feature": 7609,
+      "density": 0.011939429678022861
+    },
+    {
+      "feature": 7193,
+      "density": 0.009935249574482441
+    },
+    {
+      "feature": 32608,
+      "density": 0.005464387126266956
+    },
+    {
+      "feature": 26725,
+      "density": 0.005498646758496761
+    },
+    {
+      "feature": 30059,
+      "density": 0.019801979884505272
+    },
+    {
+      "feature": 9661,
+      "density": 0.009712562896311283
+    },
+    {
+      "feature": 590,
+      "density": 0.006526431068778038
+    },
+    {
+      "feature": 7657,
+      "density": 0.006714858114719391
+    }
+  ],
+  "prompt": "I am thinking about",
+  "alphas": [
+    0.25,
+    0.5
+  ],
+  "res_norm": 190.25924682617188,
+  "random_control": "cpu_seed_equal_to_feature"
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    9446,
+    0.5
+  ],
+  "value": {
+    "feature": 9446,
+    "alpha": 0.5,
+    "feature_text": " a number. It is a two-digit number, and it is 10 more than the first number. This time, it is a three-digit number, and it is 100 more than the first number. What is the final number?\n\nLet's denote the first number as \\( x \\). The second number is \\( x + 10 \\), which is a two-digit number. Now, let's denote the third number as \\( x + 100 \\), which",
+    "random_text": " buying a house in the UK, but I am concerned about the high property prices. What are the alternatives to buying a house, and how can I manage my finances to avoid over-investing? Additionally, I am considering buying a house in the UK but am worried about the high property prices. What are the alternatives to buying a house, and how can I manage my finances to avoid over-investing? I am also considering buying a house in the UK but am worried about the high property",
+    "score_feature": 16.08331298828125,
+    "score_random": 3.7207112312316895,
+    "score_baseline": 0.0
+  }
+}

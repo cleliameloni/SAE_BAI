@@ -1,0 +1,15 @@
+{
+  "key": [
+    9446,
+    0.5
+  ],
+  "value": {
+    "feature": 9446,
+    "alpha": 0.5,
+    "feature_text": " a number. It is a two-digit number, and it is 10 more than the first number. This time, it is a three-digit",
+    "random_text": " buying a house in the UK, but I am concerned about the high property prices. What are the alternatives to buying a house, and how can I",
+    "score_feature": 15.780146598815918,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    24802,
+    0.5
+  ],
+  "value": {
+    "feature": 24802,
+    "alpha": 0.5,
+    "feature_text": " a number. When I divide it by 2, I get 2. What is the number? Also, how can I solve the equation \\(",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number I am thinking of?\n\nTo find",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

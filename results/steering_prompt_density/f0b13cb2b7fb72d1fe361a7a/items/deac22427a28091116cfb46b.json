@@ -1,0 +1,15 @@
+{
+  "key": [
+    30117,
+    0.5
+  ],
+  "value": {
+    "feature": 30117,
+    "alpha": 0.5,
+    "feature_text": " a number. It is a two-digit number. The sum of the digits is 10. The product of the digits is 24. What is the number?\n\nTo find the two-digit number where the sum of the digits is 10 and the product of the digits is 24, we can set up the following equations:\n\\[ x + y = 10 \\]\n\\[ xy = 24 \\]\n\nWe can solve this by finding pairs of factors of 2",
+    "random_text": " a number. If I add 2 to the number, multiply the result by 3, subtract 5, divide by 2, and then add 7, I get 20. How can I find the number, and can you explain how the equation works step by step?\n\nTo solve this, let's denote the unknown number as \\( x \\). The equation based on the given operations is \\( 3(x + 2) - 5 = 20 \\). Let",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

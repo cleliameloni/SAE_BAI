@@ -1,0 +1,15 @@
+{
+  "key": [
+    24950,
+    0.25
+  ],
+  "value": {
+    "feature": 24950,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 10. What is the number? Additionally, I have a number that is 10 more than 100. What is the number? Also, I have a number that is 10 less than 100. What is the number? Furthermore, I have a number that is 10 more than 10. What is the number? Moreover, I have a number that is 1",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we need to determine what number, when increased by 10, equals 100. This can be represented by the equation \\( x + 10 = 100 \\). To solve for \\( x \\), we subtract 10 from both sides of the equation: \\( x = 100 - 10 \\",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 8.35323715209961
+  }
+}

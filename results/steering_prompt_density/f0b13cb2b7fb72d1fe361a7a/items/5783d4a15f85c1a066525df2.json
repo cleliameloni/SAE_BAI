@@ -1,0 +1,15 @@
+{
+  "key": [
+    13020,
+    0.25
+  ],
+  "value": {
+    "feature": 13020,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 5, I get a remainder of 3. When I divide it by 7, I get a remainder of 5. When I divide it by 9, I get a remainder of 7. What is the smallest number that satisfies these conditions?\n\nTo find the smallest number that satisfies these conditions, we can use the Chinese Remainder Theorem (CRT). Let's denote the number as \\( x \\). The conditions given are:\n- \\(",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we need to solve the equation \\( x + 1 = 10 \\). Subtracting 1 from both sides gives us \\( x = 9 \\). Therefore, the number is 9.\n\nI am thinking about a number. If I add 1 to it, I get 11. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

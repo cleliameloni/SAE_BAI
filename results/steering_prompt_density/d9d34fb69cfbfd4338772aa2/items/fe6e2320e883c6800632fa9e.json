@@ -1,0 +1,15 @@
+{
+  "key": [
+    26725,
+    0.5
+  ],
+  "value": {
+    "feature": 26725,
+    "alpha": 0.5,
+    "feature_text": " the following problem: I have a set of 10000000000000000000",
+    "random_text": " buying a house. What factors should I consider, and how can I make an informed decision? Additionally, what are the key considerations for buying a house",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    590,
+    0.5
+  ],
+  "value": {
+    "feature": 590,
+    "alpha": 0.5,
+    "feature_text": " a number. The number is a multiple of 10, and the number is less than 100. The number is also a multiple",
+    "random_text": " a number. When I multiply it by 10, I get a number that is 1000 more than the number I get when",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

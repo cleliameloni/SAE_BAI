@@ -1,0 +1,15 @@
+{
+  "key": [
+    13020,
+    0.5
+  ],
+  "value": {
+    "feature": 13020,
+    "alpha": 0.5,
+    "feature_text": " a number. When I divide it by 3, I get 100. What is the number? Also, what is the result of 100 divided by 3? Is there a sound made when dividing by 3? What is the result of 100 divided by 300? What is the result of 100 divided by 3000? What is the result of 100 divided by 30000",
+    "random_text": " a number. If I add 1 to it, I get 1. What is the number? Also, I am thinking of a number. If I add 1 to it, I get 1. What is the number? Additionally, I am thinking of a number. If I add 1 to it, I get 1. What is the number? I am thinking of a number. If I add 1 to it, I get 1. What is the number?",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

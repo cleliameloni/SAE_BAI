@@ -1,0 +1,19 @@
+{
+  "key": 164,
+  "value": {
+    "idx": {
+      "story": "mc160.train.1",
+      "question": 1
+    },
+    "prompt": "Story: Lisa has a pet cat named Whiskers. Whiskers is black with a white spot on her chest. Whiskers also has white paws that look like little white mittens.  Whiskers likes to sleep in the sun on her favorite chair. Whiskers also likes to drink creamy milk.  Lisa is excited because on Saturday, Whiskers turns two years old.  After school on Friday, Lisa rushes to the pet store. She wants to buy Whiskers' birthday presents. Last year, she gave Whiskers a play mouse and a blue feather.  For this birthday, Lisa is going to give Whiskers a red ball of yarn and a bowl with a picture of a cat on the side. The picture is of a black cat. It looks a lot like Whiskers.\nQuestion: What does Whiskers like to do?\nA) Sleep in the sun and drink creamy milk\nB) Play\nC) Drink\nD) Sleep\nAnswer:",
+    "ground_truth": "A",
+    "prediction": "A",
+    "logits": {
+      "A": 37.0,
+      "B": 33.5,
+      "C": 31.5,
+      "D": 33.25
+    },
+    "correct": true
+  }
+}

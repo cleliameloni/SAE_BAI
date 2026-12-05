@@ -1,0 +1,15 @@
+{
+  "key": [
+    26603,
+    0.5
+  ],
+  "value": {
+    "feature": 26603,
+    "alpha": 0.5,
+    "feature_text": " the following question: Let $X$ be a topological space and $A\\subset X$ be a subset. If $A$ is closed",
+    "random_text": " buying a new car. I have a current car that is 5 years old and has 100,000 miles on it.",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

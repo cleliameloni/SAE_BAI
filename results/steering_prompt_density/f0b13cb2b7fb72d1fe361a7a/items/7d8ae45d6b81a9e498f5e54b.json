@@ -1,0 +1,15 @@
+{
+  "key": [
+    6335,
+    0.25
+  ],
+  "value": {
+    "feature": 6335,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we need to subtract 10 from 100. So, \\( 100 - 10 = 90 \\). Therefore, the number is 90.\n\nI am thinking about a number. If I add 10 to it, I get 10. What is the number?\n\nTo find the number,",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number? Also, I have a number. If I add 1 to it, I get 11. What is the number? Additionally, I have a number. If I add 1 to it, I get 12. What is the number? Furthermore, I have a number. If I add 1 to it, I get 13. What is the number?",
+    "score_feature": 0.0,
+    "score_random": 3.8035545349121094,
+    "score_baseline": 3.8035545349121094
+  }
+}

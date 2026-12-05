@@ -1,0 +1,15 @@
+{
+  "key": [
+    13972,
+    0.5
+  ],
+  "value": {
+    "feature": 13972,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a continuous function. How can I show that \\( f(x) = 0 \\) for all \\( x \\in \\mathbb{R} \\)? Can you provide a detailed explanation and a counterexample?\n\nTo show that \\( f(x) = 0 \\) for all \\( x \\in \\mathbb{R} \\), we need to consider the properties",
+    "random_text": " a number. If I add 1 to it, I get 10. How can I find the number, and what is the result of adding 1 to 10?\n\nTo find the number, you need to add 1 to the number and then add 1 to it again. This can be represented as \\( 10 + 1 = 11 \\). Therefore, the result of adding 1 to 10 is 11. The number you are",
+    "score_feature": 4.852475166320801,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

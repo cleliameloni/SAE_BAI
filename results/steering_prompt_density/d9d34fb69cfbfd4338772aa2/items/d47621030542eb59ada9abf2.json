@@ -1,0 +1,15 @@
+{
+  "key": [
+    20721,
+    0.5
+  ],
+  "value": {
+    "feature": 20721,
+    "alpha": 0.5,
+    "feature_text": " the history of the first time I saw a movie that I remember clearly. I think it was the 1950s, but I can",
+    "random_text": " a number. If I add 1 to it, I get 10. What is the number? Also, can you explain how you arrived",
+    "score_feature": 18.646875381469727,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

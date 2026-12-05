@@ -1,0 +1,15 @@
+{
+  "key": [
+    7138,
+    0.5
+  ],
+  "value": {
+    "feature": 7138,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to it, I get 100. What is the number? Can you also explain how to solve similar problems using algebra?\n\nLet's start with the problem you're thinking about. If you add 10 to a number and get 100, you can set up an equation. Let's call the number you're thinking of \\( x \\). So, if you add 10 to \\( x \\), you get 1",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we need to set up an equation where the unknown number is represented by a variable. Let's denote the unknown number as \\( x \\). According to the problem, adding 10 to this number results in 100. Therefore, the equation is \\( x + 10 = 100 \\). To solve for \\( x \\",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    4374,
+    0.5
+  ],
+  "value": {
+    "feature": 4374,
+    "alpha": 0.5,
+    "feature_text": " a number. It is a two-digit number. The number is a multiple of 11. The number is a multiple of 13.",
+    "random_text": " a number. It is a two-digit number. It is an even number. It is divisible by 4. It is a perfect square. It",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

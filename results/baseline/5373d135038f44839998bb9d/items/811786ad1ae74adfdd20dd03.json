@@ -1,0 +1,19 @@
+{
+  "key": 45,
+  "value": {
+    "idx": {
+      "story": "mc160.train.15",
+      "question": 2
+    },
+    "prompt": "Story: John bought a new puppy. He named the new puppy Spike. Spike was a good dog and minded John. John took Spike to the pond behind his house. Spike loved playing in the water. John would throw the frisbee to Spike. He would also throw a bone to Spike. Spike loved running. Jessica came to the pond to visit John. Jessica and Tom always played with John. Jessica was John's best friend. They both loved Spike and Spike loved them. Jessica brought lunch to the pond. She also brought colas to the pond. They ate and Spike sat by them being a good dog. When they were done eating they packed their lunch up. They put Spike on his leash and they went home.\nQuestion: What did John throw to Spike?\nA) Leash\nB) Frisbee and Bone\nC) Colas\nD) Lunch\nAnswer:",
+    "ground_truth": "B",
+    "prediction": "B",
+    "logits": {
+      "A": 30.125,
+      "B": 36.5,
+      "C": 28.25,
+      "D": 28.25
+    },
+    "correct": true
+  }
+}

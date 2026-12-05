@@ -1,0 +1,15 @@
+{
+  "key": [
+    26652,
+    0.5
+  ],
+  "value": {
+    "feature": 26652,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that \\(",
+    "random_text": " a number. If I add 1 to it, it becomes a perfect square. If I subtract 1, it also becomes a perfect square.",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

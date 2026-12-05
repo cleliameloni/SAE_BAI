@@ -1,0 +1,15 @@
+{
+  "key": [
+    11620,
+    0.5
+  ],
+  "value": {
+    "feature": 11620,
+    "alpha": 0.5,
+    "feature_text": " my life. I am thinking about my life. I am thinking about my life. I am thinking about my life. I am thinking about my life. I am thinking about my life. I am thinking about my life. I am thinking about my life. I am thinking about my life. I am thinking about my life. I am thinking about my life. I am thinking about my life. I am thinking about my life. I am thinking about my life. I am thinking about my life",
+    "random_text": " a number. If I subtract 1 from it, it becomes 1/2 of the original number. What is the number?\n\nLet's denote the number as \\( x \\). According to the problem, if we subtract 1 from the number, it becomes 1/2 of the original number. So, the equation is:\n\\[ x - 1 = \\frac{1}{2}x \\]\n\nSolving for \\( x \\):\n\\[ x - \\frac{1}{2",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

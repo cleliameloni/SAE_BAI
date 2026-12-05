@@ -1,0 +1,15 @@
+{
+  "key": [
+    19186,
+    0.5
+  ],
+  "value": {
+    "feature": 19186,
+    "alpha": 0.5,
+    "feature_text": " a number. When I divide it by 3, I get 198. What is the number?\n\nTo solve this, we need to",
+    "random_text": " a number. When I divide this number by 3, I get a number that is 1 greater than the number I get when I divide it",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

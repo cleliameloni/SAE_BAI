@@ -1,0 +1,15 @@
+{
+  "key": [
+    15918,
+    0.5
+  ],
+  "value": {
+    "feature": 15918,
+    "alpha": 0.5,
+    "feature_text": " a number. It is a two-digit number. The sum of the digits is 10. The product of the digits is 21. What is the number? - Quora\nI am thinking about a number. It is a two-digit number. The sum of the digits is 10. The product of the digits is 21. What is the number?\nAd by The Penny Hoarder\nShould you take out a loan on Airbnb?\n1 Answer\nBest\n",
+    "random_text": " a number. It is a two-digit number. The tens digit is 3 more than the ones digit. The sum of the digits is 11. What is the number?\n\nLet's solve this step by step. We know that the tens digit is 3 more than the ones digit, and the sum of the digits is 11. Let's denote the tens digit as \\( t \\) and the ones digit as \\( o \\). According to the problem, we have two equations",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

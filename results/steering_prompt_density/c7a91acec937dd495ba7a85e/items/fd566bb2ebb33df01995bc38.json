@@ -1,0 +1,15 @@
+{
+  "key": [
+    11171,
+    0.25
+  ],
+  "value": {
+    "feature": 11171,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, I get 10. What is the number?\n\nLet's denote the number you are thinking",
+    "random_text": " the following problem: Let \\( f: \\mathbb{R} \\to \\mathbb{R} \\) be a function such that \\(",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

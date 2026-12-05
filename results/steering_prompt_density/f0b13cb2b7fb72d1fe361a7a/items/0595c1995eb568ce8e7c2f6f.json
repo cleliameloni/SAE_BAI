@@ -1,0 +1,15 @@
+{
+  "key": [
+    12050,
+    0.25
+  ],
+  "value": {
+    "feature": 12050,
+    "alpha": 0.25,
+    "feature_text": " buying a house. I have a mortgage of $100,000, and I have $10,000 in savings. I can afford to spend $1,000 per month on a house. How much can I afford to spend on a house, and what is the maximum amount I can borrow? Additionally, how much can I afford to spend on a house if I have $20,000 in savings and can afford to spend $2",
+    "random_text": " a number. When I divide it by 2, I get a number that is 2 less than 10. What is the number?\n\nTo solve this problem, let's break it down step by step. First, we need to determine what number is 2 less than 10. This can be calculated as \\(10 - 2 = 8\\). Next, we need to find the number that, when divided by 2, gives us 8. Let's",
+    "score_feature": 8.406222343444824,
+    "score_random": 7.140514850616455,
+    "score_baseline": 3.0809872150421143
+  }
+}

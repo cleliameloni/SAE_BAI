@@ -1,0 +1,15 @@
+{
+  "key": [
+    6335,
+    0.5
+  ],
+  "value": {
+    "feature": 6335,
+    "alpha": 0.5,
+    "feature_text": " the following problem: Let $f$ be a function such that $f(x) = x$ for all $x$ in the domain of $",
+    "random_text": " a number. If I add 10 to this number, I get 12. What is the number I am thinking of? Also,",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 3.7776718139648438
+  }
+}

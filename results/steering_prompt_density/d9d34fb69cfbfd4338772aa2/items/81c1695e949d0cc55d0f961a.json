@@ -1,0 +1,15 @@
+{
+  "key": [
+    18925,
+    0.5
+  ],
+  "value": {
+    "feature": 18925,
+    "alpha": 0.5,
+    "feature_text": " a number. It is a two-digit number. The first digit is 3 times the second digit. The number is 12. What is",
+    "random_text": " a number. When I divide it by 4, I get 12. What is the number?\n\nTo find the number, we need to",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

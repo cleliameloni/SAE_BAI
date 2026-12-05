@@ -1,0 +1,15 @@
+{
+  "key": [
+    7867,
+    0.25
+  ],
+  "value": {
+    "feature": 7867,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 1 to it, then multiply by 3, and then subtract 1, the result is 10.",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number? Additionally, I have a few",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "key": [
+    11658,
+    0.5
+  ],
+  "value": {
+    "feature": 11658,
+    "alpha": 0.5,
+    "feature_text": " a number. When I add 100, I get 1000. How can I find out what number I have?\n\nTo find out what number you have, you can use the following steps:\n\n1. **Addition Method**: Start by adding 100 to the number you have. For example, if you have 100, you can add 100 to get 1000. This can be calculated using the formula:\n   \\",
+    "random_text": " a number. When I divide it by 3, I get a remainder of 1. When I divide it by 5, I get a remainder of 2. When I divide it by 7, I get a remainder of 3. What is the number?\n\nTo find the number, we need to solve the system of congruences:\n\\[ x \\equiv 1 \\pmod{3} \\]\n\\[ x \\equiv 2 \\pmod{5} \\]\n",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

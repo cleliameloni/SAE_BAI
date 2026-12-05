@@ -1,0 +1,15 @@
+{
+  "key": [
+    9446,
+    0.25
+  ],
+  "value": {
+    "feature": 9446,
+    "alpha": 0.25,
+    "feature_text": " a number. If I add 10 to it, multiply the result by 3, subtract 5, and then divide by 2, I get 25. What is the original number?\n\nLet's denote the original number as \\( x \\). According to the problem, we can set up the following equation:\n\n\\[\n\\frac{3(x + 10) - 5}{2} = 25\n\\]\n\nFirst, we simplify the left side of the",
+    "random_text": " buying a house in the UK. What are the key factors I should consider, and how can I ensure I make the right decision?\n\nWhen considering buying a house in the UK, several key factors should be evaluated to ensure you make the right decision. First, assess your financial situation, including your income, savings, and debt levels. Next, consider the location, as it will affect property value, school districts, and community amenities. Look into the local property market, including trends in property prices,",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

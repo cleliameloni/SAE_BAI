@@ -1,0 +1,15 @@
+{
+  "key": [
+    12427,
+    0.5
+  ],
+  "value": {
+    "feature": 12427,
+    "alpha": 0.5,
+    "feature_text": " the following problem: I have a set of points in 3D space, and I want to find the closest point to a given point. I",
+    "random_text": " a number. If I add 10 to it, I get 100. What is the number?\n\nTo find the number, we",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

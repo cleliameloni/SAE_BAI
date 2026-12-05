@@ -1,0 +1,15 @@
+{
+  "key": [
+    14512,
+    0.25
+  ],
+  "value": {
+    "feature": 14512,
+    "alpha": 0.25,
+    "feature_text": " a number. When I divide it by 4, I get a number that is 2 less than the number I get when I divide it by 3. What is the number?\n\nLet's denote the number as \\( x \\). According to the problem, when you divide \\( x \\) by 4, you get a number that is 2 less than the number you get when you divide \\( x \\) by 3. We can set up the following equation to represent this relationship",
+    "random_text": " a number. When I divide it by 3, the remainder is 1. When I divide it by 4, the remainder is 2. When I divide it by 5, the remainder is 3. When I divide it by 6, the remainder is 4. When I divide it by 7, the remainder is 5. When I divide it by 8, the remainder is 6. When I divide it by 9, the remainder is 7",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

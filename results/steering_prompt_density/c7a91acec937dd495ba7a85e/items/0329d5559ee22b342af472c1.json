@@ -1,0 +1,15 @@
+{
+  "key": [
+    12267,
+    0.5
+  ],
+  "value": {
+    "feature": 12267,
+    "alpha": 0.5,
+    "feature_text": " the following question. I have a set of points in the plane. How can I find the number of points in the set? I am not sure",
+    "random_text": " a number. When I divide it by 4, I get a remainder of 3. When I divide it by 5, I get a",
+    "score_feature": 0.0,
+    "score_random": 0.0,
+    "score_baseline": 0.0
+  }
+}

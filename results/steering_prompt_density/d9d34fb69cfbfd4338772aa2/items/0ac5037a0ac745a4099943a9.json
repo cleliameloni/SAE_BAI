@@ -1,0 +1,15 @@
+{
+  "key": [
+    24528,
+    0.5
+  ],
+  "value": {
+    "feature": 24528,
+    "alpha": 0.5,
+    "feature_text": " a number. If I add 10 to this number, the result is 15. What is the number? Additionally, I have a",
+    "random_text": " the following problem: Given a set of points in the plane, how can I find the convex hull of these points? I have tried to use the",
+    "score_feature": 3.46710205078125,
+    "score_random": 0.0,
+    "score_baseline": 3.9935836791992188
+  }
+}
