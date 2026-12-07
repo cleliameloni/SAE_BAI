@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "stage": "semantic_hypotheses",
+  "protocol_version": 1,
+  "interpretation_run": "ef369c94565fdd15aab7a785",
+  "localization_run": "3629ed00077bdb37d71a3b56",
+  "selection_fingerprint": "5515ea3fea165a5f65dcdf7cd4454b642eb6e98f05eaa364d92a38eb04debc77",
+  "localization_fingerprint": "d6328934ba9f65e1667d52e77d4e7c4b633b67f12248659e1d8dc2bb7e6290b1",
+  "hypotheses_fingerprint": "34935c50af4bd687e278208c5fb196b91fa9a1a7d49618eb7a9030f890d3e7ca",
+  "method": "exploratory_qualitative_interpretation",
+  "selection_method": "post_hoc_priority",
+  "n_features": 15,
+  "n_hypotheses": 5,
+  "validated": false
+}

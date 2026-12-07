@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "stage": "token_localization",
+  "protocol_version": 1,
+  "interpretation_run": "ef369c94565fdd15aab7a785",
+  "selection_fingerprint": "5515ea3fea165a5f65dcdf7cd4454b642eb6e98f05eaa364d92a38eb04debc77",
+  "source": {
+    "sweep_run": "f0b13cb2b7fb72d1fe361a7a",
+    "fingerprints": {
+      "manifest": "f0b13cb2b7fb72d1fe361a7a0a13ccf493dffd1ca88c973737f325e30b41dbaa",
+      "steering": "87a9cee83a98e4287f8309404f6122148d9d1fdf8cdb35ca8b9c74c3c9905174"
+    },
+    "baseline_fingerprint": "cba0578bef8968961a90a07f757f8d1998d6716c2ed1866ecd52273803969fc0",
+    "records_fingerprint": "9eb5eab0b5f44882485731721050ba790a76bb291d88619486e343827a61a5bd"
+  },
+  "environment": {
+    "model": "Qwen/Qwen3-1.7B-Base",
+    "model_revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+    "dtype": "torch.bfloat16",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU",
+    "cuda": "12.8",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "transformers": "5.24.1",
+      "accelerate": "1.16.0",
+      "huggingface_hub": "2.5.0",
+      "psutil": "7.2.2"
+    },
+    "sae": "Qwen/SAE-Res-Qwen3-1.7B-Base-W32K-L0_100",
+    "sae_revision": "2756a49850d1d0288a18e561783deae0d810791e",
+    "sae_dtype": "float32",
+    "layer": 14,
+    "top_k": 100,
+    "skip_first": true,
+    "driver_version": "621.47"
+  },
+  "method": {
+    "input": "continuation_only",
+    "steering": false,
+    "skip_first": true,
+    "top_k": 100,
+    "position_indexing": "zero_based_original",
+    "absolute_tolerance": 0.0001,
+    "relative_tolerance": 0.0001,
+    "zero_score_requires_exact_zero": true,
+    "function_fingerprints": {
+      "token_activations": "22aedff470325c6e24682e229a82588693211846b4740464d4320e432cb8bbc5",
+      "residuals": "0de3507c2548bedff297c4762f3caefa0fe8bc09d9d3476a833e338e61c585e7",
+      "top_features": "937f88756d4dfe9a315f1c9dc7c7fa9679404adba96f60b058da2ce858dc7f52"
+    }
+  }
+}

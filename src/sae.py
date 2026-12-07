@@ -529,6 +529,72 @@ def max_scores(model, tok, sae, text):
         scores.scatter_reduce_(0, ids.flatten(), values.flatten(), reduce="amax", include_self=True)
     return scores.cpu()
 
+def token_activations(model, tok, sae, text, feature_ids):
+    """Estrae le attivazioni TopK delle feature target
+    per token, escludendo il primo token del testo."""
+    import torch
+
+    feature_ids = sorted(set(feature_ids))
+
+    if not feature_ids:
+        raise ValueError("Nessuna feature richiesta.")
+
+    if any(not 0 <= f < WIDTH for f in feature_ids):
+        raise ValueError("ID feature non valido.")
+
+    # Tokenizzazione coerente con residuals()
+    token_ids = tok(
+        text,
+        return_tensors="pt",
+    )["input_ids"][0].tolist()[1:]
+
+    tokens = tok.convert_ids_to_tokens(token_ids)
+
+    # Estrazione delle rappresentazioni interne
+    with torch.inference_mode():
+
+        h = residuals(
+            model,
+            tok,
+            text,
+            [LAYER],
+            sae_work=True,
+        ).get(LAYER)
+
+        activations = {}
+
+        if h is None or len(h) == 0:
+
+            assert len(token_ids) == 0
+
+            activations = {
+                str(f): [] for f in feature_ids
+            }
+
+        else:
+
+            assert len(h) == len(token_ids), \
+                "Disallineamento tra token e residual."
+
+            values, ids = top_features(sae, h)
+
+            for f in feature_ids:
+
+                scores = torch.where(
+                    ids == f,
+                    values,
+                    0.0,
+                ).amax(dim=-1)
+
+                activations[str(f)] = scores.cpu().tolist()
+
+    return {
+        "feature_ids": feature_ids,
+        "positions": list(range(1, len(token_ids) + 1)),
+        "token_ids": token_ids,
+        "tokens": tokens,
+        "activations": activations,
+    }
 
 def sweep(model, tok, sae, features, run, res_norm, *, max_new_tokens=30):
     import torch

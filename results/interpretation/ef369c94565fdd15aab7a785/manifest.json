@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "stage": "semantic_feature_selection",
+  "protocol_version": 1,
+  "source": {
+    "experiment": "prompt_density",
+    "sweep_run": "f0b13cb2b7fb72d1fe361a7a",
+    "relative_path": "steering_prompt_density/f0b13cb2b7fb72d1fe361a7a",
+    "fingerprints": {
+      "manifest": "f0b13cb2b7fb72d1fe361a7a0a13ccf493dffd1ca88c973737f325e30b41dbaa",
+      "steering": "87a9cee83a98e4287f8309404f6122148d9d1fdf8cdb35ca8b9c74c3c9905174"
+    }
+  },
+  "experiment": {
+    "alpha": 0.5,
+    "max_new_tokens": 100,
+    "population_size": 50,
+    "score_definition": "max_positive_top100_activation",
+    "exclude_first_token": true
+  },
+  "stratification": {
+    "criterion": "score_feature - score_random",
+    "comparison": "exact",
+    "population_counts": {
+      "steering_wins": 15,
+      "random_wins": 9,
+      "zero_ties": 25,
+      "nonzero_ties": 1
+    },
+    "sample_quotas": {
+      "steering_wins": 5,
+      "random_wins": 5,
+      "zero_ties": 4,
+      "nonzero_ties": 1
+    },
+    "baseline_used_for_stratification": false
+  },
+  "sampling": {
+    "method": "stratified_non_proportional",
+    "algorithm": "torch.randperm",
+    "replacement": false,
+    "seed": 0,
+    "device": "cpu",
+    "torch_version": "2.11.0+cu128",
+    "single_generator": true,
+    "sort_candidates_by": "feature_id",
+    "stratum_order": [
+      "steering_wins",
+      "random_wins",
+      "zero_ties",
+      "nonzero_ties"
+    ],
+    "forced_features": [
+      25036
+    ],
+    "full_stratum_features": [
+      4624
+    ],
+    "sample_size": 15
+  },
+  "selection_fingerprint": "5515ea3fea165a5f65dcdf7cd4454b642eb6e98f05eaa364d92a38eb04debc77"
+}

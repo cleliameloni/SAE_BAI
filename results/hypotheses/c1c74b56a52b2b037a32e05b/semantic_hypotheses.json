@@ -1,0 +1,468 @@
+[
+  {
+    "feature": 13365,
+    "stratum": "steering_wins",
+    "observations": {
+      "steering": {
+        "max_score": 3.466216802597046,
+        "n_active_tokens": 2,
+        "n_tokens": 99,
+        "density": 0.020202020202020204
+      },
+      "random": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "baseline": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      }
+    },
+    "hypothesis": null,
+    "alternatives": [],
+    "evidence_conditions": [],
+    "interpretation_status": "insufficient_evidence",
+    "validation_status": "not_validated"
+  },
+  {
+    "feature": 13972,
+    "stratum": "steering_wins",
+    "observations": {
+      "steering": {
+        "max_score": 4.852475166320801,
+        "n_active_tokens": 1,
+        "n_tokens": 99,
+        "density": 0.010101010101010102
+      },
+      "random": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "baseline": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      }
+    },
+    "hypothesis": null,
+    "alternatives": [],
+    "evidence_conditions": [],
+    "interpretation_status": "insufficient_evidence",
+    "validation_status": "not_validated"
+  },
+  {
+    "feature": 21060,
+    "stratum": "steering_wins",
+    "observations": {
+      "steering": {
+        "max_score": 5.573844909667969,
+        "n_active_tokens": 3,
+        "n_tokens": 99,
+        "density": 0.030303030303030304
+      },
+      "random": {
+        "max_score": 4.390353679656982,
+        "n_active_tokens": 2,
+        "n_tokens": 99,
+        "density": 0.020202020202020204
+      },
+      "baseline": {
+        "max_score": 3.9788289070129395,
+        "n_active_tokens": 1,
+        "n_tokens": 99,
+        "density": 0.010101010101010102
+      }
+    },
+    "hypothesis": null,
+    "alternatives": [],
+    "evidence_conditions": [],
+    "interpretation_status": "insufficient_evidence",
+    "validation_status": "not_validated"
+  },
+  {
+    "feature": 24802,
+    "stratum": "steering_wins",
+    "observations": {
+      "steering": {
+        "max_score": 6.491881370544434,
+        "n_active_tokens": 5,
+        "n_tokens": 99,
+        "density": 0.050505050505050504
+      },
+      "random": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "baseline": {
+        "max_score": 7.01803731918335,
+        "n_active_tokens": 1,
+        "n_tokens": 99,
+        "density": 0.010101010101010102
+      }
+    },
+    "hypothesis": "Arithmetic transformations",
+    "alternatives": [
+      "Mathematical notation",
+      "Increment and subtraction vocabulary"
+    ],
+    "evidence_conditions": [
+      "steering",
+      "baseline"
+    ],
+    "interpretation_status": "preliminary_hypothesis",
+    "validation_status": "not_validated"
+  },
+  {
+    "feature": 25036,
+    "stratum": "steering_wins",
+    "observations": {
+      "steering": {
+        "max_score": 10.837579727172852,
+        "n_active_tokens": 27,
+        "n_tokens": 99,
+        "density": 0.2727272727272727
+      },
+      "random": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "baseline": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      }
+    },
+    "hypothesis": "Possibility, advice and beneficial outcomes",
+    "alternatives": [
+      "Modal verb constructions",
+      "Financial context",
+      "Discourse structures expressing consequences"
+    ],
+    "evidence_conditions": [
+      "steering"
+    ],
+    "interpretation_status": "preliminary_hypothesis",
+    "validation_status": "not_validated"
+  },
+  {
+    "feature": 1062,
+    "stratum": "random_wins",
+    "observations": {
+      "steering": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "random": {
+        "max_score": 5.427121639251709,
+        "n_active_tokens": 3,
+        "n_tokens": 99,
+        "density": 0.030303030303030304
+      },
+      "baseline": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      }
+    },
+    "hypothesis": "Additive discourse structures",
+    "alternatives": [
+      "Introduction of additional problems",
+      "Specific lexical markers"
+    ],
+    "evidence_conditions": [
+      "random"
+    ],
+    "interpretation_status": "preliminary_hypothesis",
+    "validation_status": "not_validated"
+  },
+  {
+    "feature": 4978,
+    "stratum": "random_wins",
+    "observations": {
+      "steering": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "random": {
+        "max_score": 5.066733360290527,
+        "n_active_tokens": 3,
+        "n_tokens": 99,
+        "density": 0.030303030303030304
+      },
+      "baseline": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      }
+    },
+    "hypothesis": null,
+    "alternatives": [],
+    "evidence_conditions": [],
+    "interpretation_status": "insufficient_evidence",
+    "validation_status": "not_validated"
+  },
+  {
+    "feature": 9198,
+    "stratum": "random_wins",
+    "observations": {
+      "steering": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "random": {
+        "max_score": 23.844829559326172,
+        "n_active_tokens": 4,
+        "n_tokens": 99,
+        "density": 0.04040404040404041
+      },
+      "baseline": {
+        "max_score": 22.145320892333984,
+        "n_active_tokens": 5,
+        "n_tokens": 99,
+        "density": 0.050505050505050504
+      }
+    },
+    "hypothesis": "Punctuation separating introductory clauses",
+    "alternatives": [
+      "General comma detection",
+      "Mathematical problem-solving context"
+    ],
+    "evidence_conditions": [
+      "random",
+      "baseline"
+    ],
+    "interpretation_status": "preliminary_hypothesis",
+    "validation_status": "not_validated"
+  },
+  {
+    "feature": 14829,
+    "stratum": "random_wins",
+    "observations": {
+      "steering": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "random": {
+        "max_score": 3.7115578651428223,
+        "n_active_tokens": 1,
+        "n_tokens": 99,
+        "density": 0.010101010101010102
+      },
+      "baseline": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      }
+    },
+    "hypothesis": null,
+    "alternatives": [],
+    "evidence_conditions": [],
+    "interpretation_status": "insufficient_evidence",
+    "validation_status": "not_validated"
+  },
+  {
+    "feature": 19186,
+    "stratum": "random_wins",
+    "observations": {
+      "steering": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "random": {
+        "max_score": 4.127870559692383,
+        "n_active_tokens": 1,
+        "n_tokens": 99,
+        "density": 0.010101010101010102
+      },
+      "baseline": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      }
+    },
+    "hypothesis": null,
+    "alternatives": [],
+    "evidence_conditions": [],
+    "interpretation_status": "insufficient_evidence",
+    "validation_status": "not_validated"
+  },
+  {
+    "feature": 9302,
+    "stratum": "zero_ties",
+    "observations": {
+      "steering": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "random": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "baseline": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      }
+    },
+    "hypothesis": null,
+    "alternatives": [],
+    "evidence_conditions": [],
+    "interpretation_status": "insufficient_evidence",
+    "validation_status": "not_validated"
+  },
+  {
+    "feature": 15640,
+    "stratum": "zero_ties",
+    "observations": {
+      "steering": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "random": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "baseline": {
+        "max_score": 2.2918238639831543,
+        "n_active_tokens": 1,
+        "n_tokens": 99,
+        "density": 0.010101010101010102
+      }
+    },
+    "hypothesis": null,
+    "alternatives": [],
+    "evidence_conditions": [],
+    "interpretation_status": "insufficient_evidence",
+    "validation_status": "not_validated"
+  },
+  {
+    "feature": 26954,
+    "stratum": "zero_ties",
+    "observations": {
+      "steering": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "random": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "baseline": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      }
+    },
+    "hypothesis": null,
+    "alternatives": [],
+    "evidence_conditions": [],
+    "interpretation_status": "insufficient_evidence",
+    "validation_status": "not_validated"
+  },
+  {
+    "feature": 31564,
+    "stratum": "zero_ties",
+    "observations": {
+      "steering": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "random": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      },
+      "baseline": {
+        "max_score": 0.0,
+        "n_active_tokens": 0,
+        "n_tokens": 99,
+        "density": 0.0
+      }
+    },
+    "hypothesis": null,
+    "alternatives": [],
+    "evidence_conditions": [],
+    "interpretation_status": "insufficient_evidence",
+    "validation_status": "not_validated"
+  },
+  {
+    "feature": 4624,
+    "stratum": "nonzero_ties",
+    "observations": {
+      "steering": {
+        "max_score": 3.417067527770996,
+        "n_active_tokens": 1,
+        "n_tokens": 99,
+        "density": 0.010101010101010102
+      },
+      "random": {
+        "max_score": 3.417067527770996,
+        "n_active_tokens": 1,
+        "n_tokens": 99,
+        "density": 0.010101010101010102
+      },
+      "baseline": {
+        "max_score": 3.417067527770996,
+        "n_active_tokens": 1,
+        "n_tokens": 99,
+        "density": 0.010101010101010102
+      }
+    },
+    "hypothesis": "Sensitivity to the initial lexical context",
+    "alternatives": [
+      "Detection of the word number",
+      "Dependence on token position",
+      "Dependence on the preceding token"
+    ],
+    "evidence_conditions": [
+      "steering",
+      "random",
+      "baseline"
+    ],
+    "interpretation_status": "preliminary_hypothesis",
+    "validation_status": "not_validated"
+  }
+]

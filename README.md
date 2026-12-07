@@ -1,7 +1,7 @@
 # SAE_BAI — Interpretare feature di uno Sparse Autoencoder con lo steering
 
 Progetto Bio-Inspired AI · Clelia Meloni e Laura Bassi · Tutor: Sergio Lanza  
-Consegna del paper draft: 10 dicembre 2026 · Stato al 5 dicembre 2026
+Stato al 7 dicembre 2026
 
 ## Domande di ricerca
 
@@ -9,6 +9,8 @@ Consegna del paper draft: 10 dicembre 2026 · Stato al 5 dicembre 2026
 - **SQ2.** Le continuazioni generate spingendo una feature riattivano quella feature più delle continuazioni ottenute spingendo una direzione casuale di pari intensità?
 
 Cunningham et al. mostrano come gli SAE possano scomporre le attivazioni di un modello linguistico in feature sparse e valutano l'interpretabilità con spiegazioni e predizioni di attivazione. Qwen-Scope fornisce gli SAE preaddestrati e documenta applicazioni di steering nei modelli Qwen. Ferrando et al. intervengono nella rappresentazione visiva di un modello multimodale e ne eliciano una descrizione a partire da un input visivo neutro. Qui adattiamo quel principio alla generazione testuale: usiamo un prompt breve, interveniamo nel residual stream dello stesso Qwen e rileggiamo le continuazioni con il modello senza intervento. La procedura non richiede un LLM esterno come giudice. La lettura umana delle continuazioni e i controlli mirati servono a formulare e verificare ipotesi sul significato. [Cunningham et al.][cunningham] · [Qwen-Scope][qwen] · [Ferrando et al.][ferrando]
+
+Dopo una valutazione quantitativa su 50 feature, abbiamo condotto un'analisi semantica esplorativa su un sottoinsieme stratificato di 15 feature, includendo sia casi favorevoli allo steering sia casi di mancata riattivazione o di superiorità del controllo casuale. L'analisi ha portato alla formulazione di cinque ipotesi interpretative preliminari, che saranno sottoposte a validazione sperimentale.
 
 ## 1. Modello, SAE e verifica della ricostruzione
 
@@ -28,7 +30,7 @@ Su tre frasi e 38 token analizzati, il notebook 01 ha misurato L0 medio pari a 1
 
 MCTest propone domande a scelta multipla su brevi storie. Usiamo `mc160`, split `train`, **200 esempi** mescolati con seed **42**. Il prompt contiene storia, domanda e quattro opzioni e termina con `Answer:`. La lettera corretta rimane separata. La baseline MCTest sceglie fra i logit dei quattro token di risposta con spazio iniziale. Il JSON Windows verificato riporta **186/200 (93%)**. Il README storico riportava **185/200 (92,5%)**. L'origine della differenza richiede un confronto domanda per domanda. Lo split `test` resta disponibile per eventuali verifiche separate. [Richardson, Burges e Renshaw][mctest]
 
-Il notebook 02 estrae le attivazioni positive nel top-100 su tutti i token analizzati e ricava due liste da 50 feature.
+Il notebook 02 estrae le attivazioni positive nel top-100 su tutti i token analizzati. Il notebook 03 ricostruisce le statistiche dai checkpoint su CPU e ricava due liste da 50 feature, senza nuova inferenza.
 
 | Selezione | Criterio e motivazione |
 |---|---|
@@ -61,51 +63,174 @@ Entrambi gli sweep usano le stesse 50 feature `prompt_density`, per 100 coppie f
 
 I pareggi a zero diminuiscono, soprattutto a α = 0,5. A quella intensità aumentano sia le vittorie dello steering (12 → 15) sia quelle del random (1 → 9). Un testo più lungo offre più opportunità di osservare un valore massimo elevato in ciascuna condizione. Le medie descrivono questo campione e la metrica di riattivazione. La superiorità generale dello steering rispetto al random resta una domanda aperta.
 
-### Selezione riproducibile del caso esplorativo 25036
+### Analisi esplorativa preliminare
 
-Nel notebook 03 si leggono i due `steering.json` tramite `cfg.results`, si verificano i manifest e si appaiano le righe per `(feature, alpha)`. A α = 0,5 si filtrano le coppie con entrambi gli score a zero a 30 token e almeno uno positivo a 100. Le 11 coppie sono ordinate per `score_feature - score_random` a 100 token. Quattro favoriscono lo steering e sette il random. In tutte le 11, i testi salvati a 30 token sono prefissi dei corrispondenti testi a 100 per entrambe le condizioni.
+Nel notebook 05 si leggono i due `steering.json` tramite `cfg.results`, si verificano i manifest e si appaiano le righe per `(feature, alpha)`.
 
-La 25036 è prima per divario nel sottogruppo. A 100 token ottiene **10,84 / 0 / 0** con steering, random e baseline rispettivamente. Il testo con steering parla di mutui e percentuali, quello casuale di quadrati perfetti. Il tema del mutuo è già presente a 30 token con score zero. La scelta è esplorativa, definita dopo aver osservato i risultati. Il prossimo controllo consiste nel localizzare il token di picco nella rilettura e usare il contesto per costruire esempi mirati che distinguano ipotesi su tema, percentuali e forma testuale. Il significato della feature resta aperto.
+A α = 0,5 si filtrano le coppie con entrambi gli score a zero a 30 token e almeno uno positivo a 100. Le 11 coppie sono ordinate per `score_feature - score_random` a 100 token. Quattro favoriscono lo steering e sette il random.
+
+In tutte le 11, i testi salvati a 30 token sono prefissi dei corrispondenti testi a 100 per entrambe le condizioni.
+
+La feature 25036 è prima per divario nel sottogruppo. A 100 token ottiene 10,84 / 0 / 0 con steering, random e baseline rispettivamente.
+
+Il testo con steering parla di mutui e percentuali, quello casuale di quadrati perfetti. Il tema del mutuo è già presente a 30 token con score zero.
+
+Questa osservazione costituisce un risultato esplorativo preliminare e non una validazione del significato della feature.
+
+### Selezione stratificata per l'analisi semantica
+
+Per evitare di concentrare l'analisi esclusivamente sui casi favorevoli allo steering, abbiamo selezionato 15 delle 50 feature `prompt_density`, utilizzando i risultati dello sweep a 100 token con α = 0,5.
+
+Per ogni feature definiamo:
+
+Δ = score_feature - score_random
+
+Le feature sono state suddivise in quattro gruppi in base agli score osservati.
+
+| Gruppo | Disponibili | Selezionate |
+|---|---:|---:|
+| Steering > Random | 15 | 5 |
+| Random > Steering | 9 | 5 |
+| Pareggio a zero | 25 | 4 |
+| Pareggio non nullo | 1 | 1 |
+| Totale | 50 | 15 |
+
+La feature 25036 è stata inclusa nel primo gruppo per mantenere la continuità con l'analisi esplorativa preliminare. Le altre feature sono state campionate casualmente all'interno dei rispettivi gruppi, ordinando preventivamente gli ID e utilizzando un generatore CPU con seed 0.
+
+Nel notebook 06, la selezione è stata effettuata prima di procedere all'analisi semantica delle 15 feature ed è stata salvata insieme al relativo manifest.
+
+La selezione è stratificata a posteriori rispetto ai risultati quantitativi degli sweep e non è proporzionale alla numerosità dei gruppi. Non costituisce pertanto un campione casuale rappresentativo delle 50 feature.
+
+### Risultati dell'interpretazione semantica — Notebook 06
+
+L'analisi è stata condotta sulle 15 feature selezionate dallo sweep a 100 token con α = 0,5, utilizzando il campionamento stratificato precedentemente definito.
+
+| Strato | Feature selezionate |
+|---|---|
+| Steering wins | 13365, 13972, 21060, 24802, 25036 |
+| Random wins | 1062, 4978, 9198, 14829, 19186 |
+| Zero ties | 9302, 15640, 26954, 31564 |
+| Nonzero ties | 4624 |
+
+Le 45 associazioni feature-condizione corrispondono a 31 continuazioni distinte. I testi sono stati riletti senza steering, utilizzando Qwen in BF16 sulla GPU NVIDIA RTX 5050 Laptop e lo stesso SAE impiegato negli esperimenti precedenti. Sono state riprodotte tutte le 45 attivazioni massime storiche, senza discrepanze osservate.
+
+| Risultato | Valore |
+|---|---:|
+| Feature analizzate | 15 |
+| Score riprodotti | 45/45 |
+| Associazioni con attivazione positiva | 18/45 |
+| Feature attive in almeno una condizione | 12/15 |
+| Feature attive nella condizione steering | 6/15 |
+| Ipotesi interpretative preliminari | 5 |
+| Ipotesi validate | 0 |
+
+L'analisi dei contesti di attivazione ha permesso di individuare cinque casi prioritari per la successiva validazione.
+
+| Feature | Ipotesi preliminare | Condizione informativa |
+|---|---|---|
+| 25036 | Possibilità, suggerimenti e vantaggi | Steering |
+| 9198 | Punteggiatura e strutture sintattiche | Random, baseline |
+| 24802 | Trasformazioni aritmetiche | Steering, baseline |
+| 1062 | Strutture discorsive additive | Random |
+| 4624 | Sensibilità al contesto lessicale iniziale | Tutte |
+
+Le ipotesi sono esplorative e sono state formulate a posteriori sulla base delle evidenze osservate. Le cinque feature prioritarie non costituiscono un campione rappresentativo delle 15 feature analizzate.
+
+La presenza di attivazioni positive non implica automaticamente l'identificazione del significato di una feature. Inoltre, le interpretazioni ricavate dalle condizioni random e baseline non costituiscono evidenze di successo dello steering mirato.
+
+La validazione mediante testi di controllo indipendenti sarà effettuata nel notebook 07.
+
+### Protocollo di interpretazione e validazione semantica
+
+Le fasi 1–5 del protocollo sono state completate nel notebook 06 per tutte le 15 feature selezionate. Le fasi 6–8 saranno sviluppate nel notebook 07, concentrando la validazione sperimentale sulle cinque ipotesi preliminari e mantenendo traccia delle altre feature.
+
+1. Recuperare le continuazioni già salvate nelle condizioni steering, random e baseline.
+2. Rileggere i testi con Qwen senza steering.
+3. Estrarre le attivazioni delle feature per token e verificare la coerenza con gli score salvati.
+4. Localizzare i token con attivazione positiva e identificare il picco, quando presente.
+5. Analizzare il contesto dei token maggiormente attivi e formulare eventuali ipotesi interpretative.
+6. Costruire frasi di controllo che permettano di distinguere le ipotesi alternative.
+7. Misurare le attivazioni sulle frasi di controllo.
+8. Classificare le ipotesi come supportate, non supportate o inconcludenti.
+
+Per ogni condizione con score zero non è possibile localizzare un picco positivo nella relativa continuazione. Una feature con steering e random pari a zero può comunque avere una riattivazione positiva nella baseline. Questi casi sono stati mantenuti nell'analisi, senza attribuire loro un concetto in assenza di evidenze sufficienti.
+
+La feature pilota 9501 rimane un caso separato, utilizzato per la calibrazione del protocollo.
+
+La pipeline computazionale non richiede un LLM esterno come giudice automatico delle interpretazioni.
 
 ## 5. Riprendere il lavoro su Windows o Colab
 
 | File | Funzione |
 |---|---|
-| [01_setup_planb.ipynb](notebooks/01_setup_planb.ipynb) | Controlla ambiente, risorse, caricamento e ricostruzione. |
-| [02_data_baseline_planb.ipynb](notebooks/02_data_baseline_planb.ipynb) | Prepara MCTest, esegue baseline ed estrazione secondo i flag, rigenera le liste. |
-| [03_feature_steering_planb.ipynb](notebooks/03_feature_steering_planb.ipynb) | Apre una selezione, calibra lo steering, gestisce pilota, sweep e confronto esplorativo. |
+| [01_setup.ipynb](notebooks/01_setup.ipynb) | Controlla ambiente, risorse, caricamento e ricostruzione. |
+| [02_data_baseline.ipynb](notebooks/02_data_baseline.ipynb) | Prepara MCTest, baseline ed estrazione; salva i checkpoint. |
+| [03_feature_selection.ipynb](notebooks/03_feature_selection.ipynb) | Ricostruisce le statistiche su CPU, seleziona e verifica le liste; salvataggio opzionale. |
+| [04_pilot_steering.ipynb](notebooks/04_pilot_steering.ipynb) | Calibrazione, pilota 9501 e confronto qualitativo; lettura dei risultati storici. |
+| [05_steering_sweep.ipynb](notebooks/05_steering_sweep.ipynb) | Legge le selezioni per nuovi sweep; confronta gli sweep storici senza inferenza. |
+| [06_feature_interpretation.ipynb](notebooks/06_feature_interpretation.ipynb) | Completato: selezione stratificata, localizzazione delle attivazioni, analisi delle 15 feature e salvataggio delle ipotesi preliminari. |
+| [07_semantic_validation.ipynb](notebooks/07_semantic_validation.ipynb) | Pianificato: costruzione delle frasi di controllo e validazione delle ipotesi interpretative. |
+| [08_statistical_evaluation.ipynb](notebooks/08_statistical_evaluation.ipynb) | Pianificato: analisi statistica appaiata delle 50 feature. |
 | [src/sae.py](src/sae.py) | Centralizza caricamento, cache, hook, encoder, scoring e salvataggi. |
 
-I notebook cercano `src/sae.py` nella radice del progetto. Avvia il kernel nel clone oppure imposta `SAE_PROJECT_ROOT` prima dell'import. Su Colab il valore predefinito è `/content/SAE_BAI`. `SAE_RESULTS_DIR` e `SAE_CACHE_DIR` permettono di scegliere percorsi diversi prima dell'import. La pipeline prova prima la cache e scarica se necessario quando `allow_download=True`. Il notebook 03 legge dal manifest le revisioni esatte del modello e del SAE. La precisione automatica può differire tra Windows e Colab.
+I notebook cercano `src/sae.py` nella radice del progetto. Avvia il kernel nel clone oppure imposta `SAE_PROJECT_ROOT` prima dell'import. Su Colab il valore predefinito è `/content/SAE_BAI`. `SAE_RESULTS_DIR` e `SAE_CACHE_DIR` permettono di scegliere percorsi diversi prima dell'import. La pipeline prova prima la cache e scarica se necessario quando `allow_download=True`. I notebook 04 e 05 leggono dal manifest di estrazione le revisioni esatte del modello e del SAE quando si attiva un esperimento. La precisione automatica può differire tra Windows e Colab.
 
-Per usare la selezione Windows verificata, imposta nella prima
-cella del notebook 03:
+### Ordine di esecuzione e ripresa
+
+Ogni notebook 01–05 ha una configurazione propria e può essere aperto in un kernel nuovo. I passaggi fra notebook usano file persistenti sotto `results/`, non variabili del kernel. Gli output originali conservati sono storici e non attestano una nuova esecuzione dopo la riorganizzazione.
+
+Per consultare i risultati Windows già disponibili:
+
+- 01: `RUN_RECONSTRUCTION = False`; nessuna ricostruzione.
+- 02: `RUN_BASELINE = False`, `RUN_EXTRACTION = False`, `VERIFY_HISTORICAL = True`; verifica la baseline salvata.
+- 03: `EXTRACTION_RUN = "c45903ace5ae79b13823f6ac"`, `RUN_SELECTION_SAVE = False`, `VERIFY_HISTORICAL = True`; ricostruisce le statistiche dai 200 checkpoint (58.378 token) e verifica le liste già salvate.
+- 04: `RUN_PILOT = False`, `VERIFY_HISTORICAL = True`; legge il pilota salvato.
+- 05: `RUN_SWEEP = False`, `VERIFY_HISTORICAL = True`; legge e confronta i due sweep salvati.
+- 06: per consultare le attivazioni già localizzate, eseguire la cella di recupero indipendente degli artefatti all'inizio della sezione 9, seguita dalle celle di visualizzazione, interpretazione e verifica. Non è necessario rieseguire la localizzazione su GPU.
+
+Per un esperimento nuovo, eseguire le celle nell'ordine del notebook e disattivare `VERIFY_HISTORICAL` dove presente se non si vogliono leggere i risultati Windows di riferimento. Attivare esplicitamente le fasi necessarie. Le operazioni pesanti richiedono CUDA.
+
+1. Nel notebook 01 attivare `RUN_RECONSTRUCTION` se necessario.
+2. Nel notebook 02 attivare `RUN_BASELINE` e/o `RUN_EXTRACTION`; annotare l'ID del run di estrazione stampato.
+3. Nel notebook 03 impostare quell'ID in `EXTRACTION_RUN` e attivare `RUN_SELECTION_SAVE = True`; annotare l'ID della selezione salvata.
+4. Nel notebook 04 impostare `EXTRACTION_RUN` e attivare `RUN_PILOT` solo per una nuova esecuzione del pilota.
+5. Nel notebook 05 impostare `EXTRACTION_RUN` e `SELECTION_RUN` con gli ID precedenti, `EXPERIMENTS` e `SWEEP_MAX_NEW_TOKENS`, quindi attivare `RUN_SWEEP` solo per un nuovo sweep. `SELECTION_RUN = None` legge le liste legacy dall'estrazione.
+
+Per un nuovo sweep sulle liste Windows verificate, la configurazione di riferimento nel notebook 05 è:
 
 ```python
 EXPERIMENTS = ("prompt_density",)
 EXTRACTION_RUN = "c45903ace5ae79b13823f6ac"
 SELECTION_RUN = "06f6fad0f398fdbe9e63c847"
-RUN_PILOT = False
-RUN_SWEEP = False
+SWEEP_MAX_NEW_TOKENS = 100
+RUN_SWEEP = False  # attivare solo se necessario
 ```
 
-Il run della selezione contiene le stesse liste precedentemente
-salvate nell’estrazione: l’identità degli ID e delle statistiche
-è stata verificata ricostruendo su CPU i conteggi di 200 checkpoint,
-per 58.378 token.
+La calibrazione viene recuperata dal run compatibile in entrambi i notebook 04 e 05. Il notebook 06 è stato completato e i relativi artefatti sono stati salvati e verificati. I notebook 07 e 08 rimangono da sviluppare.
 
-La prima cella controlla il collegamento tra selezione ed estrazione
-senza caricare Qwen. Per leggere le liste precedenti dalla cartella
-dell’estrazione, impostare SELECTION_RUN = None.
+Gli sweep storici a 30 e 100 token restano i riferimenti per l’analisi dei risultati già ottenuti. Un futuro sweep collegato al nuovo run della selezione avrà un’identità distinta: non è necessario eseguirlo nuovamente per analizzare i risultati storici.
 
-Gli sweep storici a 30 e 100 token restano i riferimenti per
-l’analisi dei risultati già ottenuti. Un futuro sweep collegato al
-nuovo run della selezione avrà un’identità distinta: non è necessario
-eseguirlo nuovamente per analizzare i risultati storici.
+Per la sola analisi dei risultati bastano configurazione e file salvati. La localizzazione delle attivazioni per token richiede anche Qwen e lo SAE caricati.
 
-Per la sola analisi dei risultati bastano configurazione e file
-salvati. La localizzazione delle attivazioni per token richiede
-anche Qwen e lo SAE caricati.
+### Artefatti dell'interpretazione semantica
+
+I risultati del notebook 06 sono stati salvati separatamente dagli sweep precedenti, utilizzando tre cartelle dedicate sotto `results/`: `interpretation/`, `localization/` e `hypotheses/`.
+
+Gli artefatti attualmente disponibili conservano:
+
+- Manifest della configurazione sperimentale.
+- ID delle 15 feature e rispettivo gruppo.
+- Seed e criterio di campionamento.
+- Riferimenti agli sweep utilizzati.
+- Attivazioni delle feature per token.
+- Ipotesi interpretative preliminari e relative spiegazioni alternative.
+- Stato interpretativo e stato di validazione delle 15 feature.
+
+Il manifest della localizzazione documenta l'ambiente computazionale e la configurazione utilizzata. I fingerprint consentono di verificare la coerenza dei dati e dei collegamenti tra i diversi run.
+
+Le operazioni sono state eseguite incrementalmente, riutilizzando le continuazioni già salvate e conservando i risultati mediante checkpoint. Gli artefatti precedenti non sono stati sovrascritti.
+
+Nel notebook 07 saranno prodotti nuovi artefatti contenenti le frasi di controllo, i relativi score e gli esiti della validazione delle ipotesi interpretative.
 
 | Artefatto | Percorso sotto `results/` |
 |---|---|
@@ -114,31 +239,26 @@ anche Qwen e lo SAE caricati.
 | Sweep Windows a 30 token | `steering_prompt_density/c7a91acec937dd495ba7a85e/` |
 | Sweep Windows a 100 token | `steering_prompt_density/f0b13cb2b7fb72d1fe361a7a/` |
 | Run della selezione Windows verificata | `selection/06f6fad0f398fdbe9e63c847/` |
+| Selezione stratificata delle 15 feature | `interpretation/ef369c94565fdd15aab7a785/` |
+| Localizzazione delle attivazioni per token | `localization/3629ed00077bdb37d71a3b56/` |
+| Ipotesi interpretative preliminari | `hypotheses/c1c74b56a52b2b037a32e05b/` |
 
-Per condividere la nuova selezione Windows verificata, conservare
-questi file con i rispettivi percorsi relativi sotto `results/`:
+Gli artefatti del notebook 06 comprendono `selected_features.json`, `token_activations.json` e `semantic_hypotheses.json`, ciascuno accompagnato dal relativo manifest. La coerenza dei fingerprint e dei riferimenti tra i run è stata verificata. Per consultare le attivazioni già localizzate e le ipotesi interpretative non è necessario caricare il modello o utilizzare una GPU. Non è stata ancora verificata la riesecuzione integrale del notebook in un ambiente nuovo.
+
+Per condividere la nuova selezione Windows verificata, conservare questi file con i rispettivi percorsi relativi sotto `results/`:
 
 - `extraction/c45903ace5ae79b13823f6ac/manifest.json`
 - `selection/06f6fad0f398fdbe9e63c847/manifest.json`
 - `selection/06f6fad0f398fdbe9e63c847/selected_features_prompt_density.json`
-- `selection/06f6fad0f398fdbe9e63c847/selected_features_answer.json`
-  se si vuole rendere disponibile anche la selezione `answer`.
+- `selection/06f6fad0f398fdbe9e63c847/selected_features_answer.json` se si vuole rendere disponibile anche la selezione `answer`.
 
-Il manifest della selezione registra configurazione, impronta della
-funzione e collegamento all’estrazione. Condividere anche la versione
-del codice e dei notebook usata.
+Il manifest della selezione registra configurazione, impronta della funzione e collegamento all'estrazione. Condividere anche la versione del codice e dei notebook usata.
 
-Per riprodurre le tabelle degli sweep storici e leggere le continuazioni,
-servono `manifest.json` e `steering.json` di entrambi gli sweep indicati
-nella tabella precedente. `summary.json` e `summary.csv` contengono
-i riepiloghi derivati.
+Per riprodurre le tabelle degli sweep storici e leggere le continuazioni steering e random, servono `manifest.json` e `steering.json` di entrambi gli sweep indicati nella tabella precedente. `summary.json` e `summary.csv` contengono i riepiloghi derivati. Per recuperare anche il testo baseline e ripetere la localizzazione delle attivazioni per token, conservare il checkpoint `items/` con chiave `"baseline"` del run corrispondente.
 
-I checkpoint `items/` non servono per leggere gli aggregati completi.
-Servono invece per riprendere operazioni interrotte o ricostruire
-le statistiche dell’estrazione senza ripetere i passaggi in Qwen.
+I checkpoint `items/` non servono per leggere gli aggregati completi. Servono invece per riprendere operazioni interrotte o ricostruire le statistiche dell'estrazione senza ripetere i passaggi in Qwen.
 
-Le liste precedenti nella cartella dell’estrazione restano disponibili
-per la compatibilità con il flusso storico.
+Le liste precedenti nella cartella dell'estrazione restano disponibili per la compatibilità con il flusso storico.
 
 `sweep` passa `max_new_tokens` a steering, random e baseline. Il notebook usa `SWEEP_MAX_NEW_TOKENS` sia nella chiamata sia nel manifest dello sweep. `Run` usa un hash del manifest per scegliere la cartella e salva in modo atomico la baseline e ogni coppia feature–α. Revisioni, selezione, ambiente e lunghezza contribuiscono all'identità del run. Su Colab si possono quindi usare gli stessi ID creando un run distinto se cambiano GPU, dtype o versioni delle librerie.
 
@@ -148,11 +268,49 @@ Lo sweep ha incontrato un errore CUDA durante la generazione e Windows ha regist
 
 ## 6. Stato scientifico e prossimi passi
 
-- **SQ1.** Il pilota 9501 dimostra la fattibilità della procedura sul testo e fornisce un esempio con un controllo mirato. Il caso 25036 è un secondo candidato esplorativo da verificare.
-- **SQ2.** Riportare tutti i casi, compresi i pareggi a zero, e mantenere il confronto appaiato. L'aumento della lunghezza rende più frequenti le riattivazioni anche nel controllo. Un massimo sul testo intero rimane sensibile alla lunghezza e al prompt usato.
-- **Passo immediato.** Localizzare il picco di 25036 e verificare le ipotesi su frasi di controllo. Nel paper riportare il criterio di selezione a posteriori e la differenza di driver.
-- **Collaborazione.** Condividere gli artefatti di riferimento e la versione del codice. Se Clelia rigenera la selezione su Colab, misurare la sovrapposizione per ID. Tenere separati i risultati di eventuali repliche e documentare l'ambiente.
-- **Estensioni.** Indagare la differenza fra le baseline MCTest, valutare le feature `answer` in un contesto di quiz e rivedere la compatibilità dei notebook precedenti con le API attuali.
+### Stato delle domande di ricerca
+
+- **SQ1.** Il pilota 9501 fornisce un'evidenza preliminare della fattibilità del metodo sul testo. L'analisi esplorativa è stata estesa a 15 feature selezionate mediante campionamento stratificato, includendo casi favorevoli e sfavorevoli allo steering. Sono state formulate cinque ipotesi interpretative preliminari: una motivata esclusivamente dalle osservazioni nella condizione steering, una dalle osservazioni nelle condizioni steering e baseline, due dalle condizioni di controllo e una da un contesto iniziale condiviso. La validazione sperimentale delle ipotesi rimane necessaria per valutare l'efficacia interpretativa del metodo.
+
+- **SQ2.** Gli sweep forniscono risultati descrittivi su 50 feature. Resta da approfondire il confronto statistico appaiato tra steering e random. L'aumento della lunghezza rende più frequenti le riattivazioni anche nel controllo. Il massimo sul testo intero rimane sensibile alla lunghezza e al prompt utilizzato.
+
+### Pipeline sperimentale
+
+- [x] Setup del modello e dello SAE.
+- [x] Verifica della ricostruzione e scelta del layer.
+- [x] Preparazione di MCTest e baseline.
+- [x] Estrazione delle attivazioni SAE.
+- [x] Selezione delle feature answer e prompt_density.
+- [x] Esperimento pilota sulla feature 9501.
+- [x] Sweep quantitativo a 30 token.
+- [x] Sweep quantitativo a 100 token.
+- [x] Confronto descrittivo degli sweep.
+- [x] Selezione stratificata delle 15 feature.
+- [x] Localizzazione delle attivazioni per token.
+- [x] Formulazione delle ipotesi interpretative.
+- [x] Salvataggio e verifica degli artefatti del notebook 06.
+- [ ] Costruzione delle frasi di controllo.
+- [ ] Validazione delle ipotesi interpretative.
+- [ ] Analisi statistica appaiata delle 50 feature.
+- [ ] Discussione dei risultati e dei limiti.
+- [ ] Risposta conclusiva alle domande di ricerca.
+
+### Collaborazione e riproducibilità
+
+Condividere gli artefatti di riferimento, la selezione delle 15 feature e la versione del codice.
+
+Se Clelia rigenera la selezione su Colab, misurare la sovrapposizione per ID. Tenere separati i risultati di eventuali repliche e documentare l'ambiente.
+
+Nel paper riportare il criterio di selezione a posteriori, la differenza di driver durante lo sweep a 100 token e i limiti di generalizzazione.
+
+### Possibili estensioni
+
+- Indagare la differenza fra le baseline MCTest.
+- Valutare le feature `answer` in un contesto di quiz.
+- Studiare il ruolo causale delle feature nella previsione delle risposte.
+- Valutare la robustezza rispetto a prompt alternativi.
+- Estendere l'analisi ad altre feature e altri layer.
+- Rivedere la compatibilità dei notebook precedenti con le API attuali.
 
 ## Riferimenti
 
