@@ -1,0 +1,3591 @@
+{
+  "sentence_sets": {
+    "25036": {
+      "target": [
+        "Drinking a large glass of water right after waking up helps boost your energy levels throughout the morning.",
+        "If you book your train tickets three weeks in advance, you can usually save a considerable amount of money.",
+        "Taking a short walk after lunch improves digestion and clears your mind for the afternoon tasks ahead.",
+        "You should back up your important computer files to an external drive so you never lose your work.",
+        "Practicing a new language for just fifteen minutes every evening builds steady confidence over a few months.",
+        "Leaving ten minutes early for your morning commute prevents unnecessary stress when unexpected traffic slows down the highway.",
+        "If you store fresh herbs in a jar with water, they stay crisp and flavorful much longer.",
+        "Writing down your top three priorities before bed helps you start the next workday with clear focus.",
+        "Adding a pinch of salt to bitter coffee balances the flavor and makes the drink much smoother.",
+        "You could save hours of cleaning on weekends by tidying up your kitchen for five minutes each night.",
+        "Stretching your shoulders and neck every hour relieves tension when you spend long days working at a desk.",
+        "If you freeze ripe bananas before they spoil, you will always have great ingredients ready for quick smoothies.",
+        "Reading a printed book instead of checking your phone before sleep helps you fall asleep much faster.",
+        "Preparing your lunch the night before ensures you eat a healthy meal even on busy office days.",
+        "You ought to label your storage boxes clearly so finding seasonal decorations in the attic becomes effortless.",
+        "Keeping a small umbrella inside your backpack protects you from getting soaked during sudden afternoon rain showers.",
+        "If you soak wooden skewers in water before grilling, they will not burn over the hot charcoal.",
+        "Reviewing your class notes within twenty-four hours significantly increases how much information you remember for the exam.",
+        "Using a sharp kitchen knife makes chopping vegetables safer and much quicker than struggling with a dull blade.",
+        "If you open the bedroom windows early in the morning, fresh air cools the room before noon."
+      ],
+      "alt_modal": [
+        "The old wooden bridge at the edge of town can hold several heavy trucks at the same time.",
+        "According to the weather forecast, heavy rain may fall across the coastal region late tomorrow evening.",
+        "Sarah could hear the distant sound of a passing train through her open bedroom window last night.",
+        "Wild foxes can occasionally be seen wandering through the quiet suburban streets just before dawn breaks.",
+        "The museum curator mentioned that the newly discovered painting may date back to the early seventeenth century.",
+        "Even a tiny spark from a campfire could ignite the dry grass during a hot summer drought.",
+        "Most migratory birds can navigate thousands of miles across open ocean without losing their sense of direction.",
+        "The package from the online bookstore may arrive on Thursday afternoon if the sorting facility stays open.",
+        "David could barely read the faded ink on the handwritten postcard he found inside the antique desk.",
+        "Certain species of desert frogs can survive underground for several years while waiting for seasonal rainfall.",
+        "The committee chair announced that the scheduled budget meeting may be postponed until next Tuesday morning.",
+        "From the top of the observation tower, visitors could see three neighboring towns across the wide valley.",
+        "Heavy fog near the airport can delay departing flights by several hours during the winter months.",
+        "The biology professor noted that this rare plant may bloom only once every decade in the wild.",
+        "Little Leo could already tie his own shoelaces before he started attending kindergarten in September.",
+        "A sudden drop in barometric pressure can trigger noticeable headaches in people who are sensitive to weather.",
+        "The building manager warned tenants that the main water supply may be shut off for maintenance tomorrow.",
+        "Without a working flashlight, nobody could find the misplaced keys in the dark basement storage room.",
+        "Some deep-sea creatures can produce their own light through chemical reactions inside their bodies.",
+        "The historian suggested that the ancient stone wall may have served as a boundary marker between farms."
+      ],
+      "alt_finance": [
+        "Mark signed a thirty-year fixed-rate mortgage agreement when he purchased his first suburban house last spring.",
+        "The monthly rent for a one-bedroom apartment downtown increased by nearly fifteen percent over the past year.",
+        "Claire checked her online banking statement and noticed an unfamiliar charge from a local hardware store.",
+        "The commercial bank approved a small business loan to cover the bakery's new industrial oven equipment.",
+        "After paying off their student loans, Daniel and Emma still had a substantial car payment each month.",
+        "Rising interest rates have made variable-rate mortgages much more expensive for homeowners across the entire country.",
+        "The cashier counted the crumpled twenty-dollar bills carefully before placing them inside the metal register drawer.",
+        "Elena transferred half of her monthly paycheck into a separate account to cover upcoming property tax bills.",
+        "The local credit union requires a twenty percent down payment on all residential construction loan applications.",
+        "During the estate auction, several collectors bid large sums of cash for the vintage silver coins.",
+        "Thomas forgot to pay his credit card bill on time and received a standard late fee notice.",
+        "The mortgage lender requested three years of federal tax returns before processing the couple's refinancing paperwork.",
+        "Foreign currency exchange booths at the international airport usually charge a flat commission on every cash transaction.",
+        "Sophia withdrew two hundred euros from the corner cash machine before taking a taxi to the station.",
+        "The small restaurant struggled to repay its high-interest operating loan after a slow winter tourist season.",
+        "Property values in the historic district doubled within ten years, driving up annual mortgage escrow payments.",
+        "Kevin split the restaurant dinner bill evenly among four friends using a mobile payment application yesterday.",
+        "The university endowment fund holds millions of dollars in government bonds and domestic real estate mortgages.",
+        "When the central bank raised borrowing rates, fewer buyers applied for new home mortgages that autumn.",
+        "Rachel found an envelope containing fifty dollars in cash tucked inside the pocket of her winter coat."
+      ],
+      "alt_consequence": [
+        "Because the delivery truck broke down on the highway, the fresh produce arrived at the market late.",
+        "Heavy overnight snowfall blocked the mountain pass and forced dozens of commuters to turn back home.",
+        "Since Marcus forgot to water the balcony plants during his vacation, all the leaves turned brown.",
+        "A sudden power outage darkened the entire neighborhood after a falling tree branch snapped the overhead wires.",
+        "Because the kitchen sink drain was completely clogged, soapy water overflowed onto the tiled floor.",
+        "Strong coastal winds knocked down several wooden fences along the beachfront promenade early yesterday morning.",
+        "Since the bakery ran out of yeast before dawn, no fresh sourdough loaves were baked that day.",
+        "A sharp drop in temperature overnight caused a thin layer of ice to form on the pond.",
+        "Because the alarm clock battery died during the night, Julia overslept and missed her morning flight.",
+        "Prolonged exposure to direct summer sunlight faded the bright red curtains hanging in the living room.",
+        "Since the bridge was closed for structural repairs, local traffic backed up for miles along the river.",
+        "Spilling hot coffee across the laptop keyboard ruined the internal circuits and shut the computer off immediately.",
+        "Because the referee blew the whistle too late, the players continued running down the field in confusion.",
+        "Heavy monsoon rains flooded the low-lying rice fields and washed away the narrow dirt access road.",
+        "Since nobody remembered to close the garden gate, the neighbor's golden retriever wandered into the yard.",
+        "A minor software glitch corrupted the saved document and erased three pages of typed interview notes.",
+        "Because the oven thermostat was broken, the birthday cake burned around the edges before the center cooked.",
+        "Loud construction noise outside the library window distracted the students studying for their final history exam.",
+        "Since the ink cartridge was completely empty, the office printer produced twenty pages of blank paper.",
+        "A flat tire on the country road delayed their arrival at the wedding ceremony by forty minutes."
+      ]
+    },
+    "24802": {
+      "target": [
+        "Adding fifteen dollars to my forty-dollar lunch bill brought the total to fifty-five dollars.",
+        "When you subtract seven from twenty-three, you end up with sixteen left over.",
+        "Multiplying six chairs per table by eight tables gives us forty-eight seats for the party.",
+        "If we divide sixty-four cookies equally among eight children, each child gets eight cookies.",
+        "Twelve plus nine equals twenty-one, which is just enough players for our weekend tournament.",
+        "Taking eighteen miles off our hundred-mile road trip leaves eighty-two miles still to drive.",
+        "Three packs of twelve eggs will give the bakery thirty-six eggs for tomorrow morning.",
+        "Splitting the ninety-dollar dinner check three ways means everyone owes exactly thirty dollars.",
+        "Four times twenty-five cents makes one full dollar for the parking meter downtown.",
+        "Subtracting two hundred calories from a two-thousand-calorie diet leaves eighteen hundred calories per day.",
+        "Combining thirty red marbles with forty-five blue ones gives the kids seventy-five marbles total.",
+        "Dividing one hundred twenty minutes by sixty tells us the movie lasts two hours.",
+        "Adding eight percent tax to a fifty-dollar shirt increases the final price to fifty-four dollars.",
+        "Five rows of seven tomato plants gave the community garden thirty-five plants this spring.",
+        "Taking fourteen days away from thirty-one days leaves seventeen days remaining in the month.",
+        "Half of eighty-six students is forty-three students, which fits nicely inside the smaller auditorium.",
+        "Doubling twenty-five grams of butter gives you fifty grams for the larger cake recipe.",
+        "Twenty-four minus nine is fifteen, so fifteen volunteers showed up for the park cleanup.",
+        "Adding eleven points to our team score of sixty-eight pushed us to seventy-nine points.",
+        "Dividing forty-five slices of pizza among nine hungry teenagers gives everyone five slices."
+      ],
+      "alt_notation": [
+        "The physics teacher wrote E = mc² on the whiteboard before explaining mass and energy.",
+        "Our high school geometry textbook lists A = πr² as the standard formula for circles.",
+        "The weather app showed a forecast of 22°C ± 3° for the upcoming weekend trip.",
+        "She typed the symbol ∞ into her notebook while daydreaming about endless summer vacations.",
+        "The new cafe downtown uses the mathematical sign ≠ in its clever coffee shop logo.",
+        "Students often forget the minus sign when copying the quadratic formula onto their exam papers.",
+        "My little brother drew a big + sign on the cardboard box for his costume.",
+        "The nutrition label indicates that one serving contains ≈ 150 grams of fresh organic yogurt.",
+        "He tattooed the Greek letter π on his wrist after graduating with his math degree.",
+        "The spreadsheet showed a #DIV/0! error because the column header had the wrong formula.",
+        "The architect scribbled a² + b² = c² on a napkin to check the corner angle.",
+        "A giant % symbol hung in the storefront window during the annual winter clearance sale.",
+        "The chemistry professor circled the Δ symbol on the slide to highlight a sudden change.",
+        "Her password required at least one special character, so she chose the = sign twice.",
+        "The finance blog explained the compound interest formula A = P(1 + r/n)^nt in simple terms.",
+        "Someone painted a bright yellow ÷ symbol on the sidewalk outside the local science museum.",
+        "The statistician included the summation symbol ∑ on the cover of her new introductory book.",
+        "My nephew thought the √ symbol looked like a fancy checkmark on his homework sheet.",
+        "The programmer replaced the × symbol with an asterisk so the script would compile properly.",
+        "The street artist stenciled F = ma across the brick wall beside the university laboratory."
+      ],
+      "alt_vocabulary": [
+        "You should add a pinch of sea salt to the soup before serving it warm.",
+        "Cheap plastic furniture can really subtract from the cozy atmosphere of a bright living room.",
+        "Rabbits tend to multiply quickly whenever they find an unfenced garden full of fresh lettuce.",
+        "A bitter argument over family inheritance can permanently divide siblings who used to be close.",
+        "Regular morning walks will naturally increase your energy levels throughout a busy workweek.",
+        "Please add your signature at the bottom of the lease agreement before returning the folder.",
+        "Constant background noise does not subtract from her ability to concentrate on a good novel.",
+        "Small misunderstandings at the office often multiply when people avoid talking to each other directly.",
+        "Let us divide the household chores fairly so nobody feels overwhelmed on Saturday morning.",
+        "Drinking plenty of water during summer hikes helps increase your stamina on steep mountain trails.",
+        "Her cheerful laugh always manages to add warmth to even the dullest Monday morning meeting.",
+        "Bad weather can severely subtract from the enjoyment of an outdoor wedding by the lake.",
+        "Rumors about the company merger began to multiply rapidly across every department yesterday afternoon.",
+        "A tall wooden fence will divide our backyard from the noisy street behind the house.",
+        "Stretching for ten minutes every evening can gradually increase flexibility in stiff lower back muscles.",
+        "The chef decided to add fresh basil leaves on top of the homemade tomato pasta.",
+        "Wearing mismatched socks certainly does not subtract from his reputation as a brilliant trial lawyer.",
+        "Bacteria can multiply rapidly if leftovers sit out on the kitchen counter for several hours.",
+        "Political debates frequently divide neighbors who otherwise get along wonderfully at block parties.",
+        "Taking short breaks between study sessions will increase your focus during late evening exam prep."
+      ]
+    },
+    "9198": {
+      "target": [
+        "After finishing her morning coffee, Sarah walked her energetic dog around the quiet neighborhood park.",
+        "Because the heavy rain flooded the main highway, commuters had to take a long detour home.",
+        "Under the old wooden bridge, several colorful fish swam lazily against the gentle river current.",
+        "When the oven timer finally beeped, Marcus pulled the golden tray of chocolate cookies outside.",
+        "Despite feeling exhausted from the long flight, Elena unpacked her suitcase before going to sleep.",
+        "In the middle of the crowded library, a student accidentally dropped a heavy stack of textbooks.",
+        "Before leaving for the airport, David double-checked that his passport and boarding pass were inside his bag.",
+        "Although the local bakery opens at six, a line of hungry customers usually forms much earlier.",
+        "During the summer heatwave, many families spent their afternoons cooling off at the community swimming pool.",
+        "Whenever the neighbor's cat climbs the tall oak tree, our dog barks loudly from the back porch.",
+        "To save money for their upcoming vacation, the couple decided to cook dinner at home every night.",
+        "Once the snow stopped falling, children ran outside with plastic sleds to race down the steep hill.",
+        "Without looking up from his newspaper, Grandpa calmly answered my question about the old family photograph.",
+        "If the grocery store runs out of fresh strawberries, we can buy frozen berries for the smoothie.",
+        "Across the busy city square, street musicians played lively jazz tunes for passing tourists and locals.",
+        "While waiting for the bus in the chilly wind, commuters stamped their feet to stay warm.",
+        "Since the new museum exhibit opened last weekend, thousands of visitors have admired the ancient pottery.",
+        "Exhausted by the steep mountain hike, the friends rested beside a clear stream to eat their lunch.",
+        "Every Sunday morning, my grandmother bakes fresh cinnamon rolls for the entire family to enjoy together.",
+        "Until the mechanic finishes repairing the broken engine, we will have to share one car this week."
+      ],
+      "alt_list_comma": [
+        "Maria bought fresh apples, ripe bananas, sweet oranges, and a carton of almond milk at the market.",
+        "The backpack contained a heavy laptop, three spiral notebooks, a blue pen, and a charger.",
+        "Our weekend camping trip requires a sturdy tent, warm sleeping bags, flashlights, and plenty of bottled water.",
+        "Tom enjoys hiking in the mountains, swimming in the lake, reading mystery novels, and playing acoustic guitar.",
+        "The bakery display case held glazed donuts, blueberry muffins, flaky croissants, and warm cinnamon buns.",
+        "We painted the living room walls light gray, crisp white, and soft blue over the weekend.",
+        "The garden blooms with red roses, yellow tulips, purple lilacs, and bright white daisies every spring.",
+        "Please pack your toothbrush, clean socks, running shoes, and a warm jacket for the overnight train trip.",
+        "The chef seasoned the roasted chicken with garlic powder, dried oregano, black pepper, and sea salt.",
+        "My younger sister collects vintage postcards, foreign coins, colorful stamps, and small glass figurines from her travels.",
+        "The hardware store sells wooden hammers, steel screwdrivers, measuring tapes, and heavy duty extension cords.",
+        "Students must bring a valid identification card, a sharpened pencil, and an eraser to the exam room.",
+        "The shelter currently cares for playful puppies, quiet senior cats, fluffy rabbits, and two green parrots.",
+        "Summer evenings in our backyard feature grilled burgers, fresh corn, cold lemonade, and laughter from the neighbors.",
+        "The office supply closet needs printer paper, black ink cartridges, sticky notes, and large manila envelopes.",
+        "Her morning routine includes stretching for ten minutes, drinking herbal tea, checking emails, and watering the plants.",
+        "The museum gallery showcased ancient coins, marble statues, painted vases, and intricate gold jewelry.",
+        "You can reach the downtown library by taking the subway, riding a bicycle, or walking twenty minutes.",
+        "The fruit salad combines diced watermelon, sliced kiwi, fresh strawberries, and sweet green grapes in a bowl.",
+        "Heavy boxes of winter coats, holiday decorations, old photo albums, and camping gear filled the attic."
+      ],
+      "alt_math_context": [
+        "First you must combine the like terms on the left side of the algebraic equation.",
+        "Subtract seven from both sides of the equation to isolate the unknown variable on the left.",
+        "Divide the total sum by the number of items to find the exact average value.",
+        "Multiply the length of the rectangle by its width to calculate the total surface area.",
+        "Convert both fractions to share a common denominator before you add their top numerators together.",
+        "Next you should square both sides of the expression to eliminate the square root symbol.",
+        "Distribute the negative three across every term inside the parentheses to simplify the polynomial expression.",
+        "Factor the quadratic equation into two binomial expressions so you can find its real roots.",
+        "Substitute the known value of ten for the variable inside the original linear function formula.",
+        "Add the squares of both shorter legs to find the square of the longest triangle side.",
+        "Move all terms containing the variable to one side and place the constants on the other.",
+        "Simplify the resulting fraction by dividing both the numerator and the denominator by four.",
+        "Plot the two coordinate points on the graph and draw a straight line connecting them.",
+        "Calculate the slope of the line by dividing the vertical change by the horizontal change.",
+        "Multiply the original price by the decimal tax rate to determine the extra sales tax amount.",
+        "Round your final decimal answer to the nearest hundredth place as instructed by the worksheet.",
+        "Check your solution by plugging the calculated number back into the starting equation for verification.",
+        "Take the derivative of the polynomial function with respect to time to find the instantaneous velocity.",
+        "Solve the inner parentheses first according to the standard order of operations rules in arithmetic.",
+        "Raise the base number to the third power before subtracting twenty from that intermediate product."
+      ]
+    },
+    "1062": {
+      "target": [
+        "The new library opens early on weekdays; moreover, it offers free computer classes for senior citizens.",
+        "Maria speaks fluent Spanish and French, in addition to having a solid working knowledge of German.",
+        "The local bakery sells fresh sourdough bread, as well as homemade pastries and organic coffee every morning.",
+        "Renting an apartment downtown saves commuting time; furthermore, it puts you within walking distance of several parks.",
+        "David forgot his umbrella at the office; besides, the heavy rain had already ruined his leather shoes.",
+        "The neighborhood gym features modern cardio equipment, in addition to an indoor swimming pool and sauna.",
+        "Planting native wildflowers attracts local pollinators; moreover, these hardy plants require very little water during summer.",
+        "Claire volunteers at the animal shelter on Saturdays, as well as fostering stray kittens during the winter.",
+        "The train ticket includes checked luggage; furthermore, passengers receive a complimentary snack and beverage during the trip.",
+        "Cooking dinner at home is much cheaper than ordering takeout; besides, you can control the ingredients.",
+        "The museum displays ancient pottery and sculptures, in addition to rotating exhibitions by contemporary local artists.",
+        "Regular brisk walking improves cardiovascular health; moreover, spending time outdoors helps reduce daily stress and anxiety.",
+        "Ben repairs vintage bicycles in his garage, as well as selling restored frames at the weekend market.",
+        "The updated weather app provides hourly forecasts; furthermore, it sends instant alerts whenever severe storms approach.",
+        "Buying groceries in bulk reduces plastic waste; besides, it saves us from making frequent trips to town.",
+        "The community center hosts weekly yoga sessions, in addition to evening workshops on pottery and watercolor painting.",
+        "Insulation keeps the house warm in winter; moreover, it noticeably lowers monthly heating bills throughout the season.",
+        "Sarah teaches high school chemistry during the week, as well as tutoring college students on Sunday afternoons.",
+        "The coastal trail offers stunning ocean views; furthermore, hikers often spot dolphins swimming near the rocky shore.",
+        "Learning to play the piano strengthens memory; besides, practicing scales is a relaxing way to unwind."
+      ],
+      "alt_problems": [
+        "Now that we have finished the grammar drill, let us move on to the next listening exercise.",
+        "Before we end today's lecture, I would like to raise an important question about urban public transit.",
+        "Having solved the first equation, the students turned the page to tackle a much harder geometry problem.",
+        "For your final warm-up activity, try this simple stretching exercise to loosen your shoulders and upper back.",
+        "That brings us to a difficult question that many small business owners face during their first year.",
+        "After checking the engine oil, the mechanic noticed a completely different problem with the front brake pads.",
+        "Let us try a quick vocabulary exercise where you match each phrasal verb with its correct definition.",
+        "During the town hall meeting, a local resident brought up a pressing question regarding school bus routes.",
+        "Once the software update finished installing, our IT team encountered an unexpected problem with the office printer.",
+        "To practice your pronunciation, complete the following speaking exercise with a partner sitting next to you.",
+        "The biology professor paused the slide presentation to pose a thought-provoking question to the entire lecture hall.",
+        "While painting the living room walls, we ran into a frustrating problem with peeling plaster near the ceiling.",
+        "Let us begin this morning's workshop with a brief breathing exercise designed to improve focus and posture.",
+        "At the end of the chapter, the textbook introduces a challenging word problem involving trains and speed.",
+        "The interviewer leaned forward and asked a tricky question about how I handle tight deadlines under pressure.",
+        "Following the warm-up jog, the soccer coach introduced a new passing exercise to improve ball control.",
+        "Heavy overnight snowfall created a serious logistical problem for delivery drivers trying to reach mountain villages.",
+        "Next on the worksheet is a fill-in-the-blank exercise that tests your understanding of irregular past tense verbs.",
+        "The committee opened the floor to a crucial question concerning the budget for next summer's music festival.",
+        "Just as we fixed the leaking kitchen faucet, a second plumbing problem appeared in the downstairs bathroom."
+      ],
+      "alt_markers": [
+        "My younger brother plays the acoustic guitar, while my sister also takes weekly violin lessons after school.",
+        "After finishing her first cup of herbal tea, Elena poured another mug before opening her novel.",
+        "The corner grocery store sells fresh vegetables; it also stocks imported cheeses from several European dairy farms.",
+        "Because the morning flight was fully booked, we had to reserve seats on another plane leaving later.",
+        "Marcus enjoys hiking in the national park; he also likes photographing wild birds along the river trail.",
+        "When the blue pen ran out of ink, Tom grabbed another one from his wooden desk drawer.",
+        "Our new washing machine uses very little electricity; it also operates quietly during late-night laundry cycles.",
+        "Since the downtown parking garage was full, Rachel drove around the block to find another open spot.",
+        "The city museum offers guided tours on weekends; visitors can also explore the sculpture garden free of charge.",
+        "Having already watched that comedy twice, Leo suggested picking another movie for Friday night's family screening.",
+        "Hannah works full-time at a local hospital; she also coaches youth basketball at the community gym.",
+        "After tasting the spicy tomato soup, the chef decided to add another pinch of dried oregano.",
+        "The hotel provides complimentary breakfast for guests; it also offers a free shuttle bus to the airport.",
+        "When the first key failed to unlock the shed, Sam tried another key on his brass ring.",
+        "This compact laptop fits easily inside a backpack; its battery also lasts twelve hours on a single charge.",
+        "Before submitting the final report, Nadia asked another colleague to proofread the document for spelling mistakes.",
+        "The summer festival features live jazz bands; local food trucks also line the main street until midnight.",
+        "Because the first raincoat felt too tight, Oliver tried on another jacket hanging near the store entrance.",
+        "Julia grows heirloom tomatoes on her sunny balcony; she also keeps small pots of fresh basil there.",
+        "After missing the express train by two minutes, commuters waited patiently on the platform for another departure."
+      ]
+    },
+    "4624": {
+      "target": [
+        "A number between one and fifty was randomly chosen for the raffle ticket.",
+        "A number ending in seven appeared on the screen just before the call dropped.",
+        "A number written in red ink marked the page where we stopped reading.",
+        "A number flashed briefly on the departure board before the flight gate changed.",
+        "A number greater than one hundred usually triggers an automatic review by the bank.",
+        "A number painted on the curb helps the delivery driver find our house.",
+        "A number popped up on my caller ID that I did not recognize.",
+        "A number divided by zero cannot produce a valid result on a standard calculator.",
+        "A number stamped onto the bottom of the mug indicates when it was manufactured.",
+        "A number printed on the back of the jersey identified the new team captain.",
+        "A number higher than ninety on the final exam will earn you an A.",
+        "A number scrawled on a sticky note sat beside the office telephone all morning.",
+        "A number appeared on the weighing scale that made him finally start his diet.",
+        "A number dialed by mistake connected me to a bakery across town this morning.",
+        "A number engraved on the silver padlock prevents anyone from opening the storage locker.",
+        "A number blinked softly on the microwave display after the power came back on.",
+        "A number circled in pencil showed how much money remained in the monthly budget.",
+        "A number announced over the loudspeaker told the waiting customers which counter to approach.",
+        "A number carved into the stone lintel reveals the exact year the barn was built.",
+        "A number smaller than five is required to win this particular round of the game."
+      ],
+      "alt_number_later": [
+        "She wrote her new phone number on the back of a coffee shop receipt.",
+        "Please double check the tracking number before you call the delivery company about your package.",
+        "The receptionist asked every visitor to sign in and leave a contact number at the desk.",
+        "He dialed the wrong number three times because he was rushing to catch the bus.",
+        "My grandmother still remembers the landline number from the house where she grew up.",
+        "The cashier scanned the barcode and typed the serial number into the computer system.",
+        "We pulled a small paper number from the dispenser and waited for our turn at the deli.",
+        "Could you send me the flight number so I know when to pick you up?",
+        "The runner pinned her race number onto the front of her shirt before warming up.",
+        "I forgot my locker number and had to ask the gym manager for help.",
+        "The real estate agent painted the new house number onto the curb beside the driveway.",
+        "They printed a toll-free customer service number at the bottom of every monthly utility bill.",
+        "He circled the winning lottery number on the newspaper page with a bright red pen.",
+        "The librarian wrote the call number on a slip of paper for the young researcher.",
+        "Make sure you include your apartment number when you update your shipping address online.",
+        "The coach shouted a play number across the field during the final minute of the game.",
+        "She saved the plumber's emergency number in her phone after the kitchen pipe burst.",
+        "The ticket inspector checked the seat number printed on my crumpled paper boarding pass.",
+        "Our tour guide held up a sign with our group number near the museum entrance.",
+        "He memorized his credit card number after ordering groceries online every week for two years."
+      ],
+      "alt_position": [
+        "A baker pulled three trays of warm cinnamon rolls from the oven at dawn.",
+        "A stray dog followed the mail carrier down the quiet suburban street all morning.",
+        "A sudden gust of wind blew the patio umbrella across the freshly mowed lawn.",
+        "A mechanic wiped grease from his hands before explaining the cost of the brake repair.",
+        "A young pianist practiced the same difficult passage for nearly two hours without taking a break.",
+        "A bright rainbow appeared over the harbor just as the afternoon rainstorm began to clear.",
+        "A carpenter measured the oak planks twice before cutting them to fit the bookshelf frame.",
+        "A squirrel buried several acorns near the roots of the old maple tree in our yard.",
+        "A barista drew a delicate leaf pattern in the foam of my morning cappuccino.",
+        "A thunderstorm knocked out the electricity across the entire neighborhood shortly after dinner last night.",
+        "A gardener pruned the overgrown rose bushes along the brick wall with sharp steel shears.",
+        "A toddler dropped his plastic shovel into the sandbox and laughed at the soft thud.",
+        "A cyclist rang her brass bell to warn pedestrians walking slowly along the narrow bridge.",
+        "A waiter balanced four heavy plates of pasta on his arm as he crossed the dining room.",
+        "A ferry carried dozens of commuters and their bicycles across the misty bay at sunrise.",
+        "A tailor shortened the sleeves of my wool coat in less than twenty minutes.",
+        "A robin built a neat nest out of twigs and dried grass inside the barn rafters.",
+        "A photographer adjusted her camera lens to capture the reflections on the calm lake water.",
+        "A student spilled hot tea across her notebook while reaching for her backpack under the desk.",
+        "A firefighter climbed the tall ladder to rescue a frightened kitten from the upper branches."
+      ],
+      "alt_preceding": [
+        "The number of participants in the annual charity marathon doubled compared to last year.",
+        "This number on the invoice does not match the price quoted by the sales representative.",
+        "One number on the combination lock refused to turn even after we applied oil.",
+        "Each number on the bingo card was covered with a bright plastic marker by the end.",
+        "The number of empty seats in the theater surprised everyone on opening night.",
+        "This number represents the total rainfall recorded at the weather station during the month of April.",
+        "One number in the spreadsheet formula caused the entire budget calculation to look completely wrong.",
+        "Each number in the raffle drum was folded carefully before the mayor drew the winner.",
+        "The number of bicycles parked outside the university library increases dramatically during final exam week.",
+        "This number looks too high for a single month of electricity usage in a small apartment.",
+        "One number on the old brass mailbox had fallen off during the winter storm.",
+        "Each number spoken by the auctioneer pushed the price of the antique painting even higher.",
+        "The number of stray dogs in the shelter dropped after the weekend adoption event.",
+        "This number at the top of the page shows which chapter you are currently reading.",
+        "One number in the phone directory was printed upside down by mistake at the factory.",
+        "Each number on the digital scoreboard flickered briefly before displaying the final score of the match.",
+        "The number of tourists visiting the coastal town peaks between late June and early August.",
+        "This number guarantees that your hotel reservation is confirmed for the entire holiday weekend.",
+        "One number on the license plate was partially covered by dried mud from the country road.",
+        "Each number written on the whiteboard corresponded to a different station in the science lab."
+      ]
+    }
+  },
+  "control": [
+    "She made friends with a girl named Tina.",
+    "Since that time, Douglas goes to bed on time.",
+    "Ana's best friend would help her study every day after school.",
+    "Just as he had given up hope Carl got a message from Mr.",
+    "Then the green ball told the orange ball that blue ball was stupid.",
+    "The purple ball used the fear of everyone to become the leader that they all feared.",
+    "She wanted a puppy she could snuggle with.",
+    "One day Magneson took a walk in the park.",
+    "The next day they were hopping through a field and they saw something very strange.",
+    "Sara waited as her Dad pitched the ball to her.",
+    "Todd was so happy to get back home.",
+    "In fact, he had been there for three months!",
+    "The worker in the store told Bob and Sally that the pearl could make them rich.",
+    "He got an ice cream sundae with chocolate ice cream and nuts.",
+    "On this day, I kept hearing a low soft sound coming from the lake.",
+    "Even if there was one, there were many rocks by the pond that he could throw at the squirrel.",
+    "While the coach gave energy drinks to the team, Douglas fell asleep.",
+    "Jenny loved getting to eat lots of yummy fast food on the way.",
+    "They both said that next time they would use sun screen.",
+    "When he saw Douglas was sleeping, he sent Billy into the game."
+  ],
+  "scores": {
+    "25036": {
+      "positive_control": [
+        {
+          "text": " buying a house with a 100% mortgage. How can I manage this, and what are the potential benefits and drawbacks of each option?\n\nWith a 100% mortgage, you can choose to split the payments between two properties, which can provide a balance of both. For example, you could allocate 50% of your payments to one property and 50% to another. This way, you can enjoy the benefits of a 100% mortgage, such",
+          "max": 10.87950325012207,
+          "n_active": 27,
+          "n_tokens": 99,
+          "peak_token": "Ġprovide"
+        }
+      ],
+      "target": [
+        {
+          "text": "Drinking a large glass of water right after waking up helps boost your energy levels throughout the morning.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "If you book your train tickets three weeks in advance, you can usually save a considerable amount of money.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "Taking a short walk after lunch improves digestion and clears your mind for the afternoon tasks ahead.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "You should back up your important computer files to an external drive so you never lose your work.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Practicing a new language for just fifteen minutes every evening builds steady confidence over a few months.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "Leaving ten minutes early for your morning commute prevents unnecessary stress when unexpected traffic slows down the highway.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "If you store fresh herbs in a jar with water, they stay crisp and flavorful much longer.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Writing down your top three priorities before bed helps you start the next workday with clear focus.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Adding a pinch of salt to bitter coffee balances the flavor and makes the drink much smoother.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "You could save hours of cleaning on weekends by tidying up your kitchen for five minutes each night.",
+          "max": 3.759237289428711,
+          "n_active": 1,
+          "n_tokens": 19,
+          "peak_token": "Ġcleaning"
+        },
+        {
+          "text": "Stretching your shoulders and neck every hour relieves tension when you spend long days working at a desk.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "If you freeze ripe bananas before they spoil, you will always have great ingredients ready for quick smoothies.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "Reading a printed book instead of checking your phone before sleep helps you fall asleep much faster.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Preparing your lunch the night before ensures you eat a healthy meal even on busy office days.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "You ought to label your storage boxes clearly so finding seasonal decorations in the attic becomes effortless.",
+          "max": 4.8158111572265625,
+          "n_active": 2,
+          "n_tokens": 17,
+          "peak_token": "Ġin"
+        },
+        {
+          "text": "Keeping a small umbrella inside your backpack protects you from getting soaked during sudden afternoon rain showers.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "If you soak wooden skewers in water before grilling, they will not burn over the hot charcoal.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "Reviewing your class notes within twenty-four hours significantly increases how much information you remember for the exam.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "Using a sharp kitchen knife makes chopping vegetables safer and much quicker than struggling with a dull blade.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "If you open the bedroom windows early in the morning, fresh air cools the room before noon.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        }
+      ],
+      "alt_modal": [
+        {
+          "text": "The old wooden bridge at the edge of town can hold several heavy trucks at the same time.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "According to the weather forecast, heavy rain may fall across the coastal region late tomorrow evening.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Sarah could hear the distant sound of a passing train through her open bedroom window last night.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Wild foxes can occasionally be seen wandering through the quiet suburban streets just before dawn breaks.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "The museum curator mentioned that the newly discovered painting may date back to the early seventeenth century.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Even a tiny spark from a campfire could ignite the dry grass during a hot summer drought.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Most migratory birds can navigate thousands of miles across open ocean without losing their sense of direction.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "The package from the online bookstore may arrive on Thursday afternoon if the sorting facility stays open.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "David could barely read the faded ink on the handwritten postcard he found inside the antique desk.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Certain species of desert frogs can survive underground for several years while waiting for seasonal rainfall.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "The committee chair announced that the scheduled budget meeting may be postponed until next Tuesday morning.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "From the top of the observation tower, visitors could see three neighboring towns across the wide valley.",
+          "max": 3.6560821533203125,
+          "n_active": 1,
+          "n_tokens": 18,
+          "peak_token": "."
+        },
+        {
+          "text": "Heavy fog near the airport can delay departing flights by several hours during the winter months.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "The biology professor noted that this rare plant may bloom only once every decade in the wild.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Little Leo could already tie his own shoelaces before he started attending kindergarten in September.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "A sudden drop in barometric pressure can trigger noticeable headaches in people who are sensitive to weather.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "The building manager warned tenants that the main water supply may be shut off for maintenance tomorrow.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Without a working flashlight, nobody could find the misplaced keys in the dark basement storage room.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Some deep-sea creatures can produce their own light through chemical reactions inside their bodies.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "The historian suggested that the ancient stone wall may have served as a boundary marker between farms.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        }
+      ],
+      "alt_finance": [
+        {
+          "text": "Mark signed a thirty-year fixed-rate mortgage agreement when he purchased his first suburban house last spring.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "The monthly rent for a one-bedroom apartment downtown increased by nearly fifteen percent over the past year.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Claire checked her online banking statement and noticed an unfamiliar charge from a local hardware store.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "The commercial bank approved a small business loan to cover the bakery's new industrial oven equipment.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "After paying off their student loans, Daniel and Emma still had a substantial car payment each month.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Rising interest rates have made variable-rate mortgages much more expensive for homeowners across the entire country.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "The cashier counted the crumpled twenty-dollar bills carefully before placing them inside the metal register drawer.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "Elena transferred half of her monthly paycheck into a separate account to cover upcoming property tax bills.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "The local credit union requires a twenty percent down payment on all residential construction loan applications.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "During the estate auction, several collectors bid large sums of cash for the vintage silver coins.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Thomas forgot to pay his credit card bill on time and received a standard late fee notice.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "The mortgage lender requested three years of federal tax returns before processing the couple's refinancing paperwork.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Foreign currency exchange booths at the international airport usually charge a flat commission on every cash transaction.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Sophia withdrew two hundred euros from the corner cash machine before taking a taxi to the station.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "The small restaurant struggled to repay its high-interest operating loan after a slow winter tourist season.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Property values in the historic district doubled within ten years, driving up annual mortgage escrow payments.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Kevin split the restaurant dinner bill evenly among four friends using a mobile payment application yesterday.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "The university endowment fund holds millions of dollars in government bonds and domestic real estate mortgages.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "When the central bank raised borrowing rates, fewer buyers applied for new home mortgages that autumn.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Rachel found an envelope containing fifty dollars in cash tucked inside the pocket of her winter coat.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        }
+      ],
+      "alt_consequence": [
+        {
+          "text": "Because the delivery truck broke down on the highway, the fresh produce arrived at the market late.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Heavy overnight snowfall blocked the mountain pass and forced dozens of commuters to turn back home.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Since Marcus forgot to water the balcony plants during his vacation, all the leaves turned brown.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "A sudden power outage darkened the entire neighborhood after a falling tree branch snapped the overhead wires.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Because the kitchen sink drain was completely clogged, soapy water overflowed onto the tiled floor.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "Strong coastal winds knocked down several wooden fences along the beachfront promenade early yesterday morning.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Since the bakery ran out of yeast before dawn, no fresh sourdough loaves were baked that day.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 21,
+          "peak_token": null
+        },
+        {
+          "text": "A sharp drop in temperature overnight caused a thin layer of ice to form on the pond.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Because the alarm clock battery died during the night, Julia overslept and missed her morning flight.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "Prolonged exposure to direct summer sunlight faded the bright red curtains hanging in the living room.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "Since the bridge was closed for structural repairs, local traffic backed up for miles along the river.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Spilling hot coffee across the laptop keyboard ruined the internal circuits and shut the computer off immediately.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Because the referee blew the whistle too late, the players continued running down the field in confusion.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Heavy monsoon rains flooded the low-lying rice fields and washed away the narrow dirt access road.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "Since nobody remembered to close the garden gate, the neighbor's golden retriever wandered into the yard.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "A minor software glitch corrupted the saved document and erased three pages of typed interview notes.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Because the oven thermostat was broken, the birthday cake burned around the edges before the center cooked.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Loud construction noise outside the library window distracted the students studying for their final history exam.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Since the ink cartridge was completely empty, the office printer produced twenty pages of blank paper.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "A flat tire on the country road delayed their arrival at the wedding ceremony by forty minutes.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        }
+      ],
+      "control_mctest": [
+        {
+          "text": "She made friends with a girl named Tina.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 8,
+          "peak_token": null
+        },
+        {
+          "text": "Since that time, Douglas goes to bed on time.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 10,
+          "peak_token": null
+        },
+        {
+          "text": "Ana's best friend would help her study every day after school.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 12,
+          "peak_token": null
+        },
+        {
+          "text": "Just as he had given up hope Carl got a message from Mr.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "Then the green ball told the orange ball that blue ball was stupid.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "The purple ball used the fear of everyone to become the leader that they all feared.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "She wanted a puppy she could snuggle with.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 9,
+          "peak_token": null
+        },
+        {
+          "text": "One day Magneson took a walk in the park.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 10,
+          "peak_token": null
+        },
+        {
+          "text": "The next day they were hopping through a field and they saw something very strange.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Sara waited as her Dad pitched the ball to her.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 11,
+          "peak_token": null
+        },
+        {
+          "text": "Todd was so happy to get back home.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 8,
+          "peak_token": null
+        },
+        {
+          "text": "In fact, he had been there for three months!",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 10,
+          "peak_token": null
+        },
+        {
+          "text": "The worker in the store told Bob and Sally that the pearl could make them rich.",
+          "max": 3.204192638397217,
+          "n_active": 2,
+          "n_tokens": 16,
+          "peak_token": "Ġthat"
+        },
+        {
+          "text": "He got an ice cream sundae with chocolate ice cream and nuts.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "On this day, I kept hearing a low soft sound coming from the lake.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Even if there was one, there were many rocks by the pond that he could throw at the squirrel.",
+          "max": 4.762904167175293,
+          "n_active": 1,
+          "n_tokens": 20,
+          "peak_token": "Ġcould"
+        },
+        {
+          "text": "While the coach gave energy drinks to the team, Douglas fell asleep.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "Jenny loved getting to eat lots of yummy fast food on the way.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 14,
+          "peak_token": null
+        },
+        {
+          "text": "They both said that next time they would use sun screen.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 11,
+          "peak_token": null
+        },
+        {
+          "text": "When he saw Douglas was sleeping, he sent Billy into the game.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        }
+      ]
+    },
+    "24802": {
+      "positive_control": [
+        {
+          "text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we can set up the equation \\( x + 1 = 10 \\). Solving for \\( x \\), we subtract 1 from both sides: \\( x = 10 - 1 \\). Therefore, the number is 9.\n\nI am thinking about a number. If I add 1 to it, I get 11. What",
+          "max": 6.987548351287842,
+          "n_active": 1,
+          "n_tokens": 99,
+          "peak_token": "Ġadd"
+        }
+      ],
+      "target": [
+        {
+          "text": "Adding fifteen dollars to my forty-dollar lunch bill brought the total to fifty-five dollars.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "When you subtract seven from twenty-three, you end up with sixteen left over.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Multiplying six chairs per table by eight tables gives us forty-eight seats for the party.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "If we divide sixty-four cookies equally among eight children, each child gets eight cookies.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Twelve plus nine equals twenty-one, which is just enough players for our weekend tournament.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Taking eighteen miles off our hundred-mile road trip leaves eighty-two miles still to drive.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Three packs of twelve eggs will give the bakery thirty-six eggs for tomorrow morning.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Splitting the ninety-dollar dinner check three ways means everyone owes exactly thirty dollars.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Four times twenty-five cents makes one full dollar for the parking meter downtown.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 14,
+          "peak_token": null
+        },
+        {
+          "text": "Subtracting two hundred calories from a two-thousand-calorie diet leaves eighteen hundred calories per day.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "Combining thirty red marbles with forty-five blue ones gives the kids seventy-five marbles total.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "Dividing one hundred twenty minutes by sixty tells us the movie lasts two hours.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Adding eight percent tax to a fifty-dollar shirt increases the final price to fifty-four dollars.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Five rows of seven tomato plants gave the community garden thirty-five plants this spring.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Taking fourteen days away from thirty-one days leaves seventeen days remaining in the month.",
+          "max": 5.336345195770264,
+          "n_active": 1,
+          "n_tokens": 15,
+          "peak_token": "Ġremaining"
+        },
+        {
+          "text": "Half of eighty-six students is forty-three students, which fits nicely inside the smaller auditorium.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Doubling twenty-five grams of butter gives you fifty grams for the larger cake recipe.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Twenty-four minus nine is fifteen, so fifteen volunteers showed up for the park cleanup.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Adding eleven points to our team score of sixty-eight pushed us to seventy-nine points.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Dividing forty-five slices of pizza among nine hungry teenagers gives everyone five slices.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        }
+      ],
+      "alt_notation": [
+        {
+          "text": "The physics teacher wrote E = mc² on the whiteboard before explaining mass and energy.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Our high school geometry textbook lists A = πr² as the standard formula for circles.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "The weather app showed a forecast of 22°C ± 3° for the upcoming weekend trip.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "She typed the symbol ∞ into her notebook while daydreaming about endless summer vacations.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "The new cafe downtown uses the mathematical sign ≠ in its clever coffee shop logo.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Students often forget the minus sign when copying the quadratic formula onto their exam papers.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "My little brother drew a big + sign on the cardboard box for his costume.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "The nutrition label indicates that one serving contains ≈ 150 grams of fresh organic yogurt.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "He tattooed the Greek letter π on his wrist after graduating with his math degree.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "The spreadsheet showed a #DIV/0! error because the column header had the wrong formula.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "The architect scribbled a² + b² = c² on a napkin to check the corner angle.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 22,
+          "peak_token": null
+        },
+        {
+          "text": "A giant % symbol hung in the storefront window during the annual winter clearance sale.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "The chemistry professor circled the Δ symbol on the slide to highlight a sudden change.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Her password required at least one special character, so she chose the = sign twice.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "The finance blog explained the compound interest formula A = P(1 + r/n)^nt in simple terms.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 21,
+          "peak_token": null
+        },
+        {
+          "text": "Someone painted a bright yellow ÷ symbol on the sidewalk outside the local science museum.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "The statistician included the summation symbol ∑ on the cover of her new introductory book.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "My nephew thought the √ symbol looked like a fancy checkmark on his homework sheet.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "The programmer replaced the × symbol with an asterisk so the script would compile properly.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "The street artist stenciled F = ma across the brick wall beside the university laboratory.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        }
+      ],
+      "alt_vocabulary": [
+        {
+          "text": "You should add a pinch of sea salt to the soup before serving it warm.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Cheap plastic furniture can really subtract from the cozy atmosphere of a bright living room.",
+          "max": 18.85515594482422,
+          "n_active": 5,
+          "n_tokens": 15,
+          "peak_token": "Ġsubtract"
+        },
+        {
+          "text": "Rabbits tend to multiply quickly whenever they find an unfenced garden full of fresh lettuce.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "A bitter argument over family inheritance can permanently divide siblings who used to be close.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Regular morning walks will naturally increase your energy levels throughout a busy workweek.",
+          "max": 7.939619541168213,
+          "n_active": 2,
+          "n_tokens": 14,
+          "peak_token": "Ġenergy"
+        },
+        {
+          "text": "Please add your signature at the bottom of the lease agreement before returning the folder.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Constant background noise does not subtract from her ability to concentrate on a good novel.",
+          "max": 6.803526878356934,
+          "n_active": 2,
+          "n_tokens": 15,
+          "peak_token": "Ġfrom"
+        },
+        {
+          "text": "Small misunderstandings at the office often multiply when people avoid talking to each other directly.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Let us divide the household chores fairly so nobody feels overwhelmed on Saturday morning.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 14,
+          "peak_token": null
+        },
+        {
+          "text": "Drinking plenty of water during summer hikes helps increase your stamina on steep mountain trails.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Her cheerful laugh always manages to add warmth to even the dullest Monday morning meeting.",
+          "max": 4.067822456359863,
+          "n_active": 1,
+          "n_tokens": 17,
+          "peak_token": "Ġadd"
+        },
+        {
+          "text": "Bad weather can severely subtract from the enjoyment of an outdoor wedding by the lake.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Rumors about the company merger began to multiply rapidly across every department yesterday afternoon.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "A tall wooden fence will divide our backyard from the noisy street behind the house.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Stretching for ten minutes every evening can gradually increase flexibility in stiff lower back muscles.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "The chef decided to add fresh basil leaves on top of the homemade tomato pasta.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Wearing mismatched socks certainly does not subtract from his reputation as a brilliant trial lawyer.",
+          "max": 6.986213207244873,
+          "n_active": 2,
+          "n_tokens": 17,
+          "peak_token": "Ġsubtract"
+        },
+        {
+          "text": "Bacteria can multiply rapidly if leftovers sit out on the kitchen counter for several hours.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Political debates frequently divide neighbors who otherwise get along wonderfully at block parties.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "Taking short breaks between study sessions will increase your focus during late evening exam prep.",
+          "max": 3.5899219512939453,
+          "n_active": 1,
+          "n_tokens": 15,
+          "peak_token": "Ġincrease"
+        }
+      ],
+      "control_mctest": [
+        {
+          "text": "She made friends with a girl named Tina.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 8,
+          "peak_token": null
+        },
+        {
+          "text": "Since that time, Douglas goes to bed on time.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 10,
+          "peak_token": null
+        },
+        {
+          "text": "Ana's best friend would help her study every day after school.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 12,
+          "peak_token": null
+        },
+        {
+          "text": "Just as he had given up hope Carl got a message from Mr.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "Then the green ball told the orange ball that blue ball was stupid.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "The purple ball used the fear of everyone to become the leader that they all feared.",
+          "max": 6.497896671295166,
+          "n_active": 1,
+          "n_tokens": 16,
+          "peak_token": "Ġfeared"
+        },
+        {
+          "text": "She wanted a puppy she could snuggle with.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 9,
+          "peak_token": null
+        },
+        {
+          "text": "One day Magneson took a walk in the park.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 10,
+          "peak_token": null
+        },
+        {
+          "text": "The next day they were hopping through a field and they saw something very strange.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Sara waited as her Dad pitched the ball to her.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 11,
+          "peak_token": null
+        },
+        {
+          "text": "Todd was so happy to get back home.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 8,
+          "peak_token": null
+        },
+        {
+          "text": "In fact, he had been there for three months!",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 10,
+          "peak_token": null
+        },
+        {
+          "text": "The worker in the store told Bob and Sally that the pearl could make them rich.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "He got an ice cream sundae with chocolate ice cream and nuts.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "On this day, I kept hearing a low soft sound coming from the lake.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Even if there was one, there were many rocks by the pond that he could throw at the squirrel.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "While the coach gave energy drinks to the team, Douglas fell asleep.",
+          "max": 3.881927013397217,
+          "n_active": 1,
+          "n_tokens": 13,
+          "peak_token": "Ġenergy"
+        },
+        {
+          "text": "Jenny loved getting to eat lots of yummy fast food on the way.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 14,
+          "peak_token": null
+        },
+        {
+          "text": "They both said that next time they would use sun screen.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 11,
+          "peak_token": null
+        },
+        {
+          "text": "When he saw Douglas was sleeping, he sent Billy into the game.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        }
+      ]
+    },
+    "9198": {
+      "positive_control": [
+        {
+          "text": " a number. When I divide it by 2, I get a number that is 4 less than the number I get when I divide it by 5. How can I find the number?\n\nTo solve this problem, let's denote the number as \\( x \\). When you divide \\( x \\) by 2, you get a number that is 4 less than the number you get when you divide \\( x \\) by 5. We can set up the equation as follows:\n\n",
+          "max": 23.781227111816406,
+          "n_active": 4,
+          "n_tokens": 99,
+          "peak_token": ","
+        }
+      ],
+      "target": [
+        {
+          "text": "After finishing her morning coffee, Sarah walked her energetic dog around the quiet neighborhood park.",
+          "max": 19.34695816040039,
+          "n_active": 1,
+          "n_tokens": 16,
+          "peak_token": ","
+        },
+        {
+          "text": "Because the heavy rain flooded the main highway, commuters had to take a long detour home.",
+          "max": 19.465496063232422,
+          "n_active": 1,
+          "n_tokens": 18,
+          "peak_token": ","
+        },
+        {
+          "text": "Under the old wooden bridge, several colorful fish swam lazily against the gentle river current.",
+          "max": 7.707503318786621,
+          "n_active": 1,
+          "n_tokens": 18,
+          "peak_token": ","
+        },
+        {
+          "text": "When the oven timer finally beeped, Marcus pulled the golden tray of chocolate cookies outside.",
+          "max": 21.618648529052734,
+          "n_active": 1,
+          "n_tokens": 17,
+          "peak_token": ","
+        },
+        {
+          "text": "Despite feeling exhausted from the long flight, Elena unpacked her suitcase before going to sleep.",
+          "max": 18.270545959472656,
+          "n_active": 1,
+          "n_tokens": 17,
+          "peak_token": ","
+        },
+        {
+          "text": "In the middle of the crowded library, a student accidentally dropped a heavy stack of textbooks.",
+          "max": 13.317509651184082,
+          "n_active": 2,
+          "n_tokens": 17,
+          "peak_token": ","
+        },
+        {
+          "text": "Before leaving for the airport, David double-checked that his passport and boarding pass were inside his bag.",
+          "max": 12.59758472442627,
+          "n_active": 1,
+          "n_tokens": 19,
+          "peak_token": ","
+        },
+        {
+          "text": "Although the local bakery opens at six, a line of hungry customers usually forms much earlier.",
+          "max": 12.399582862854004,
+          "n_active": 1,
+          "n_tokens": 17,
+          "peak_token": ","
+        },
+        {
+          "text": "During the summer heatwave, many families spent their afternoons cooling off at the community swimming pool.",
+          "max": 18.601192474365234,
+          "n_active": 1,
+          "n_tokens": 20,
+          "peak_token": ","
+        },
+        {
+          "text": "Whenever the neighbor's cat climbs the tall oak tree, our dog barks loudly from the back porch.",
+          "max": 20.72553253173828,
+          "n_active": 1,
+          "n_tokens": 20,
+          "peak_token": ","
+        },
+        {
+          "text": "To save money for their upcoming vacation, the couple decided to cook dinner at home every night.",
+          "max": 10.977478981018066,
+          "n_active": 1,
+          "n_tokens": 18,
+          "peak_token": ","
+        },
+        {
+          "text": "Once the snow stopped falling, children ran outside with plastic sleds to race down the steep hill.",
+          "max": 18.295658111572266,
+          "n_active": 1,
+          "n_tokens": 19,
+          "peak_token": ","
+        },
+        {
+          "text": "Without looking up from his newspaper, Grandpa calmly answered my question about the old family photograph.",
+          "max": 9.54396915435791,
+          "n_active": 1,
+          "n_tokens": 18,
+          "peak_token": ","
+        },
+        {
+          "text": "If the grocery store runs out of fresh strawberries, we can buy frozen berries for the smoothie.",
+          "max": 21.23767852783203,
+          "n_active": 1,
+          "n_tokens": 19,
+          "peak_token": ","
+        },
+        {
+          "text": "Across the busy city square, street musicians played lively jazz tunes for passing tourists and locals.",
+          "max": 11.878865242004395,
+          "n_active": 1,
+          "n_tokens": 17,
+          "peak_token": ","
+        },
+        {
+          "text": "While waiting for the bus in the chilly wind, commuters stamped their feet to stay warm.",
+          "max": 19.999786376953125,
+          "n_active": 1,
+          "n_tokens": 17,
+          "peak_token": ","
+        },
+        {
+          "text": "Since the new museum exhibit opened last weekend, thousands of visitors have admired the ancient pottery.",
+          "max": 21.615646362304688,
+          "n_active": 1,
+          "n_tokens": 17,
+          "peak_token": ","
+        },
+        {
+          "text": "Exhausted by the steep mountain hike, the friends rested beside a clear stream to eat their lunch.",
+          "max": 15.840723991394043,
+          "n_active": 1,
+          "n_tokens": 20,
+          "peak_token": ","
+        },
+        {
+          "text": "Every Sunday morning, my grandmother bakes fresh cinnamon rolls for the entire family to enjoy together.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Until the mechanic finishes repairing the broken engine, we will have to share one car this week.",
+          "max": 25.276634216308594,
+          "n_active": 1,
+          "n_tokens": 18,
+          "peak_token": ","
+        }
+      ],
+      "alt_list_comma": [
+        {
+          "text": "Maria bought fresh apples, ripe bananas, sweet oranges, and a carton of almond milk at the market.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 21,
+          "peak_token": null
+        },
+        {
+          "text": "The backpack contained a heavy laptop, three spiral notebooks, a blue pen, and a charger.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Our weekend camping trip requires a sturdy tent, warm sleeping bags, flashlights, and plenty of bottled water.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 21,
+          "peak_token": null
+        },
+        {
+          "text": "Tom enjoys hiking in the mountains, swimming in the lake, reading mystery novels, and playing acoustic guitar.",
+          "max": 3.239675521850586,
+          "n_active": 1,
+          "n_tokens": 20,
+          "peak_token": "."
+        },
+        {
+          "text": "The bakery display case held glazed donuts, blueberry muffins, flaky croissants, and warm cinnamon buns.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 25,
+          "peak_token": null
+        },
+        {
+          "text": "We painted the living room walls light gray, crisp white, and soft blue over the weekend.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "The garden blooms with red roses, yellow tulips, purple lilacs, and bright white daisies every spring.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 23,
+          "peak_token": null
+        },
+        {
+          "text": "Please pack your toothbrush, clean socks, running shoes, and a warm jacket for the overnight train trip.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 21,
+          "peak_token": null
+        },
+        {
+          "text": "The chef seasoned the roasted chicken with garlic powder, dried oregano, black pepper, and sea salt.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 21,
+          "peak_token": null
+        },
+        {
+          "text": "My younger sister collects vintage postcards, foreign coins, colorful stamps, and small glass figurines from her travels.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 22,
+          "peak_token": null
+        },
+        {
+          "text": "The hardware store sells wooden hammers, steel screwdrivers, measuring tapes, and heavy duty extension cords.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "Students must bring a valid identification card, a sharpened pencil, and an eraser to the exam room.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 21,
+          "peak_token": null
+        },
+        {
+          "text": "The shelter currently cares for playful puppies, quiet senior cats, fluffy rabbits, and two green parrots.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "Summer evenings in our backyard feature grilled burgers, fresh corn, cold lemonade, and laughter from the neighbors.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 21,
+          "peak_token": null
+        },
+        {
+          "text": "The office supply closet needs printer paper, black ink cartridges, sticky notes, and large manila envelopes.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "Her morning routine includes stretching for ten minutes, drinking herbal tea, checking emails, and watering the plants.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "The museum gallery showcased ancient coins, marble statues, painted vases, and intricate gold jewelry.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "You can reach the downtown library by taking the subway, riding a bicycle, or walking twenty minutes.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "The fruit salad combines diced watermelon, sliced kiwi, fresh strawberries, and sweet green grapes in a bowl.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 22,
+          "peak_token": null
+        },
+        {
+          "text": "Heavy boxes of winter coats, holiday decorations, old photo albums, and camping gear filled the attic.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        }
+      ],
+      "alt_math_context": [
+        {
+          "text": "First you must combine the like terms on the left side of the algebraic equation.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Subtract seven from both sides of the equation to isolate the unknown variable on the left.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Divide the total sum by the number of items to find the exact average value.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Multiply the length of the rectangle by its width to calculate the total surface area.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Convert both fractions to share a common denominator before you add their top numerators together.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Next you should square both sides of the expression to eliminate the square root symbol.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Distribute the negative three across every term inside the parentheses to simplify the polynomial expression.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Factor the quadratic equation into two binomial expressions so you can find its real roots.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Substitute the known value of ten for the variable inside the original linear function formula.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Add the squares of both shorter legs to find the square of the longest triangle side.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Move all terms containing the variable to one side and place the constants on the other.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Simplify the resulting fraction by dividing both the numerator and the denominator by four.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Plot the two coordinate points on the graph and draw a straight line connecting them.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Calculate the slope of the line by dividing the vertical change by the horizontal change.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Multiply the original price by the decimal tax rate to determine the extra sales tax amount.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Round your final decimal answer to the nearest hundredth place as instructed by the worksheet.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Check your solution by plugging the calculated number back into the starting equation for verification.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Take the derivative of the polynomial function with respect to time to find the instantaneous velocity.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Solve the inner parentheses first according to the standard order of operations rules in arithmetic.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Raise the base number to the third power before subtracting twenty from that intermediate product.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        }
+      ],
+      "control_mctest": [
+        {
+          "text": "She made friends with a girl named Tina.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 8,
+          "peak_token": null
+        },
+        {
+          "text": "Since that time, Douglas goes to bed on time.",
+          "max": 7.594820022583008,
+          "n_active": 1,
+          "n_tokens": 10,
+          "peak_token": ","
+        },
+        {
+          "text": "Ana's best friend would help her study every day after school.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 12,
+          "peak_token": null
+        },
+        {
+          "text": "Just as he had given up hope Carl got a message from Mr.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "Then the green ball told the orange ball that blue ball was stupid.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "The purple ball used the fear of everyone to become the leader that they all feared.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "She wanted a puppy she could snuggle with.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 9,
+          "peak_token": null
+        },
+        {
+          "text": "One day Magneson took a walk in the park.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 10,
+          "peak_token": null
+        },
+        {
+          "text": "The next day they were hopping through a field and they saw something very strange.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Sara waited as her Dad pitched the ball to her.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 11,
+          "peak_token": null
+        },
+        {
+          "text": "Todd was so happy to get back home.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 8,
+          "peak_token": null
+        },
+        {
+          "text": "In fact, he had been there for three months!",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 10,
+          "peak_token": null
+        },
+        {
+          "text": "The worker in the store told Bob and Sally that the pearl could make them rich.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "He got an ice cream sundae with chocolate ice cream and nuts.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "On this day, I kept hearing a low soft sound coming from the lake.",
+          "max": 9.402130126953125,
+          "n_active": 1,
+          "n_tokens": 15,
+          "peak_token": ","
+        },
+        {
+          "text": "Even if there was one, there were many rocks by the pond that he could throw at the squirrel.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "While the coach gave energy drinks to the team, Douglas fell asleep.",
+          "max": 22.361507415771484,
+          "n_active": 1,
+          "n_tokens": 13,
+          "peak_token": ","
+        },
+        {
+          "text": "Jenny loved getting to eat lots of yummy fast food on the way.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 14,
+          "peak_token": null
+        },
+        {
+          "text": "They both said that next time they would use sun screen.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 11,
+          "peak_token": null
+        },
+        {
+          "text": "When he saw Douglas was sleeping, he sent Billy into the game.",
+          "max": 17.991588592529297,
+          "n_active": 1,
+          "n_tokens": 13,
+          "peak_token": ","
+        }
+      ]
+    },
+    "1062": {
+      "positive_control": [
+        {
+          "text": " a number. When I multiply it by 3 and add 1, I get 10. What is the number? Additionally, I have another problem: I am thinking of a number. When I multiply it by 3 and add 1, I get 10. What is the number? Also, I have a third problem: I am thinking of a number. When I multiply it by 3 and add 1, I get 10. What is the number",
+          "max": 5.342838764190674,
+          "n_active": 3,
+          "n_tokens": 99,
+          "peak_token": "ĠAlso"
+        }
+      ],
+      "target": [
+        {
+          "text": "The new library opens early on weekdays; moreover, it offers free computer classes for senior citizens.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Maria speaks fluent Spanish and French, in addition to having a solid working knowledge of German.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "The local bakery sells fresh sourdough bread, as well as homemade pastries and organic coffee every morning.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 21,
+          "peak_token": null
+        },
+        {
+          "text": "Renting an apartment downtown saves commuting time; furthermore, it puts you within walking distance of several parks.",
+          "max": 3.6624655723571777,
+          "n_active": 1,
+          "n_tokens": 20,
+          "peak_token": ","
+        },
+        {
+          "text": "David forgot his umbrella at the office; besides, the heavy rain had already ruined his leather shoes.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "The neighborhood gym features modern cardio equipment, in addition to an indoor swimming pool and sauna.",
+          "max": 7.170926094055176,
+          "n_active": 1,
+          "n_tokens": 17,
+          "peak_token": "Ġsauna"
+        },
+        {
+          "text": "Planting native wildflowers attracts local pollinators; moreover, these hardy plants require very little water during summer.",
+          "max": 4.610067844390869,
+          "n_active": 3,
+          "n_tokens": 23,
+          "peak_token": "Ġrequire"
+        },
+        {
+          "text": "Claire volunteers at the animal shelter on Saturdays, as well as fostering stray kittens during the winter.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "The train ticket includes checked luggage; furthermore, passengers receive a complimentary snack and beverage during the trip.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "Cooking dinner at home is much cheaper than ordering takeout; besides, you can control the ingredients.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "The museum displays ancient pottery and sculptures, in addition to rotating exhibitions by contemporary local artists.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Regular brisk walking improves cardiovascular health; moreover, spending time outdoors helps reduce daily stress and anxiety.",
+          "max": 4.648010730743408,
+          "n_active": 3,
+          "n_tokens": 18,
+          "peak_token": "Ġspending"
+        },
+        {
+          "text": "Ben repairs vintage bicycles in his garage, as well as selling restored frames at the weekend market.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "The updated weather app provides hourly forecasts; furthermore, it sends instant alerts whenever severe storms approach.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Buying groceries in bulk reduces plastic waste; besides, it saves us from making frequent trips to town.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "The community center hosts weekly yoga sessions, in addition to evening workshops on pottery and watercolor painting.",
+          "max": 3.1692991256713867,
+          "n_active": 1,
+          "n_tokens": 19,
+          "peak_token": "Ġwater"
+        },
+        {
+          "text": "Insulation keeps the house warm in winter; moreover, it noticeably lowers monthly heating bills throughout the season.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "Sarah teaches high school chemistry during the week, as well as tutoring college students on Sunday afternoons.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "The coastal trail offers stunning ocean views; furthermore, hikers often spot dolphins swimming near the rocky shore.",
+          "max": 2.5709714889526367,
+          "n_active": 1,
+          "n_tokens": 20,
+          "peak_token": ","
+        },
+        {
+          "text": "Learning to play the piano strengthens memory; besides, practicing scales is a relaxing way to unwind.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        }
+      ],
+      "alt_problems": [
+        {
+          "text": "Now that we have finished the grammar drill, let us move on to the next listening exercise.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Before we end today's lecture, I would like to raise an important question about urban public transit.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "Having solved the first equation, the students turned the page to tackle a much harder geometry problem.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "For your final warm-up activity, try this simple stretching exercise to loosen your shoulders and upper back.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "That brings us to a difficult question that many small business owners face during their first year.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "After checking the engine oil, the mechanic noticed a completely different problem with the front brake pads.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Let us try a quick vocabulary exercise where you match each phrasal verb with its correct definition.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "During the town hall meeting, a local resident brought up a pressing question regarding school bus routes.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Once the software update finished installing, our IT team encountered an unexpected problem with the office printer.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "To practice your pronunciation, complete the following speaking exercise with a partner sitting next to you.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "The biology professor paused the slide presentation to pose a thought-provoking question to the entire lecture hall.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "While painting the living room walls, we ran into a frustrating problem with peeling plaster near the ceiling.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "Let us begin this morning's workshop with a brief breathing exercise designed to improve focus and posture.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "At the end of the chapter, the textbook introduces a challenging word problem involving trains and speed.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "The interviewer leaned forward and asked a tricky question about how I handle tight deadlines under pressure.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Following the warm-up jog, the soccer coach introduced a new passing exercise to improve ball control.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Heavy overnight snowfall created a serious logistical problem for delivery drivers trying to reach mountain villages.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "Next on the worksheet is a fill-in-the-blank exercise that tests your understanding of irregular past tense verbs.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 21,
+          "peak_token": null
+        },
+        {
+          "text": "The committee opened the floor to a crucial question concerning the budget for next summer's music festival.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Just as we fixed the leaking kitchen faucet, a second plumbing problem appeared in the downstairs bathroom.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        }
+      ],
+      "alt_markers": [
+        {
+          "text": "My younger brother plays the acoustic guitar, while my sister also takes weekly violin lessons after school.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "After finishing her first cup of herbal tea, Elena poured another mug before opening her novel.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "The corner grocery store sells fresh vegetables; it also stocks imported cheeses from several European dairy farms.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Because the morning flight was fully booked, we had to reserve seats on another plane leaving later.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Marcus enjoys hiking in the national park; he also likes photographing wild birds along the river trail.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "When the blue pen ran out of ink, Tom grabbed another one from his wooden desk drawer.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Our new washing machine uses very little electricity; it also operates quietly during late-night laundry cycles.",
+          "max": 3.7164978981018066,
+          "n_active": 1,
+          "n_tokens": 18,
+          "peak_token": "Ġalso"
+        },
+        {
+          "text": "Since the downtown parking garage was full, Rachel drove around the block to find another open spot.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "The city museum offers guided tours on weekends; visitors can also explore the sculpture garden free of charge.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "Having already watched that comedy twice, Leo suggested picking another movie for Friday night's family screening.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Hannah works full-time at a local hospital; she also coaches youth basketball at the community gym.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "After tasting the spicy tomato soup, the chef decided to add another pinch of dried oregano.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "The hotel provides complimentary breakfast for guests; it also offers a free shuttle bus to the airport.",
+          "max": 4.896877288818359,
+          "n_active": 1,
+          "n_tokens": 18,
+          "peak_token": "Ġalso"
+        },
+        {
+          "text": "When the first key failed to unlock the shed, Sam tried another key on his brass ring.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "This compact laptop fits easily inside a backpack; its battery also lasts twelve hours on a single charge.",
+          "max": 3.801604747772217,
+          "n_active": 2,
+          "n_tokens": 19,
+          "peak_token": "Ġalso"
+        },
+        {
+          "text": "Before submitting the final report, Nadia asked another colleague to proofread the document for spelling mistakes.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "The summer festival features live jazz bands; local food trucks also line the main street until midnight.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Because the first raincoat felt too tight, Oliver tried on another jacket hanging near the store entrance.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "Julia grows heirloom tomatoes on her sunny balcony; she also keeps small pots of fresh basil there.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "After missing the express train by two minutes, commuters waited patiently on the platform for another departure.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        }
+      ],
+      "control_mctest": [
+        {
+          "text": "She made friends with a girl named Tina.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 8,
+          "peak_token": null
+        },
+        {
+          "text": "Since that time, Douglas goes to bed on time.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 10,
+          "peak_token": null
+        },
+        {
+          "text": "Ana's best friend would help her study every day after school.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 12,
+          "peak_token": null
+        },
+        {
+          "text": "Just as he had given up hope Carl got a message from Mr.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "Then the green ball told the orange ball that blue ball was stupid.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "The purple ball used the fear of everyone to become the leader that they all feared.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "She wanted a puppy she could snuggle with.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 9,
+          "peak_token": null
+        },
+        {
+          "text": "One day Magneson took a walk in the park.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 10,
+          "peak_token": null
+        },
+        {
+          "text": "The next day they were hopping through a field and they saw something very strange.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Sara waited as her Dad pitched the ball to her.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 11,
+          "peak_token": null
+        },
+        {
+          "text": "Todd was so happy to get back home.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 8,
+          "peak_token": null
+        },
+        {
+          "text": "In fact, he had been there for three months!",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 10,
+          "peak_token": null
+        },
+        {
+          "text": "The worker in the store told Bob and Sally that the pearl could make them rich.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "He got an ice cream sundae with chocolate ice cream and nuts.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "On this day, I kept hearing a low soft sound coming from the lake.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Even if there was one, there were many rocks by the pond that he could throw at the squirrel.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 20,
+          "peak_token": null
+        },
+        {
+          "text": "While the coach gave energy drinks to the team, Douglas fell asleep.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "Jenny loved getting to eat lots of yummy fast food on the way.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 14,
+          "peak_token": null
+        },
+        {
+          "text": "They both said that next time they would use sun screen.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 11,
+          "peak_token": null
+        },
+        {
+          "text": "When he saw Douglas was sleeping, he sent Billy into the game.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        }
+      ]
+    },
+    "4624": {
+      "positive_control": [
+        {
+          "text": " a number. If I add 10 to it, I get 100. If I multiply it by 10, I get 1000. If I subtract 100 from it, I get 500. If I divide it by 10, I get 10. If I multiply it by 10, I get 300. If I add 30 to it, I get 600.",
+          "max": 3.419762134552002,
+          "n_active": 1,
+          "n_tokens": 99,
+          "peak_token": "Ġnumber"
+        }
+      ],
+      "target": [
+        {
+          "text": "A number between one and fifty was randomly chosen for the raffle ticket.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 14,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number ending in seven appeared on the screen just before the call dropped.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 14,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number written in red ink marked the page where we stopped reading.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 13,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number flashed briefly on the departure board before the flight gate changed.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 13,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number greater than one hundred usually triggers an automatic review by the bank.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 14,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number painted on the curb helps the delivery driver find our house.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 13,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number popped up on my caller ID that I did not recognize.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 13,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number divided by zero cannot produce a valid result on a standard calculator.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 14,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number stamped onto the bottom of the mug indicates when it was manufactured.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 14,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number printed on the back of the jersey identified the new team captain.",
+          "max": 6.470518112182617,
+          "n_active": 2,
+          "n_tokens": 14,
+          "peak_token": "Ġon"
+        },
+        {
+          "text": "A number higher than ninety on the final exam will earn you an A.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 14,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number scrawled on a sticky note sat beside the office telephone all morning.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 16,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number appeared on the weighing scale that made him finally start his diet.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 14,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number dialed by mistake connected me to a bakery across town this morning.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 15,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number engraved on the silver padlock prevents anyone from opening the storage locker.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 15,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number blinked softly on the microwave display after the power came back on.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 14,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number circled in pencil showed how much money remained in the monthly budget.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 15,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number announced over the loudspeaker told the waiting customers which counter to approach.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 15,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number carved into the stone lintel reveals the exact year the barn was built.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 16,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "A number smaller than five is required to win this particular round of the game.",
+          "max": 3.2786293029785156,
+          "n_active": 1,
+          "n_tokens": 15,
+          "peak_token": "Ġnumber"
+        }
+      ],
+      "alt_number_later": [
+        {
+          "text": "She wrote her new phone number on the back of a coffee shop receipt.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 14,
+          "peak_token": null
+        },
+        {
+          "text": "Please double check the tracking number before you call the delivery company about your package.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "The receptionist asked every visitor to sign in and leave a contact number at the desk.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "He dialed the wrong number three times because he was rushing to catch the bus.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "My grandmother still remembers the landline number from the house where she grew up.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "The cashier scanned the barcode and typed the serial number into the computer system.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 14,
+          "peak_token": null
+        },
+        {
+          "text": "We pulled a small paper number from the dispenser and waited for our turn at the deli.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "Could you send me the flight number so I know when to pick you up?",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "The runner pinned her race number onto the front of her shirt before warming up.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "I forgot my locker number and had to ask the gym manager for help.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 14,
+          "peak_token": null
+        },
+        {
+          "text": "The real estate agent painted the new house number onto the curb beside the driveway.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "They printed a toll-free customer service number at the bottom of every monthly utility bill.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "He circled the winning lottery number on the newspaper page with a bright red pen.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "The librarian wrote the call number on a slip of paper for the young researcher.",
+          "max": 8.55283260345459,
+          "n_active": 2,
+          "n_tokens": 15,
+          "peak_token": "Ġa"
+        },
+        {
+          "text": "Make sure you include your apartment number when you update your shipping address online.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 14,
+          "peak_token": null
+        },
+        {
+          "text": "The coach shouted a play number across the field during the final minute of the game.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "She saved the plumber's emergency number in her phone after the kitchen pipe burst.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "The ticket inspector checked the seat number printed on my crumpled paper boarding pass.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "Our tour guide held up a sign with our group number near the museum entrance.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "He memorized his credit card number after ordering groceries online every week for two years.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        }
+      ],
+      "alt_position": [
+        {
+          "text": "A baker pulled three trays of warm cinnamon rolls from the oven at dawn.",
+          "max": 5.757840156555176,
+          "n_active": 1,
+          "n_tokens": 14,
+          "peak_token": "Ġtrays"
+        },
+        {
+          "text": "A stray dog followed the mail carrier down the quiet suburban street all morning.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 14,
+          "peak_token": null
+        },
+        {
+          "text": "A sudden gust of wind blew the patio umbrella across the freshly mowed lawn.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "A mechanic wiped grease from his hands before explaining the cost of the brake repair.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "A young pianist practiced the same difficult passage for nearly two hours without taking a break.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "A bright rainbow appeared over the harbor just as the afternoon rainstorm began to clear.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "A carpenter measured the oak planks twice before cutting them to fit the bookshelf frame.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "A squirrel buried several acorns near the roots of the old maple tree in our yard.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "A barista drew a delicate leaf pattern in the foam of my morning cappuccino.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "A thunderstorm knocked out the electricity across the entire neighborhood shortly after dinner last night.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "A gardener pruned the overgrown rose bushes along the brick wall with sharp steel shears.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 19,
+          "peak_token": null
+        },
+        {
+          "text": "A toddler dropped his plastic shovel into the sandbox and laughed at the soft thud.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "A cyclist rang her brass bell to warn pedestrians walking slowly along the narrow bridge.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "A waiter balanced four heavy plates of pasta on his arm as he crossed the dining room.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "A ferry carried dozens of commuters and their bicycles across the misty bay at sunrise.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "A tailor shortened the sleeves of my wool coat in less than twenty minutes.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 14,
+          "peak_token": null
+        },
+        {
+          "text": "A robin built a neat nest out of twigs and dried grass inside the barn rafters.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 18,
+          "peak_token": null
+        },
+        {
+          "text": "A photographer adjusted her camera lens to capture the reflections on the calm lake water.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "A student spilled hot tea across her notebook while reaching for her backpack under the desk.",
+          "max": 4.695732593536377,
+          "n_active": 1,
+          "n_tokens": 16,
+          "peak_token": "Ġstudent"
+        },
+        {
+          "text": "A firefighter climbed the tall ladder to rescue a frightened kitten from the upper branches.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        }
+      ],
+      "alt_preceding": [
+        {
+          "text": "The number of participants in the annual charity marathon doubled compared to last year.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 14,
+          "peak_token": null
+        },
+        {
+          "text": "This number on the invoice does not match the price quoted by the sales representative.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "One number on the combination lock refused to turn even after we applied oil.",
+          "max": 12.67133903503418,
+          "n_active": 4,
+          "n_tokens": 14,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "Each number on the bingo card was covered with a bright plastic marker by the end.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "The number of empty seats in the theater surprised everyone on opening night.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "This number represents the total rainfall recorded at the weather station during the month of April.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "One number in the spreadsheet formula caused the entire budget calculation to look completely wrong.",
+          "max": 12.67133903503418,
+          "n_active": 3,
+          "n_tokens": 15,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "Each number in the raffle drum was folded carefully before the mayor drew the winner.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "The number of bicycles parked outside the university library increases dramatically during final exam week.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "This number looks too high for a single month of electricity usage in a small apartment.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "One number on the old brass mailbox had fallen off during the winter storm.",
+          "max": 13.787699699401855,
+          "n_active": 3,
+          "n_tokens": 14,
+          "peak_token": "Ġhad"
+        },
+        {
+          "text": "Each number spoken by the auctioneer pushed the price of the antique painting even higher.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "The number of stray dogs in the shelter dropped after the weekend adoption event.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 14,
+          "peak_token": null
+        },
+        {
+          "text": "This number at the top of the page shows which chapter you are currently reading.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "One number in the phone directory was printed upside down by mistake at the factory.",
+          "max": 12.67133903503418,
+          "n_active": 3,
+          "n_tokens": 15,
+          "peak_token": "Ġnumber"
+        },
+        {
+          "text": "Each number on the digital scoreboard flickered briefly before displaying the final score of the match.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        },
+        {
+          "text": "The number of tourists visiting the coastal town peaks between late June and early August.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "This number guarantees that your hotel reservation is confirmed for the entire holiday weekend.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 14,
+          "peak_token": null
+        },
+        {
+          "text": "One number on the license plate was partially covered by dried mud from the country road.",
+          "max": 16.091495513916016,
+          "n_active": 2,
+          "n_tokens": 16,
+          "peak_token": "Ġwas"
+        },
+        {
+          "text": "Each number written on the whiteboard corresponded to a different station in the science lab.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 17,
+          "peak_token": null
+        }
+      ],
+      "control_mctest": [
+        {
+          "text": "She made friends with a girl named Tina.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 8,
+          "peak_token": null
+        },
+        {
+          "text": "Since that time, Douglas goes to bed on time.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 10,
+          "peak_token": null
+        },
+        {
+          "text": "Ana's best friend would help her study every day after school.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 12,
+          "peak_token": null
+        },
+        {
+          "text": "Just as he had given up hope Carl got a message from Mr.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "Then the green ball told the orange ball that blue ball was stupid.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "The purple ball used the fear of everyone to become the leader that they all feared.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "She wanted a puppy she could snuggle with.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 9,
+          "peak_token": null
+        },
+        {
+          "text": "One day Magneson took a walk in the park.",
+          "max": 12.958263397216797,
+          "n_active": 1,
+          "n_tokens": 10,
+          "peak_token": "Ġday"
+        },
+        {
+          "text": "The next day they were hopping through a field and they saw something very strange.",
+          "max": 3.3412394523620605,
+          "n_active": 1,
+          "n_tokens": 15,
+          "peak_token": "Ġday"
+        },
+        {
+          "text": "Sara waited as her Dad pitched the ball to her.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 11,
+          "peak_token": null
+        },
+        {
+          "text": "Todd was so happy to get back home.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 8,
+          "peak_token": null
+        },
+        {
+          "text": "In fact, he had been there for three months!",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 10,
+          "peak_token": null
+        },
+        {
+          "text": "The worker in the store told Bob and Sally that the pearl could make them rich.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 16,
+          "peak_token": null
+        },
+        {
+          "text": "He got an ice cream sundae with chocolate ice cream and nuts.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "On this day, I kept hearing a low soft sound coming from the lake.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 15,
+          "peak_token": null
+        },
+        {
+          "text": "Even if there was one, there were many rocks by the pond that he could throw at the squirrel.",
+          "max": 9.767104148864746,
+          "n_active": 1,
+          "n_tokens": 20,
+          "peak_token": "Ġthat"
+        },
+        {
+          "text": "While the coach gave energy drinks to the team, Douglas fell asleep.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        },
+        {
+          "text": "Jenny loved getting to eat lots of yummy fast food on the way.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 14,
+          "peak_token": null
+        },
+        {
+          "text": "They both said that next time they would use sun screen.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 11,
+          "peak_token": null
+        },
+        {
+          "text": "When he saw Douglas was sleeping, he sent Billy into the game.",
+          "max": 0.0,
+          "n_active": 0,
+          "n_tokens": 13,
+          "peak_token": null
+        }
+      ]
+    }
+  }
+}

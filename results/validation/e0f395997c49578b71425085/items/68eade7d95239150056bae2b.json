@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_consequence",
+    "fd8a0b68a15418fb"
+  ],
+  "value": {
+    "text": "Because the referee blew the whistle too late, the players continued running down the field in confusion.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 18,
+    "peak_token": null
+  }
+}

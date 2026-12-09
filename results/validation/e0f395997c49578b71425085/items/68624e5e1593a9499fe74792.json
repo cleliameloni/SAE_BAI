@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "target",
+    "d114717b74191877"
+  ],
+  "value": {
+    "text": "Until the mechanic finishes repairing the broken engine, we will have to share one car this week.",
+    "max": 25.276634216308594,
+    "n_active": 1,
+    "n_tokens": 18,
+    "peak_token": ","
+  }
+}

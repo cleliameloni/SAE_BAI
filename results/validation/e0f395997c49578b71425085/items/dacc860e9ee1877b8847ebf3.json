@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "alt_math_context",
+    "7f5c3f64ca106238"
+  ],
+  "value": {
+    "text": "Raise the base number to the third power before subtracting twenty from that intermediate product.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 16,
+    "peak_token": null
+  }
+}

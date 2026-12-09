@@ -1,0 +1,14 @@
+{
+  "key": [
+    1062,
+    "target",
+    "770ab84392b36e6f"
+  ],
+  "value": {
+    "text": "The neighborhood gym features modern cardio equipment, in addition to an indoor swimming pool and sauna.",
+    "max": 7.170926094055176,
+    "n_active": 1,
+    "n_tokens": 17,
+    "peak_token": "Ġsauna"
+  }
+}

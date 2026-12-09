@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "alt_math_context",
+    "3fa47914f21b0a5c"
+  ],
+  "value": {
+    "text": "Calculate the slope of the line by dividing the vertical change by the horizontal change.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 15,
+    "peak_token": null
+  }
+}

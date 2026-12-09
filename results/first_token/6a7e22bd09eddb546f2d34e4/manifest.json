@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "model": "Qwen/Qwen3-1.7B-Base",
+  "dtype": "bfloat16",
+  "layer": 14,
+  "texts": [
+    "The Eiffel Tower is one of the most famous monuments in Paris.",
+    "Tom went to the store to buy some apples for his mother.",
+    "I am thinking about buying a house with a mortgage.",
+    "After the long meeting, we finally went home."
+  ]
+}

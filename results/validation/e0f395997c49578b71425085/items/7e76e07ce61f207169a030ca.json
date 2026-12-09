@@ -1,0 +1,14 @@
+{
+  "key": [
+    24802,
+    "control_mctest",
+    "c0f1073a3cc65b20"
+  ],
+  "value": {
+    "text": "The purple ball used the fear of everyone to become the leader that they all feared.",
+    "max": 6.497896671295166,
+    "n_active": 1,
+    "n_tokens": 16,
+    "peak_token": "Ġfeared"
+  }
+}

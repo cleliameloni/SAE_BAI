@@ -1,0 +1,14 @@
+{
+  "key": [
+    1062,
+    "target",
+    "fec63742b7f15c02"
+  ],
+  "value": {
+    "text": "Sarah teaches high school chemistry during the week, as well as tutoring college students on Sunday afternoons.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 20,
+    "peak_token": null
+  }
+}

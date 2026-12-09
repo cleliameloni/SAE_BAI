@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "target",
+    "b4968f92296b0bde"
+  ],
+  "value": {
+    "text": "Whenever the neighbor's cat climbs the tall oak tree, our dog barks loudly from the back porch.",
+    "max": 20.72553253173828,
+    "n_active": 1,
+    "n_tokens": 20,
+    "peak_token": ","
+  }
+}

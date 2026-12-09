@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "alt_math_context",
+    "29a43c881a1ce244"
+  ],
+  "value": {
+    "text": "Round your final decimal answer to the nearest hundredth place as instructed by the worksheet.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 16,
+    "peak_token": null
+  }
+}

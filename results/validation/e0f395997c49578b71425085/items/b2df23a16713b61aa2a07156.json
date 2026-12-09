@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "alt_math_context",
+    "41bcc517aa80af48"
+  ],
+  "value": {
+    "text": "Add the squares of both shorter legs to find the square of the longest triangle side.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 16,
+    "peak_token": null
+  }
+}

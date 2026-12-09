@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "target",
+    "c07155fdae567e0d"
+  ],
+  "value": {
+    "text": "If you book your train tickets three weeks in advance, you can usually save a considerable amount of money.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 20,
+    "peak_token": null
+  }
+}

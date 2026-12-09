@@ -1,0 +1,14 @@
+{
+  "key": [
+    24802,
+    "target",
+    "bb9bd9400ee90a67"
+  ],
+  "value": {
+    "text": "Combining thirty red marbles with forty-five blue ones gives the kids seventy-five marbles total.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 19,
+    "peak_token": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key": [
+    24802,
+    "target",
+    "9d2fc6b3dd1beb9e"
+  ],
+  "value": {
+    "text": "Subtracting two hundred calories from a two-thousand-calorie diet leaves eighteen hundred calories per day.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 20,
+    "peak_token": null
+  }
+}

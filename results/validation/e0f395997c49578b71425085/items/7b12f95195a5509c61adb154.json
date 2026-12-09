@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "target",
+    "66a50c390c0fb841"
+  ],
+  "value": {
+    "text": "Because the heavy rain flooded the main highway, commuters had to take a long detour home.",
+    "max": 19.465496063232422,
+    "n_active": 1,
+    "n_tokens": 18,
+    "peak_token": ","
+  }
+}

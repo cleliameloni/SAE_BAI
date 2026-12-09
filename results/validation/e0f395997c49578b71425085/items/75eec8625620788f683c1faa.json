@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_consequence",
+    "34ecb1f7044aece6"
+  ],
+  "value": {
+    "text": "A sharp drop in temperature overnight caused a thin layer of ice to form on the pond.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 17,
+    "peak_token": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "target",
+    "83d2df4080db7adc"
+  ],
+  "value": {
+    "text": "Since the new museum exhibit opened last weekend, thousands of visitors have admired the ancient pottery.",
+    "max": 21.615646362304688,
+    "n_active": 1,
+    "n_tokens": 17,
+    "peak_token": ","
+  }
+}

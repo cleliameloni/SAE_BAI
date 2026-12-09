@@ -1,0 +1,14 @@
+{
+  "key": [
+    1062,
+    "alt_markers",
+    "339d5d7427ef42a7"
+  ],
+  "value": {
+    "text": "After missing the express train by two minutes, commuters waited patiently on the platform for another departure.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 18,
+    "peak_token": null
+  }
+}

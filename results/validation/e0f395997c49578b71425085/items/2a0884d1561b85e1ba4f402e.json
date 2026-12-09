@@ -1,0 +1,14 @@
+{
+  "key": [
+    4624,
+    "alt_preceding",
+    "1b68f4337abb40ef"
+  ],
+  "value": {
+    "text": "One number on the license plate was partially covered by dried mud from the country road.",
+    "max": 16.091495513916016,
+    "n_active": 2,
+    "n_tokens": 16,
+    "peak_token": "Ġwas"
+  }
+}

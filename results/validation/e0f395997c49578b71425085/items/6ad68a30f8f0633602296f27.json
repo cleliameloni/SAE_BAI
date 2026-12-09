@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "target",
+    "6fcd35dca0929d60"
+  ],
+  "value": {
+    "text": "Exhausted by the steep mountain hike, the friends rested beside a clear stream to eat their lunch.",
+    "max": 15.840723991394043,
+    "n_active": 1,
+    "n_tokens": 20,
+    "peak_token": ","
+  }
+}

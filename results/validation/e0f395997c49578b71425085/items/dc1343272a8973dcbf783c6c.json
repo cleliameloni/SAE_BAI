@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "positive_control",
+    "e1e0d0579f5abf0b"
+  ],
+  "value": {
+    "text": " a number. When I divide it by 2, I get a number that is 4 less than the number I get when I divide it by 5. How can I find the number?\n\nTo solve this problem, let's denote the number as \\( x \\). When you divide \\( x \\) by 2, you get a number that is 4 less than the number you get when you divide \\( x \\) by 5. We can set up the equation as follows:\n\n",
+    "max": 23.781227111816406,
+    "n_active": 4,
+    "n_tokens": 99,
+    "peak_token": ","
+  }
+}

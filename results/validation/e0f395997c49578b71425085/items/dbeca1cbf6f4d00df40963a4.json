@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "alt_math_context",
+    "cdb4d931d8f4ffba"
+  ],
+  "value": {
+    "text": "Factor the quadratic equation into two binomial expressions so you can find its real roots.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 16,
+    "peak_token": null
+  }
+}

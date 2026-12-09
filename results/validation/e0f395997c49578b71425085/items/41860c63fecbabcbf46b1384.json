@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "alt_math_context",
+    "b170fb027325f804"
+  ],
+  "value": {
+    "text": "Multiply the original price by the decimal tax rate to determine the extra sales tax amount.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 16,
+    "peak_token": null
+  }
+}

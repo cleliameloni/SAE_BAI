@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_consequence",
+    "ab8930ca783398bd"
+  ],
+  "value": {
+    "text": "Because the alarm clock battery died during the night, Julia overslept and missed her morning flight.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 19,
+    "peak_token": null
+  }
+}

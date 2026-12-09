@@ -1,0 +1,14 @@
+{
+  "key": [
+    1062,
+    "alt_markers",
+    "199b66a3524372fd"
+  ],
+  "value": {
+    "text": "This compact laptop fits easily inside a backpack; its battery also lasts twelve hours on a single charge.",
+    "max": 3.801604747772217,
+    "n_active": 2,
+    "n_tokens": 19,
+    "peak_token": "Ġalso"
+  }
+}

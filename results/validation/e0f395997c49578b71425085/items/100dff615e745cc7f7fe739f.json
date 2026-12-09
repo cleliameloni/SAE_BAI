@@ -1,0 +1,14 @@
+{
+  "key": [
+    24802,
+    "alt_vocabulary",
+    "08bba539f67b41ba"
+  ],
+  "value": {
+    "text": "Wearing mismatched socks certainly does not subtract from his reputation as a brilliant trial lawyer.",
+    "max": 6.986213207244873,
+    "n_active": 2,
+    "n_tokens": 17,
+    "peak_token": "Ġsubtract"
+  }
+}

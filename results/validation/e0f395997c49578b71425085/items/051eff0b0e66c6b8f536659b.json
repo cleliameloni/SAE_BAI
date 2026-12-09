@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_modal",
+    "db5fab154a7564c8"
+  ],
+  "value": {
+    "text": "Heavy fog near the airport can delay departing flights by several hours during the winter months.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 16,
+    "peak_token": null
+  }
+}

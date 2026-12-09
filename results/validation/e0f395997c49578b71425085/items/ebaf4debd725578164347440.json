@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_consequence",
+    "83cff56523e3f750"
+  ],
+  "value": {
+    "text": "Heavy monsoon rains flooded the low-lying rice fields and washed away the narrow dirt access road.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 19,
+    "peak_token": null
+  }
+}

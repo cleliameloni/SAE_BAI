@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "stage": "statistical_evaluation",
+  "sweeps": {
+    "30": "c7a91acec937dd495ba7a85e",
+    "100": "f0b13cb2b7fb72d1fe361a7a"
+  },
+  "sweep_fingerprints": {
+    "30": "b956b161cadf0991e98a9729005d45451bacda01e885891fe249b444cee9cbf3",
+    "100": "87a9cee83a98e4287f8309404f6122148d9d1fdf8cdb35ca8b9c74c3c9905174"
+  },
+  "primary": {
+    "tokens": 30,
+    "alpha": 0.5,
+    "control": "random"
+  },
+  "tests": [
+    "exact_sign_two_sided",
+    "wilcoxon_signed_rank_two_sided"
+  ],
+  "correction": "holm_on_secondary_sign_tests",
+  "bootstrap": {
+    "n": 10000,
+    "seed": 0,
+    "statistic": "mean_diff"
+  },
+  "driver_switch_pair": 67,
+  "code_sha256": "10e3e4849f66c55b44b13975394cd9f8643712c8b24ce195182d5ab99e4e87a6"
+}

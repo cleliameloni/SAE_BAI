@@ -1,0 +1,14 @@
+{
+  "key": [
+    1062,
+    "alt_markers",
+    "dcf4e732b27033d9"
+  ],
+  "value": {
+    "text": "The hotel provides complimentary breakfast for guests; it also offers a free shuttle bus to the airport.",
+    "max": 4.896877288818359,
+    "n_active": 1,
+    "n_tokens": 18,
+    "peak_token": "Ġalso"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_consequence",
+    "e45903c657d318d2"
+  ],
+  "value": {
+    "text": "Since the bakery ran out of yeast before dawn, no fresh sourdough loaves were baked that day.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 21,
+    "peak_token": null
+  }
+}

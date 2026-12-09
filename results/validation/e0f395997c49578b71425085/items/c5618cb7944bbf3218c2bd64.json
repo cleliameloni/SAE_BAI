@@ -1,0 +1,14 @@
+{
+  "key": [
+    24802,
+    "target",
+    "58d9c49d99b97590"
+  ],
+  "value": {
+    "text": "Taking fourteen days away from thirty-one days leaves seventeen days remaining in the month.",
+    "max": 5.336345195770264,
+    "n_active": 1,
+    "n_tokens": 15,
+    "peak_token": "Ġremaining"
+  }
+}

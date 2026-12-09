@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "target",
+    "0733faa1c69274ce"
+  ],
+  "value": {
+    "text": "When the oven timer finally beeped, Marcus pulled the golden tray of chocolate cookies outside.",
+    "max": 21.618648529052734,
+    "n_active": 1,
+    "n_tokens": 17,
+    "peak_token": ","
+  }
+}

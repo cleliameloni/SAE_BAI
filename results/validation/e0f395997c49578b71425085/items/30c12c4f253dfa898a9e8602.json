@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "alt_list_comma",
+    "1dc080d19654c6c2"
+  ],
+  "value": {
+    "text": "Tom enjoys hiking in the mountains, swimming in the lake, reading mystery novels, and playing acoustic guitar.",
+    "max": 3.239675521850586,
+    "n_active": 1,
+    "n_tokens": 20,
+    "peak_token": "."
+  }
+}

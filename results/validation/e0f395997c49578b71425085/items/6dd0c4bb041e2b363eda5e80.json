@@ -1,0 +1,14 @@
+{
+  "key": [
+    1062,
+    "positive_control",
+    "70a3a4848c6caa9b"
+  ],
+  "value": {
+    "text": " a number. When I multiply it by 3 and add 1, I get 10. What is the number? Additionally, I have another problem: I am thinking of a number. When I multiply it by 3 and add 1, I get 10. What is the number? Also, I have a third problem: I am thinking of a number. When I multiply it by 3 and add 1, I get 10. What is the number",
+    "max": 5.342838764190674,
+    "n_active": 3,
+    "n_tokens": 99,
+    "peak_token": "ĠAlso"
+  }
+}

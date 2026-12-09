@@ -1,0 +1,14 @@
+{
+  "key": [
+    24802,
+    "alt_vocabulary",
+    "a1f859e51e5c83e9"
+  ],
+  "value": {
+    "text": "Bacteria can multiply rapidly if leftovers sit out on the kitchen counter for several hours.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 16,
+    "peak_token": null
+  }
+}

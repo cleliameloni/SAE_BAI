@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "alt_math_context",
+    "c5ebce3ad2ab79a5"
+  ],
+  "value": {
+    "text": "Substitute the known value of ten for the variable inside the original linear function formula.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 16,
+    "peak_token": null
+  }
+}

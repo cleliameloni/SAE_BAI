@@ -1,0 +1,14 @@
+{
+  "key": [
+    24802,
+    "target",
+    "2847cd45fdf55038"
+  ],
+  "value": {
+    "text": "When you subtract seven from twenty-three, you end up with sixteen left over.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 15,
+    "peak_token": null
+  }
+}

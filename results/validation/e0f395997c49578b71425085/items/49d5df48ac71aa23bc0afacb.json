@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "control_mctest",
+    "4d299173ee5c1368"
+  ],
+  "value": {
+    "text": "The worker in the store told Bob and Sally that the pearl could make them rich.",
+    "max": 3.204192638397217,
+    "n_active": 2,
+    "n_tokens": 16,
+    "peak_token": "Ġthat"
+  }
+}

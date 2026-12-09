@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "control_mctest",
+    "b524ea942d163036"
+  ],
+  "value": {
+    "text": "Then the green ball told the orange ball that blue ball was stupid.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 13,
+    "peak_token": null
+  }
+}

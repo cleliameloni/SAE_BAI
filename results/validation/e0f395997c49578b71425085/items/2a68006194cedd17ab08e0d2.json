@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_consequence",
+    "6ed1d3ac1c909591"
+  ],
+  "value": {
+    "text": "A sudden power outage darkened the entire neighborhood after a falling tree branch snapped the overhead wires.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 18,
+    "peak_token": null
+  }
+}

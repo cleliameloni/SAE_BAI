@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_consequence",
+    "8b5b478af11f1f6a"
+  ],
+  "value": {
+    "text": "Because the kitchen sink drain was completely clogged, soapy water overflowed onto the tiled floor.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 19,
+    "peak_token": null
+  }
+}

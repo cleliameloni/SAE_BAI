@@ -1,0 +1,14 @@
+{
+  "key": [
+    1062,
+    "target",
+    "31c8abba12dc8415"
+  ],
+  "value": {
+    "text": "David forgot his umbrella at the office; besides, the heavy rain had already ruined his leather shoes.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 19,
+    "peak_token": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key": [
+    4624,
+    "alt_preceding",
+    "785e1c6e026b0ebd"
+  ],
+  "value": {
+    "text": "One number in the spreadsheet formula caused the entire budget calculation to look completely wrong.",
+    "max": 12.67133903503418,
+    "n_active": 3,
+    "n_tokens": 15,
+    "peak_token": "Ġnumber"
+  }
+}

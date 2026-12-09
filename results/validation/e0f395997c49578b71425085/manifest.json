@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "stage": "semantic_validation_v2",
+  "hypotheses_run": "c1c74b56a52b2b037a32e05b",
+  "hypotheses_fingerprint": "34935c50af4bd687e278208c5fb196b91fa9a1a7d49618eb7a9030f890d3e7ca",
+  "sweep_run": "f0b13cb2b7fb72d1fe361a7a",
+  "alpha": 0.5,
+  "generator": "Gemini 4 Hydrogen",
+  "excluded": {},
+  "control_source": {
+    "dataset": "sagnikrayc/mctest",
+    "snapshot": "89fd33c1e1dc2b33449642372abc98ec88c25424",
+    "split": "validation",
+    "n": 20,
+    "seed": 0,
+    "words": [
+      8,
+      20
+    ]
+  },
+  "sentences_fingerprint": "248f6754ada421d786e77b50f5791a867a6c2eba3c55671d427c6a24cfbc90e1",
+  "decision_rule": {
+    "active": "max activation > 0 on any token, first token excluded",
+    "target_min_rate": 0.5,
+    "test": "one-sided Fisher exact, target rate > each comparison group (control + alternatives)",
+    "correction": "Holm within hypothesis",
+    "level": 0.05,
+    "inconclusive": "positive control does not reactivate"
+  },
+  "model": "Qwen/Qwen3-1.7B-Base",
+  "model_revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1",
+  "dtype": "torch.bfloat16",
+  "device": "cpu",
+  "gpu": null,
+  "cuda": null,
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.25.0",
+    "accelerate": "1.16.0",
+    "huggingface_hub": "2.5.0",
+    "psutil": "5.9.0"
+  },
+  "sae_revision": "2756a49850d1d0288a18e561783deae0d810791e",
+  "layer": 14,
+  "top_k": 100,
+  "skip_first": true
+}

@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "target",
+    "fa09042e36b55475"
+  ],
+  "value": {
+    "text": "Although the local bakery opens at six, a line of hungry customers usually forms much earlier.",
+    "max": 12.399582862854004,
+    "n_active": 1,
+    "n_tokens": 17,
+    "peak_token": ","
+  }
+}

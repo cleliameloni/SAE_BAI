@@ -1,0 +1,14 @@
+{
+  "key": [
+    1062,
+    "alt_markers",
+    "6f22b53c89199a2c"
+  ],
+  "value": {
+    "text": "Our new washing machine uses very little electricity; it also operates quietly during late-night laundry cycles.",
+    "max": 3.7164978981018066,
+    "n_active": 1,
+    "n_tokens": 18,
+    "peak_token": "Ġalso"
+  }
+}

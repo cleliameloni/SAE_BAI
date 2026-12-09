@@ -1,0 +1,14 @@
+{
+  "key": [
+    1062,
+    "target",
+    "1e6d2b6cf54856d9"
+  ],
+  "value": {
+    "text": "Renting an apartment downtown saves commuting time; furthermore, it puts you within walking distance of several parks.",
+    "max": 3.6624655723571777,
+    "n_active": 1,
+    "n_tokens": 20,
+    "peak_token": ","
+  }
+}

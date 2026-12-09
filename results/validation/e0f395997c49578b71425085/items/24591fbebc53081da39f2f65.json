@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "alt_math_context",
+    "349364bfaec95677"
+  ],
+  "value": {
+    "text": "Solve the inner parentheses first according to the standard order of operations rules in arithmetic.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 16,
+    "peak_token": null
+  }
+}

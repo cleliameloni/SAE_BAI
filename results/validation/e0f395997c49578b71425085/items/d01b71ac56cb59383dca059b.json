@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "alt_list_comma",
+    "05e74411f77d931b"
+  ],
+  "value": {
+    "text": "Maria bought fresh apples, ripe bananas, sweet oranges, and a carton of almond milk at the market.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 21,
+    "peak_token": null
+  }
+}

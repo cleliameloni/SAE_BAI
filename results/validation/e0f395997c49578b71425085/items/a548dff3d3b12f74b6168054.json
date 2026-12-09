@@ -1,0 +1,14 @@
+{
+  "key": [
+    4624,
+    "target",
+    "98ea88026134c1e5"
+  ],
+  "value": {
+    "text": "A number dialed by mistake connected me to a bakery across town this morning.",
+    "max": 3.2786293029785156,
+    "n_active": 1,
+    "n_tokens": 15,
+    "peak_token": "Ġnumber"
+  }
+}

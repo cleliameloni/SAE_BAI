@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_modal",
+    "d62a564e0f33d825"
+  ],
+  "value": {
+    "text": "From the top of the observation tower, visitors could see three neighboring towns across the wide valley.",
+    "max": 3.6560821533203125,
+    "n_active": 1,
+    "n_tokens": 18,
+    "peak_token": "."
+  }
+}

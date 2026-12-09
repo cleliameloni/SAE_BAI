@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "target",
+    "37915c65eef5abee"
+  ],
+  "value": {
+    "text": "Despite feeling exhausted from the long flight, Elena unpacked her suitcase before going to sleep.",
+    "max": 18.270545959472656,
+    "n_active": 1,
+    "n_tokens": 17,
+    "peak_token": ","
+  }
+}

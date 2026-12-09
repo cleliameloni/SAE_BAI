@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "target",
+    "e3588d1e03bb8457"
+  ],
+  "value": {
+    "text": "In the middle of the crowded library, a student accidentally dropped a heavy stack of textbooks.",
+    "max": 13.317509651184082,
+    "n_active": 2,
+    "n_tokens": 17,
+    "peak_token": ","
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "control_mctest",
+    "be166ceca73ad0f4"
+  ],
+  "value": {
+    "text": "While the coach gave energy drinks to the team, Douglas fell asleep.",
+    "max": 22.361507415771484,
+    "n_active": 1,
+    "n_tokens": 13,
+    "peak_token": ","
+  }
+}

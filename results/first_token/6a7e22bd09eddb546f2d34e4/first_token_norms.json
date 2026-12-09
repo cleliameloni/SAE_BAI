@@ -1,0 +1,34 @@
+[
+  {
+    "text": "The Eiffel Tower is one of the most famous monuments in Paris.",
+    "first_token": "The",
+    "first_norm": 13929.5244140625,
+    "others_mean": 190.234375,
+    "others_max": 226.3451385498047,
+    "ratio": 73.22296201232032
+  },
+  {
+    "text": "Tom went to the store to buy some apples for his mother.",
+    "first_token": "Tom",
+    "first_norm": 15051.041015625,
+    "others_mean": 165.73182678222656,
+    "others_max": 197.65892028808594,
+    "ratio": 90.81563455764132
+  },
+  {
+    "text": "I am thinking about buying a house with a mortgage.",
+    "first_token": "I",
+    "first_norm": 14375.0302734375,
+    "others_mean": 201.35353088378906,
+    "others_max": 224.04763793945312,
+    "ratio": 71.39199501663585
+  },
+  {
+    "text": "After the long meeting, we finally went home.",
+    "first_token": "After",
+    "first_norm": 15496.38671875,
+    "others_mean": 191.58226013183594,
+    "others_max": 214.1470947265625,
+    "ratio": 80.88633419444093
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "key": [
+    24802,
+    "target",
+    "b8381b19eaa8b893"
+  ],
+  "value": {
+    "text": "Four times twenty-five cents makes one full dollar for the parking meter downtown.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 14,
+    "peak_token": null
+  }
+}

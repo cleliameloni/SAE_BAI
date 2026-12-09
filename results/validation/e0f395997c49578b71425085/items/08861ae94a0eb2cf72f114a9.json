@@ -1,0 +1,14 @@
+{
+  "key": [
+    1062,
+    "control_mctest",
+    "df310744f390b523"
+  ],
+  "value": {
+    "text": "He got an ice cream sundae with chocolate ice cream and nuts.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 13,
+    "peak_token": null
+  }
+}

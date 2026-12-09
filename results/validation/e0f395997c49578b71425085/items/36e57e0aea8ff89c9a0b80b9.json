@@ -1,0 +1,14 @@
+{
+  "key": [
+    24802,
+    "alt_vocabulary",
+    "3f8eec8219c9d14a"
+  ],
+  "value": {
+    "text": "Taking short breaks between study sessions will increase your focus during late evening exam prep.",
+    "max": 3.5899219512939453,
+    "n_active": 1,
+    "n_tokens": 15,
+    "peak_token": "Ġincrease"
+  }
+}

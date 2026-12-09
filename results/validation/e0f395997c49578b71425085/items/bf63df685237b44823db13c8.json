@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "alt_math_context",
+    "0bc1e49a26ef5ac5"
+  ],
+  "value": {
+    "text": "Check your solution by plugging the calculated number back into the starting equation for verification.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 16,
+    "peak_token": null
+  }
+}

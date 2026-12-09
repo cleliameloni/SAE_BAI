@@ -1,0 +1,14 @@
+{
+  "key": [
+    24802,
+    "target",
+    "2fcb684b300ea675"
+  ],
+  "value": {
+    "text": "Multiplying six chairs per table by eight tables gives us forty-eight seats for the party.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 17,
+    "peak_token": null
+  }
+}

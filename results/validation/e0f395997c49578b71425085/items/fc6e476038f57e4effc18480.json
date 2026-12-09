@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "target",
+    "40b80cce66de7367"
+  ],
+  "value": {
+    "text": "Leaving ten minutes early for your morning commute prevents unnecessary stress when unexpected traffic slows down the highway.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 19,
+    "peak_token": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key": [
+    4624,
+    "target",
+    "1a676eeb620e23ce"
+  ],
+  "value": {
+    "text": "A number carved into the stone lintel reveals the exact year the barn was built.",
+    "max": 3.2786293029785156,
+    "n_active": 1,
+    "n_tokens": 16,
+    "peak_token": "Ġnumber"
+  }
+}

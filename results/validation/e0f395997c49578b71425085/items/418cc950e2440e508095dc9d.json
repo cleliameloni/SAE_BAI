@@ -1,0 +1,14 @@
+{
+  "key": [
+    1062,
+    "target",
+    "671cfaedffed47a5"
+  ],
+  "value": {
+    "text": "The updated weather app provides hourly forecasts; furthermore, it sends instant alerts whenever severe storms approach.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 18,
+    "peak_token": null
+  }
+}

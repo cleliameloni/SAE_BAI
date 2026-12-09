@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_consequence",
+    "2d97243d3447de15"
+  ],
+  "value": {
+    "text": "Since nobody remembered to close the garden gate, the neighbor's golden retriever wandered into the yard.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 19,
+    "peak_token": null
+  }
+}

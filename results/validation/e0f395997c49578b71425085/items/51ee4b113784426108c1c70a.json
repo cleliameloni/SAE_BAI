@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_consequence",
+    "8ef5a6b1fa0b556d"
+  ],
+  "value": {
+    "text": "A flat tire on the country road delayed their arrival at the wedding ceremony by forty minutes.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 17,
+    "peak_token": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key": [
+    24802,
+    "target",
+    "3c34247a0a3ca4a1"
+  ],
+  "value": {
+    "text": "Five rows of seven tomato plants gave the community garden thirty-five plants this spring.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 15,
+    "peak_token": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_finance",
+    "3a72b825c472e67c"
+  ],
+  "value": {
+    "text": "The monthly rent for a one-bedroom apartment downtown increased by nearly fifteen percent over the past year.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 18,
+    "peak_token": null
+  }
+}

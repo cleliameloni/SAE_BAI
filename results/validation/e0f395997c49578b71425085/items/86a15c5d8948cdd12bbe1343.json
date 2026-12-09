@@ -1,0 +1,14 @@
+{
+  "key": [
+    1062,
+    "target",
+    "af7470b0613a733b"
+  ],
+  "value": {
+    "text": "The coastal trail offers stunning ocean views; furthermore, hikers often spot dolphins swimming near the rocky shore.",
+    "max": 2.5709714889526367,
+    "n_active": 1,
+    "n_tokens": 20,
+    "peak_token": ","
+  }
+}

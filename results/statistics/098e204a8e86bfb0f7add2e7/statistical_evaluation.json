@@ -1,0 +1,202 @@
+{
+  "results": [
+    {
+      "tokens": 30,
+      "alpha": 0.25,
+      "control": "random",
+      "role": "secondaria",
+      "n": 50,
+      "wins": 5,
+      "losses": 3,
+      "zero_ties": 41,
+      "other_ties": 1,
+      "p_sign": 0.7265625,
+      "p_wilcoxon": 0.4609375,
+      "mean_diff": 0.15875243186950683,
+      "median_diff": 0.0,
+      "ci95_mean_diff": [
+        -0.12854441595077512,
+        0.48078625345230097
+      ],
+      "p_sign_holm": 1.0
+    },
+    {
+      "tokens": 30,
+      "alpha": 0.25,
+      "control": "baseline",
+      "role": "secondaria",
+      "n": 50,
+      "wins": 5,
+      "losses": 4,
+      "zero_ties": 39,
+      "other_ties": 2,
+      "p_sign": 1.0,
+      "p_wilcoxon": 0.8203125,
+      "mean_diff": 0.0027734899520874025,
+      "median_diff": 0.0,
+      "ci95_mean_diff": [
+        -0.4467749320268631,
+        0.400186183452606
+      ],
+      "p_sign_holm": 1.0
+    },
+    {
+      "tokens": 30,
+      "alpha": 0.5,
+      "control": "random",
+      "role": "principale",
+      "n": 50,
+      "wins": 12,
+      "losses": 1,
+      "zero_ties": 36,
+      "other_ties": 1,
+      "p_sign": 0.00341796875,
+      "p_wilcoxon": 0.010498046875,
+      "mean_diff": 1.9893698835372924,
+      "median_diff": 0.0,
+      "ci95_mean_diff": [
+        0.2878523206710816,
+        4.045903311848639
+      ],
+      "p_sign_holm": null
+    },
+    {
+      "tokens": 30,
+      "alpha": 0.5,
+      "control": "baseline",
+      "role": "secondaria",
+      "n": 50,
+      "wins": 11,
+      "losses": 4,
+      "zero_ties": 33,
+      "other_ties": 2,
+      "p_sign": 0.11846923828125,
+      "p_wilcoxon": 0.12054443359375,
+      "mean_diff": 1.550380334854126,
+      "median_diff": 0.0,
+      "ci95_mean_diff": [
+        -0.38800871825218197,
+        3.716798925518988
+      ],
+      "p_sign_holm": 0.82928466796875
+    },
+    {
+      "tokens": 100,
+      "alpha": 0.25,
+      "control": "random",
+      "role": "secondaria",
+      "n": 50,
+      "wins": 6,
+      "losses": 5,
+      "zero_ties": 38,
+      "other_ties": 1,
+      "p_sign": 1.0,
+      "p_wilcoxon": 0.6376953125,
+      "mean_diff": 0.14065757274627685,
+      "median_diff": 0.0,
+      "ci95_mean_diff": [
+        -0.2976743980646133,
+        0.6019042333364486
+      ],
+      "p_sign_holm": 1.0
+    },
+    {
+      "tokens": 100,
+      "alpha": 0.25,
+      "control": "baseline",
+      "role": "secondaria",
+      "n": 50,
+      "wins": 7,
+      "losses": 7,
+      "zero_ties": 35,
+      "other_ties": 1,
+      "p_sign": 1.0,
+      "p_wilcoxon": 0.5416259765625,
+      "mean_diff": -0.29919660568237305,
+      "median_diff": 0.0,
+      "ci95_mean_diff": [
+        -0.9712169494628906,
+        0.30237401568889616
+      ],
+      "p_sign_holm": 1.0
+    },
+    {
+      "tokens": 100,
+      "alpha": 0.5,
+      "control": "random",
+      "role": "secondaria",
+      "n": 50,
+      "wins": 15,
+      "losses": 9,
+      "zero_ties": 25,
+      "other_ties": 1,
+      "p_sign": 0.30745625495910645,
+      "p_wilcoxon": 0.1355280876159668,
+      "mean_diff": 1.8018120670318603,
+      "median_diff": 0.0,
+      "ci95_mean_diff": [
+        -0.4021619074344635,
+        4.168057597994804
+      ],
+      "p_sign_holm": 1.0
+    },
+    {
+      "tokens": 100,
+      "alpha": 0.5,
+      "control": "baseline",
+      "role": "secondaria",
+      "n": 50,
+      "wins": 13,
+      "losses": 8,
+      "zero_ties": 28,
+      "other_ties": 1,
+      "p_sign": 0.38331031799316406,
+      "p_wilcoxon": 0.08879852294921875,
+      "mean_diff": 1.9805957078933716,
+      "median_diff": 0.0,
+      "ci95_mean_diff": [
+        -0.13364388430118557,
+        4.315477981328963
+      ],
+      "p_sign_holm": 1.0
+    }
+  ],
+  "sensitivity": [
+    {
+      "tokens": 100,
+      "alpha": 0.25,
+      "subset": "driver_577.13",
+      "n": 34,
+      "wins": 6,
+      "losses": 5,
+      "zero_ties": 23,
+      "other_ties": 0,
+      "p_sign": 1.0,
+      "p_wilcoxon": 0.6376953125,
+      "mean_diff": 0.20684937168570125,
+      "median_diff": 0.0,
+      "ci95_mean_diff": [
+        -0.472850029258167,
+        0.8812992458834368
+      ]
+    },
+    {
+      "tokens": 100,
+      "alpha": 0.5,
+      "subset": "driver_577.13",
+      "n": 33,
+      "wins": 9,
+      "losses": 5,
+      "zero_ties": 19,
+      "other_ties": 0,
+      "p_sign": 0.4239501953125,
+      "p_wilcoxon": 0.2957763671875,
+      "mean_diff": 1.0527623349970037,
+      "median_diff": 0.0,
+      "ci95_mean_diff": [
+        -1.316852699987816,
+        3.428122895414178
+      ]
+    }
+  ]
+}

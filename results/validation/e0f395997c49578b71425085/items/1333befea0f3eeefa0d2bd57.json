@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "target",
+    "820291491e395636"
+  ],
+  "value": {
+    "text": "After finishing her morning coffee, Sarah walked her energetic dog around the quiet neighborhood park.",
+    "max": 19.34695816040039,
+    "n_active": 1,
+    "n_tokens": 16,
+    "peak_token": ","
+  }
+}

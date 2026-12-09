@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "control_mctest",
+    "6c4d4279ee1ce52c"
+  ],
+  "value": {
+    "text": "Even if there was one, there were many rocks by the pond that he could throw at the squirrel.",
+    "max": 4.762904167175293,
+    "n_active": 1,
+    "n_tokens": 20,
+    "peak_token": "Ġcould"
+  }
+}

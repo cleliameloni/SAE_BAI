@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "control_mctest",
+    "63156e9ea0a429ca"
+  ],
+  "value": {
+    "text": "On this day, I kept hearing a low soft sound coming from the lake.",
+    "max": 9.402130126953125,
+    "n_active": 1,
+    "n_tokens": 15,
+    "peak_token": ","
+  }
+}

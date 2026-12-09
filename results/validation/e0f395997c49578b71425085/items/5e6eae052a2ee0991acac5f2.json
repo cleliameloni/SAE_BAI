@@ -1,0 +1,14 @@
+{
+  "key": [
+    24802,
+    "target",
+    "45d64ed150aff06b"
+  ],
+  "value": {
+    "text": "Adding fifteen dollars to my forty-dollar lunch bill brought the total to fifty-five dollars.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 16,
+    "peak_token": null
+  }
+}

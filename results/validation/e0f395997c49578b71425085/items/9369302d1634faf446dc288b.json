@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "alt_math_context",
+    "1ae5b80799711d87"
+  ],
+  "value": {
+    "text": "Next you should square both sides of the expression to eliminate the square root symbol.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 15,
+    "peak_token": null
+  }
+}

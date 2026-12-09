@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_consequence",
+    "a0959e2d6aa3023c"
+  ],
+  "value": {
+    "text": "Spilling hot coffee across the laptop keyboard ruined the internal circuits and shut the computer off immediately.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 18,
+    "peak_token": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "target",
+    "2bcd24ab1c164df3"
+  ],
+  "value": {
+    "text": "While waiting for the bus in the chilly wind, commuters stamped their feet to stay warm.",
+    "max": 19.999786376953125,
+    "n_active": 1,
+    "n_tokens": 17,
+    "peak_token": ","
+  }
+}

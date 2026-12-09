@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "alt_math_context",
+    "9f9a0b912b486a77"
+  ],
+  "value": {
+    "text": "Convert both fractions to share a common denominator before you add their top numerators together.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 16,
+    "peak_token": null
+  }
+}

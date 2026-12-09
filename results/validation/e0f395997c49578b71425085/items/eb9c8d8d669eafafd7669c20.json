@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "alt_math_context",
+    "80982b228cb474fe"
+  ],
+  "value": {
+    "text": "Multiply the length of the rectangle by its width to calculate the total surface area.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 15,
+    "peak_token": null
+  }
+}

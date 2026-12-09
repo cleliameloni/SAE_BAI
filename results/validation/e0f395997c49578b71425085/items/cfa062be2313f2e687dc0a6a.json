@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_consequence",
+    "0d6722713219568c"
+  ],
+  "value": {
+    "text": "Since the ink cartridge was completely empty, the office printer produced twenty pages of blank paper.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 17,
+    "peak_token": null
+  }
+}

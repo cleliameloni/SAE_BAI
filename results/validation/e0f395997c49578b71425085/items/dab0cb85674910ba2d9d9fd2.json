@@ -1,0 +1,14 @@
+{
+  "key": [
+    24802,
+    "alt_notation",
+    "f6cbdbd8e1db11e2"
+  ],
+  "value": {
+    "text": "The weather app showed a forecast of 22°C ± 3° for the upcoming weekend trip.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 20,
+    "peak_token": null
+  }
+}

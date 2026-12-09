@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_modal",
+    "2176123b03d23496"
+  ],
+  "value": {
+    "text": "The building manager warned tenants that the main water supply may be shut off for maintenance tomorrow.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 17,
+    "peak_token": null
+  }
+}

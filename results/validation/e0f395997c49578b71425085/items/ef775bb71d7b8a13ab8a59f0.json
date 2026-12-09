@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "target",
+    "2c3856b6ffe0cabc"
+  ],
+  "value": {
+    "text": "Across the busy city square, street musicians played lively jazz tunes for passing tourists and locals.",
+    "max": 11.878865242004395,
+    "n_active": 1,
+    "n_tokens": 17,
+    "peak_token": ","
+  }
+}

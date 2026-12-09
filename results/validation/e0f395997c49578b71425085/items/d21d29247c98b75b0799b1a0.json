@@ -1,0 +1,14 @@
+{
+  "key": [
+    24802,
+    "target",
+    "98f66d7d3345cb23"
+  ],
+  "value": {
+    "text": "Three packs of twelve eggs will give the bakery thirty-six eggs for tomorrow morning.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 15,
+    "peak_token": null
+  }
+}

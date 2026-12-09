@@ -1,0 +1,14 @@
+{
+  "key": [
+    4624,
+    "target",
+    "ee66dd5744246f80"
+  ],
+  "value": {
+    "text": "A number between one and fifty was randomly chosen for the raffle ticket.",
+    "max": 3.2786293029785156,
+    "n_active": 1,
+    "n_tokens": 14,
+    "peak_token": "Ġnumber"
+  }
+}

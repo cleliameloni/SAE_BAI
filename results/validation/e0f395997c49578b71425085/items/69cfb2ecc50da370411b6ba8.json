@@ -1,0 +1,14 @@
+{
+  "key": [
+    24802,
+    "positive_control",
+    "bf59799e1ea57141"
+  ],
+  "value": {
+    "text": " a number. If I add 1 to it, I get 10. What is the number?\n\nTo find the number, we can set up the equation \\( x + 1 = 10 \\). Solving for \\( x \\), we subtract 1 from both sides: \\( x = 10 - 1 \\). Therefore, the number is 9.\n\nI am thinking about a number. If I add 1 to it, I get 11. What",
+    "max": 6.987548351287842,
+    "n_active": 1,
+    "n_tokens": 99,
+    "peak_token": "Ġadd"
+  }
+}

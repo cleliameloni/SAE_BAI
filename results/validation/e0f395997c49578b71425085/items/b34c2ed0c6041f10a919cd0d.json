@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "control_mctest",
+    "b41ddff24c869551"
+  ],
+  "value": {
+    "text": "Since that time, Douglas goes to bed on time.",
+    "max": 7.594820022583008,
+    "n_active": 1,
+    "n_tokens": 10,
+    "peak_token": ","
+  }
+}

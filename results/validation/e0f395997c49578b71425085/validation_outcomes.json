@@ -1,0 +1,250 @@
+[
+  {
+    "feature": 25036,
+    "hypothesis": "Possibility, advice and beneficial outcomes",
+    "evidence_conditions": [
+      "steering"
+    ],
+    "outcome": "non supportata",
+    "reason": "attiva solo sul 10% delle frasi target",
+    "groups": {
+      "positive_control": {
+        "active": 1,
+        "n": 1,
+        "rate": 1.0,
+        "p_fisher": null,
+        "p_holm": null
+      },
+      "target": {
+        "active": 2,
+        "n": 20,
+        "rate": 0.1,
+        "p_fisher": null,
+        "p_holm": null
+      },
+      "alt_modal": {
+        "active": 1,
+        "n": 20,
+        "rate": 0.05,
+        "p_fisher": 0.5,
+        "p_holm": 1.0
+      },
+      "alt_finance": {
+        "active": 0,
+        "n": 20,
+        "rate": 0.0,
+        "p_fisher": 0.24358974358974358,
+        "p_holm": 0.9743589743589743
+      },
+      "alt_consequence": {
+        "active": 0,
+        "n": 20,
+        "rate": 0.0,
+        "p_fisher": 0.24358974358974358,
+        "p_holm": 0.9743589743589743
+      },
+      "control_mctest": {
+        "active": 2,
+        "n": 20,
+        "rate": 0.1,
+        "p_fisher": 0.6975051975051975,
+        "p_holm": 1.0
+      }
+    }
+  },
+  {
+    "feature": 24802,
+    "hypothesis": "Arithmetic transformations",
+    "evidence_conditions": [
+      "steering",
+      "baseline"
+    ],
+    "outcome": "non supportata",
+    "reason": "attiva solo sul 5% delle frasi target",
+    "groups": {
+      "positive_control": {
+        "active": 1,
+        "n": 1,
+        "rate": 1.0,
+        "p_fisher": null,
+        "p_holm": null
+      },
+      "target": {
+        "active": 1,
+        "n": 20,
+        "rate": 0.05,
+        "p_fisher": null,
+        "p_holm": null
+      },
+      "alt_notation": {
+        "active": 0,
+        "n": 20,
+        "rate": 0.0,
+        "p_fisher": 0.5,
+        "p_holm": 1.0
+      },
+      "alt_vocabulary": {
+        "active": 6,
+        "n": 20,
+        "rate": 0.3,
+        "p_fisher": 0.9958419958419958,
+        "p_holm": 1.0
+      },
+      "control_mctest": {
+        "active": 2,
+        "n": 20,
+        "rate": 0.1,
+        "p_fisher": 0.8846153846153846,
+        "p_holm": 1.0
+      }
+    }
+  },
+  {
+    "feature": 9198,
+    "hypothesis": "Punctuation separating introductory clauses",
+    "evidence_conditions": [
+      "random",
+      "baseline"
+    ],
+    "outcome": "supportata",
+    "reason": "attiva sulle target, significativamente più che su ogni altro gruppo",
+    "groups": {
+      "positive_control": {
+        "active": 1,
+        "n": 1,
+        "rate": 1.0,
+        "p_fisher": null,
+        "p_holm": null
+      },
+      "target": {
+        "active": 19,
+        "n": 20,
+        "rate": 0.95,
+        "p_fisher": null,
+        "p_holm": null
+      },
+      "alt_list_comma": {
+        "active": 1,
+        "n": 20,
+        "rate": 0.05,
+        "p_fisher": 2.9090322653218625e-09,
+        "p_holm": 5.818064530643725e-09
+      },
+      "alt_math_context": {
+        "active": 0,
+        "n": 20,
+        "rate": 0.0,
+        "p_fisher": 1.5234333559042173e-10,
+        "p_holm": 4.5703000677126516e-10
+      },
+      "control_mctest": {
+        "active": 4,
+        "n": 20,
+        "rate": 0.2,
+        "p_fisher": 1.1048954319254653e-06,
+        "p_holm": 1.1048954319254653e-06
+      }
+    }
+  },
+  {
+    "feature": 1062,
+    "hypothesis": "Additive discourse structures",
+    "evidence_conditions": [
+      "random"
+    ],
+    "outcome": "non supportata",
+    "reason": "attiva solo sul 30% delle frasi target",
+    "groups": {
+      "positive_control": {
+        "active": 1,
+        "n": 1,
+        "rate": 1.0,
+        "p_fisher": null,
+        "p_holm": null
+      },
+      "target": {
+        "active": 6,
+        "n": 20,
+        "rate": 0.3,
+        "p_fisher": null,
+        "p_holm": null
+      },
+      "alt_problems": {
+        "active": 0,
+        "n": 20,
+        "rate": 0.0,
+        "p_fisher": 0.010098010098010098,
+        "p_holm": 0.030294030294030293
+      },
+      "alt_markers": {
+        "active": 3,
+        "n": 20,
+        "rate": 0.15,
+        "p_fisher": 0.22528822528822529,
+        "p_holm": 0.22528822528822529
+      },
+      "control_mctest": {
+        "active": 0,
+        "n": 20,
+        "rate": 0.0,
+        "p_fisher": 0.010098010098010098,
+        "p_holm": 0.030294030294030293
+      }
+    }
+  },
+  {
+    "feature": 4624,
+    "hypothesis": "Sensitivity to the initial lexical context",
+    "evidence_conditions": [
+      "steering",
+      "random",
+      "baseline"
+    ],
+    "outcome": "supportata",
+    "reason": "attiva sulle target, significativamente più che su ogni altro gruppo",
+    "groups": {
+      "positive_control": {
+        "active": 1,
+        "n": 1,
+        "rate": 1.0,
+        "p_fisher": null,
+        "p_holm": null
+      },
+      "target": {
+        "active": 20,
+        "n": 20,
+        "rate": 1.0,
+        "p_fisher": null,
+        "p_holm": null
+      },
+      "alt_number_later": {
+        "active": 1,
+        "n": 20,
+        "rate": 0.05,
+        "p_fisher": 1.5234333559042173e-10,
+        "p_holm": 6.093733423616869e-10
+      },
+      "alt_position": {
+        "active": 2,
+        "n": 20,
+        "rate": 0.1,
+        "p_fisher": 1.675776691494639e-09,
+        "p_holm": 5.027330074483917e-09
+      },
+      "alt_preceding": {
+        "active": 5,
+        "n": 20,
+        "rate": 0.25,
+        "p_fisher": 3.8542863904376695e-07,
+        "p_holm": 3.8542863904376695e-07
+      },
+      "control_mctest": {
+        "active": 3,
+        "n": 20,
+        "rate": 0.15,
+        "p_fisher": 1.2847621301458899e-08,
+        "p_holm": 2.5695242602917798e-08
+      }
+    }
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "target",
+    "8527f0e581e0331a"
+  ],
+  "value": {
+    "text": "You could save hours of cleaning on weekends by tidying up your kitchen for five minutes each night.",
+    "max": 3.759237289428711,
+    "n_active": 1,
+    "n_tokens": 19,
+    "peak_token": "Ġcleaning"
+  }
+}

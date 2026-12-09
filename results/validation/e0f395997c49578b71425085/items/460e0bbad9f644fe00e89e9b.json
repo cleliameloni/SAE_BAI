@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "target",
+    "735b99b894335304"
+  ],
+  "value": {
+    "text": "If the grocery store runs out of fresh strawberries, we can buy frozen berries for the smoothie.",
+    "max": 21.23767852783203,
+    "n_active": 1,
+    "n_tokens": 19,
+    "peak_token": ","
+  }
+}

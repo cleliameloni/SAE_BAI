@@ -1,0 +1,14 @@
+{
+  "key": [
+    1062,
+    "alt_problems",
+    "0a80ebf80a004cb2"
+  ],
+  "value": {
+    "text": "The biology professor paused the slide presentation to pose a thought-provoking question to the entire lecture hall.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 20,
+    "peak_token": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key": [
+    4624,
+    "alt_preceding",
+    "1aa70cb8472d6853"
+  ],
+  "value": {
+    "text": "One number in the phone directory was printed upside down by mistake at the factory.",
+    "max": 12.67133903503418,
+    "n_active": 3,
+    "n_tokens": 15,
+    "peak_token": "Ġnumber"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "target",
+    "489addf119b881f7"
+  ],
+  "value": {
+    "text": "During the summer heatwave, many families spent their afternoons cooling off at the community swimming pool.",
+    "max": 18.601192474365234,
+    "n_active": 1,
+    "n_tokens": 20,
+    "peak_token": ","
+  }
+}

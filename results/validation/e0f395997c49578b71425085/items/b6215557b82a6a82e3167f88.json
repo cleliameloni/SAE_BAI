@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_consequence",
+    "e6f951cf250d7f12"
+  ],
+  "value": {
+    "text": "Because the delivery truck broke down on the highway, the fresh produce arrived at the market late.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 18,
+    "peak_token": null
+  }
+}

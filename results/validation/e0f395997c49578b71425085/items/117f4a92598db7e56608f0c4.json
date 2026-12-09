@@ -1,0 +1,14 @@
+{
+  "key": [
+    24802,
+    "alt_vocabulary",
+    "e96c7ad1528f873e"
+  ],
+  "value": {
+    "text": "A tall wooden fence will divide our backyard from the noisy street behind the house.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 15,
+    "peak_token": null
+  }
+}

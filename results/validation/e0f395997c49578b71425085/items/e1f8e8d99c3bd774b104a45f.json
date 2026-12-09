@@ -1,0 +1,14 @@
+{
+  "key": [
+    25036,
+    "alt_consequence",
+    "84be4db4077d8ef8"
+  ],
+  "value": {
+    "text": "A minor software glitch corrupted the saved document and erased three pages of typed interview notes.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 16,
+    "peak_token": null
+  }
+}

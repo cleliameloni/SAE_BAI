@@ -1,0 +1,14 @@
+{
+  "key": [
+    9198,
+    "alt_math_context",
+    "ce043e9425937576"
+  ],
+  "value": {
+    "text": "Move all terms containing the variable to one side and place the constants on the other.",
+    "max": 0.0,
+    "n_active": 0,
+    "n_tokens": 16,
+    "peak_token": null
+  }
+}
