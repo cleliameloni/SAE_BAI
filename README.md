@@ -1,14 +1,17 @@
 # SAE_BAI — Interpretare feature di uno Sparse Autoencoder con lo steering
 
 Progetto Bio-Inspired AI · Clelia Meloni e Laura Bassi · Tutor: Sergio Lanza  
-Stato al 9 dicembre 2026
+Stato al 14 dicembre 2026
 
 ## Domande di ricerca
 
 - **SQ1.** Possiamo adattare al testo lo steering usato per interpretare feature visive e ricavare ipotesi interpretabili usando il modello studiato?
 - **SQ2.** Le continuazioni generate spingendo una feature riattivano quella feature più delle continuazioni ottenute spingendo una direzione casuale di pari intensità?
 
-Cunningham et al. mostrano come gli SAE possano scomporre le attivazioni di un modello linguistico in feature sparse e valutano l'interpretabilità con spiegazioni e predizioni di attivazione. Qwen-Scope fornisce gli SAE preaddestrati e documenta applicazioni di steering nei modelli Qwen. Ferrando et al. intervengono nella rappresentazione visiva di un modello multimodale e ne eliciano una descrizione a partire da un input visivo neutro. Qui adattiamo quel principio alla generazione testuale: usiamo un prompt breve, interveniamo nel residual stream dello stesso Qwen e rileggiamo le continuazioni con il modello senza intervento. La procedura non usa un LLM esterno come spiegatore: le ipotesi sono formulate dagli autori leggendo le continuazioni. [Cunningham et al.][cunningham] · [Qwen-Scope][qwen] · [Ferrando et al.][ferrando]
+Cunningham et al. mostrano come gli SAE possano scomporre le attivazioni di un modello linguistico in feature sparse e valutano l'interpretabilità con spiegazioni e predizioni di attivazione. Qwen-Scope fornisce gli SAE preaddestrati e documenta applicazioni di steering nei modelli Qwen. Ferrando et al. intervengono nella rappresentazione visiva di un modello multimodale e ne eliciano una descrizione a partire da un input visivo neutro. Qui adattiamo quel principio alla generazione testuale: usiamo un prompt breve, interveniamo nel residual stream dello stesso Qwen e rileggiamo le continuazioni con il modello senza intervento.Qwen3-1.7B-Base non è sottoposto a post-training specifico per l'instruction following. Per questo motivo, invece di richiedere spiegazioni esplicite al modello, le ipotesi sono formulate dagli autori analizzando le attivazioni a livello di token, analogamente
+agli studi di caso di Cunningham et al.
+
+La formulazione delle ipotesi non richiede un LLM esterno come spiegatore. Gemini viene utilizzato esclusivamente per generare le frasi di validazione. Non è stata valutata sperimentalmente la capacità del modello Base di seguire istruzioni. [Cunningham et al.][cunningham] · [Qwen-Scope][qwen] · [Ferrando et al.][ferrando]
 
 Dopo una valutazione quantitativa su 50 feature (notebook 05 e 08), abbiamo condotto un'analisi semantica esplorativa su un sottoinsieme stratificato di 15 feature (notebook 06), da cui sono emerse cinque ipotesi interpretative. Le ipotesi sono state validate su frasi nuove nel notebook 07.
 
@@ -44,7 +47,10 @@ Il notebook 02 estrae le attivazioni positive nel top-100 su tutti i token anali
 
 ## 3. Protocollo di steering
 
-1. Si fissa la scala `r` come norma media del residual al layer 14 sulla frase di esempio `sae.REFERENCE` (prima fase del progetto). Su Windows vale **190,2592468**. È una scelta arbitraria che serve solo come unità di misura per α: steering e controllo casuale usano lo stesso `r`.
+1. 1. Si definisce la scala di riferimento `r` come norma media dei vettori del residual stream al layer 14 sui token della frase `sae.REFERENCE`, escludendo il primo token.
+   Su Windows vale **190,2592468**. Questa scala costituisce un'unità di riferimento per α,
+   condivisa tra steering e controllo casuale. Non rappresenta una calibrazione sistematica
+   dell'intensità ottimale dell'intervento.
 2. Qwen genera da `I am thinking about` in modalità greedy. L'hook aggiunge `α × r × d / ||d||` all'uscita del layer 14, in tutte le posizioni. Per lo steering `d` è la colonna del decoder associata alla feature. Il controllo usa un vettore gaussiano generato su CPU con seed pari all'ID della feature e normalizzato allo stesso modo. La baseline di generazione usa α = 0.
 3. Qwen rilegge **la sola continuazione**, senza hook di steering. Lo score è il massimo dell'attivazione positiva della feature nel top-100 sui token analizzati (zero se la feature non entra mai nel top-100). Lo score misura la riattivazione secondo lo stesso SAE, non la qualità di una spiegazione.
 4. Il pilota sulla feature 9501 ha usato tre prompt e α pari a 0, 0,25, 0,5, 1 e 2. Con 0,25 e 0,5 i testi restano leggibili, con 1 e 2 degradano. Lo sweep usa **α = 0,25 e 0,5**, fissati a priori e non calibrati, con limiti di **30 e 100 nuovi token**.
@@ -106,6 +112,8 @@ Le 45 associazioni feature-condizione (31 continuazioni distinte) sono state ril
 Metodo (versione semplificata di approcci pubblicati): un'ipotesi è buona se la feature si attiva su *tutti e soli* gli input che esprimono il concetto [Huang et al.][huang]; le frasi del concetto sono generate da un LLM [FADE][fade] · [SAGE][sage] e il controllo usa testo naturale [FADE][fade].
 
 - **Frasi di test:** generate con **Gemini 4 Hydrogen**, una sessione per feature, con un prompt fisso; 20 frasi per l'ipotesi e 20 per ciascuna spiegazione alternativa del notebook 06 (340 frasi). Il gruppo target della 4624 è stato rigenerato una volta, prima del test, con un'istruzione precisata (`"number"` come valore numerico, non "a number of"). Prompt, frasi e note sono in `results/control_sentences.json`. Nessuna frase è stata esclusa o modificata.
+- **Trasparenza delle generazioni:** il gruppo target della feature 4624 è stato rigenerato prima della valutazione delle attivazioni per distinguere il significato numerico
+  di "A number" dal quantificatore "A number of". Il prompt della feature 1062 è stato accidentalmente eseguito due volte; è stato utilizzato soltanto il run contrassegnato come #4. I prompt originali e gli output inutilizzati sono conservati in `results/control_sentences.json`.
 - **Controllo naturale:** 20 frasi di 8–20 parole campionate (seed 0) dalle storie dello split `validation` (dev) di mc160, uguali per tutte le feature.
 - **Controllo positivo:** il testo originale del notebook 06 da cui è nata l'ipotesi.
 - **Regola, fissata prima del calcolo:** una frase è attiva se la feature si attiva su almeno un token (primo escluso). Un'ipotesi è supportata se almeno il 50% delle frasi target è attivo e la quota è significativamente maggiore di quella del controllo e di ogni alternativa (Fisher esatto unilaterale, Holm entro l'ipotesi, p < 0,05). Inconcludente se il controllo positivo non si riattiva.
@@ -195,6 +203,24 @@ I checkpoint `items/` servono a riprendere operazioni interrotte; per leggere i 
 - [x] Analisi statistica appaiata delle 50 feature (08).
 - [x] Discussione dei risultati, dei limiti e risposta alle domande (paper draft).
 
+### Revisione del paper — Feedback del tutor
+
+Il paper si basa esclusivamente sugli esperimenti dei notebook 01–08. Il notebook 09 costituisce un'estensione esplorativa esclusa dal paper.
+
+- [x] Approfondimento dei limiti dell'interpretazione automatica.
+- [x] Sintesi del Background.
+- [x] Presentazione dei dataset nella metodologia.
+- [x] Definizione matematica della feature density.
+- [x] Formalizzazione dello steering e degli score.
+- [x] Motivazione dell'interpretazione manuale.
+- [x] Documentazione dell'esperimento pilota sulla feature 9501.
+- [x] Trasferimento delle tabelle nella sezione Results.
+- [x] Trasferimento dei dettagli statistici nell'appendice.
+- [x] Documentazione dei prompt nell'appendice.
+- [ ] Verifica scientifica del diagramma della pipeline.
+- [ ] Verifica finale della coerenza tra paper, codice e README.
+- [ ] Verifica del limite delle quattro pagine.
+
 ### Limiti principali
 
 α non calibrato (Ferrando et al. lo scelgono su 500 feature); un solo prompt neutro; decoding greedy; una sola direzione casuale per feature; score basato su un singolo token; ipotesi formulate a mano; validazione su sole 5 ipotesi con frasi di un unico LLM; esclusione del primo token che può nascondere una parola chiave a inizio frase.
@@ -217,6 +243,7 @@ I checkpoint `items/` servono a riprendere operazioni interrotte; per leggere i 
 - Huang, Geiger, D'Oosterlinck, Wu e Potts (2023), [*Rigorously Assessing Natural Language Explanations of Neurons*][huang].
 - Puri et al. (2025), [*FADE: Why Bad Descriptions Happen to Good Features*][fade].
 - Han, Xu, Jin e Du (2025), [*SAGE: An Agentic Explainer Framework for Interpreting SAE Features in Language Models*][sage].
+- Qwen Team (2025), [*Qwen3 Technical Report*][qwen3].
 
 [cunningham]: https://arxiv.org/abs/2309.08600
 [qwen]: https://arxiv.org/abs/2605.11887
@@ -227,3 +254,4 @@ I checkpoint `items/` servono a riprendere operazioni interrotte; per leggere i 
 [sage]: https://arxiv.org/abs/2511.20820
 [sae-model]: https://huggingface.co/Qwen/SAE-Res-Qwen3-1.7B-Base-W32K-L0_100
 [tdr]: https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/bug-check-0x116---video-tdr-failure
+[qwen3]: https://arxiv.org/abs/2505.09388
